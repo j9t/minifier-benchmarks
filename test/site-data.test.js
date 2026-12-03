@@ -5,8 +5,8 @@ import fs from 'fs/promises';
 const urls = JSON.parse(await fs.readFile(new URL('../sites.json', import.meta.url), 'utf8'));
 
 for (const mode of ['html', 'max']) {
-  describe(`site/data/${mode}.json`, async () => {
-    const data = JSON.parse(await fs.readFile(new URL(`../site/data/${mode}.json`, import.meta.url), 'utf8'));
+  describe(`site/public/data/${mode}.json`, async () => {
+    const data = JSON.parse(await fs.readFile(new URL(`../site/public/data/${mode}.json`, import.meta.url), 'utf8'));
 
     it('Matches its mode and has an ISO date', () => {
       assert.equal(data.mode, mode);

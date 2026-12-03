@@ -1110,6 +1110,6 @@ await writeText(readme, newData);
 console.log(`\nUpdated ${modeLabel} README.md section`);
 
 const resultsData = getResultsData({ rows, fileNames, urls, minifierNames, minifierInfo, remoteMinifierNames, excludedMinifierNames, mode: MODE, date: now, environment });
-await writeText(path.join(dirRoot, 'site', 'data', MODE + '.json'), JSON.stringify(resultsData, null, 2));
+await writeText(path.join(dirRoot, 'site', 'public', 'data', MODE + '.json'), JSON.stringify(resultsData, null, 2));
 
-console.log(`Updated site/data/${MODE}.json`);
+console.log(`Updated site/public/data/${MODE}.json`);
