@@ -3,7 +3,7 @@
     "@minify-html/node": "^0.18.1",
     "@swc/html": "^1.16.22",
     "@tdewolff/minify": "^2.24.8",
-    "html-minifier": "^5.4.1",
+    "html-minifier": "^5.5.2",
     "htmlnano": "^3.7.0",
     "minimize": "^2.2.0"
   },
