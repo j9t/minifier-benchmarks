@@ -34,269 +34,299 @@ Two tests are run: One exclusively applying [HTML minification](#1-html-minifica
 
 | Site | Original Size (KB) | [@swc/html](https://github.com/swc-project/swc) | [HTML Minifier](https://github.com/j9t/html-minifier) | [html­com­pressor.­com](https://htmlcompressor.com/) | [htmlnano](https://github.com/maltsev/htmlnano) | [minify](https://github.com/tdewolff/minify) | [minify-html](https://github.com/wilsonzlin/minify-html) | [minimize](https://github.com/Swaagie/minimize) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Minifier Test](https://hell.meiert.org/core/html/minifier-test.html) | 105 | 86<br>(–18.4%) | ***84<br>(–19.9%)*** | 89<br>(–15.1%) | 86<br>(–18%) | n/a | 85<br>(–18.5%) | 90<br>(–14.6%) |
-| [A List Apart](https://alistapart.com/) | 64 | 59<br>(–7.4%) | 59<br>(–7.6%) | 59<br>(–7.1%) | ***59<br>(–8.2%)*** | n/a | 59<br>(–8%) | 59<br>(–7.1%) |
-| [accessibility.nl](https://www.accessibility.nl/) | 136 | 112<br>(–17.8%) | ***110<br>(–19%)*** | 113<br>(–16.7%) | 112<br>(–17.8%) | n/a | 112<br>(–17.4%) | 113<br>(–16.8%) |
-| [African Declaration on Internet Rights](https://africaninternetrights.net/) | 62 | 50<br>(–20.1%) | ***49<br>(–20.9%)*** | 51<br>(–18.9%) | 50<br>(–20.7%) | n/a | 50<br>(–19.8%) | 50<br>(–19.5%) |
-| [AfricTivistes](https://www.africtivistes.org/) | 457 | 407<br>(–10.9%) | ***395<br>(–13.5%)*** | n/a | 396<br>(–13.2%) | n/a | 410<br>(–10.2%) | 449<br>(–1.6%) |
-| [Al-Haq](https://www.alhaq.org/) | 90 | 62<br>(–30.9%) | ***60<br>(–32.7%)*** | 64<br>(–28.8%) | 62<br>(–31.5%) | n/a | 63<br>(–29.8%) | 64<br>(–29%) |
-| [Amnesty International Australia](https://www.amnesty.org.au/) | 196 | 169<br>(–13.6%) | 167<br>(–14.8%) | 174<br>(–10.9%) | ***166<br>(–15.4%)*** | n/a | 170<br>(–13.2%) | 173<br>(–11.4%) |
-| [BBC](https://www.bbc.co.uk/) | 708 | 698<br>(–1.4%) | ***697<br>(–1.6%)*** | n/a | 697<br>(–1.5%) | n/a | 700<br>(–1.2%) | 703<br>(–0.8%) |
-| [Bits of Freedom](https://www.bitsoffreedom.nl/) | 102 | 86<br>(–15.7%) | ***83<br>(–18.9%)*** | 88<br>(–13.6%) | 85<br>(–16.7%) | n/a | 86<br>(–15.3%) | 87<br>(–14.7%) |
+| [Minifier Test](https://hell.meiert.org/core/html/minifier-test.html) | 105 | 86<br>(–18.4%) | ***84<br>(–19.9%)*** | 89<br>(–15.1%) | 86<br>(–18%) | n/a | 86<br>(–18.5%) | 90<br>(–14.6%) |
+| [A List Apart](https://alistapart.com/) | 65 | 61<br>(–7.3%) | 60<br>(–7.5%) | 61<br>(–7%) | ***60<br>(–8%)*** | n/a | 60<br>(–7.9%) | 61<br>(–7%) |
+| [accessibility.nl](https://www.accessibility.nl/) | 137 | 112<br>(–17.9%) | ***111<br>(–19%)*** | 114<br>(–16.8%) | 112<br>(–17.9%) | n/a | 113<br>(–17.5%) | 114<br>(–16.9%) |
+| [African Declaration on Internet Rights](https://africaninternetrights.net/) | 62 | 50<br>(–20.1%) | ***49<br>(–21%)*** | 50<br>(–19%) | 49<br>(–20.7%) | n/a | 50<br>(–19.9%) | 50<br>(–19.6%) |
+| [AfricTivistes](https://www.africtivistes.org/) | 476 | 423<br>(–11.1%) | ***411<br>(–13.7%)*** | n/a | 412<br>(–13.4%) | n/a | 427<br>(–10.3%) | 468<br>(–1.6%) |
+| [Al-Haq](https://www.alhaq.org/) | 90 | 62<br>(–30.8%) | ***61<br>(–32.7%)*** | 64<br>(–28.8%) | 62<br>(–31.4%) | n/a | 63<br>(–29.7%) | 64<br>(–29%) |
+| [Amnesty International](https://www.amnesty.org/en/) | 119 | 116<br>(–2.6%) | 116<br>(–2.9%) | 117<br>(–1.9%) | ***116<br>(–2.9%)*** | n/a | 116<br>(–2.5%) | 117<br>(–1.9%) |
+| [Amnesty International Australia](https://www.amnesty.org.au/) | 191 | 165<br>(–13.5%) | 162<br>(–15.1%) | 169<br>(–11.1%) | ***161<br>(–15.3%)*** | n/a | 166<br>(–13.1%) | 168<br>(–11.6%) |
+| [Association for Progressive Communications](https://www.apc.org/) | 53 | 46<br>(–13.7%) | ***45<br>(–15.3%)*** | 46<br>(–12.8%) | 46<br>(–14%) | n/a | 46<br>(–13.9%) | 46<br>(–13.4%) |
+| [BBC](https://www.bbc.co.uk/) | 685 | 676<br>(–1.4%) | ***674<br>(–1.6%)*** | n/a | 675<br>(–1.5%) | n/a | 677<br>(–1.2%) | 680<br>(–0.7%) |
+| [Bits of Freedom](https://www.bitsoffreedom.nl/) | 102 | 86<br>(–15.7%) | ***83<br>(–18.8%)*** | 88<br>(–13.6%) | 85<br>(–16.6%) | n/a | 86<br>(–15.3%) | 87<br>(–14.7%) |
 | [BITV 2.0](https://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html) | 36 | 33<br>(–8.5%) | ***33<br>(–9%)*** | 35<br>(–2.3%) | 33<br>(–8.6%) | n/a | 33<br>(–8.5%) | 35<br>(–2.4%) |
-| [Canaltech](https://canaltech.com.br/) | 278 | 262<br>(–6%) | ***212<br>(–23.9%)*** | 275<br>(–1.2%) | 216<br>(–22.6%) | n/a | 264<br>(–5.2%) | 275<br>(–1.2%) |
-| [CCC](https://www.ccc.de/) | 70 | 53<br>(–24.7%) | ***53<br>(–24.8%)*** | 55<br>(–21.7%) | 53<br>(–24.8%) | n/a | 53<br>(–24.2%) | 55<br>(–21.8%) |
-| [CERN](https://home.cern/) | 292 | 278<br>(–4.8%) | 275<br>(–5.6%) | 280<br>(–4.2%) | ***273<br>(–6.6%)*** | n/a | 278<br>(–4.7%) | 279<br>(–4.3%) |
-| [Citizen Lab](https://citizenlab.ca/) | 133 | 125<br>(–5.8%) | ***125<br>(–5.9%)*** | 127<br>(–4.8%) | 126<br>(–5.7%) | n/a | 126<br>(–5.5%) | 127<br>(–4.7%) |
+| [Canaltech](https://canaltech.com.br/) | 275 | 258<br>(–6.1%) | ***208<br>(–24.2%)*** | 272<br>(–1.2%) | 212<br>(–22.7%) | n/a | 261<br>(–5.2%) | 272<br>(–1.2%) |
+| [CCC](https://www.ccc.de/) | 71 | 53<br>(–24.8%) | ***53<br>(–24.8%)*** | 56<br>(–21.7%) | 53<br>(–24.8%) | n/a | 54<br>(–24.3%) | 55<br>(–21.9%) |
+| [CERN](https://home.cern/) | 357 | 343<br>(–3.9%) | 340<br>(–4.6%) | n/a | ***338<br>(–5.3%)*** | n/a | 343<br>(–3.8%) | 344<br>(–3.5%) |
+| [Citizen Lab](https://citizenlab.ca/) | 132 | 124<br>(–5.9%) | ***124<br>(–6%)*** | 125<br>(–4.9%) | 124<br>(–5.7%) | n/a | 124<br>(–5.6%) | 125<br>(–4.7%) |
 | [Codeberg](https://codeberg.org/) | 34 | 31<br>(–9%) | ***30<br>(–9.6%)*** | 31<br>(–8.2%) | 31<br>(–8.7%) | n/a | 31<br>(–9.1%) | 31<br>(–7.9%) |
 | [Coding Rights](https://codingrights.org/) | 123 | 113<br>(–7.8%) | ***110<br>(–10.8%)*** | 116<br>(–6%) | 112<br>(–8.5%) | n/a | 113<br>(–7.7%) | 115<br>(–6%) |
-| [DeepSeek](https://www.deepseek.com/) | 113 | 112<br>(–1.3%) | ***111<br>(–1.9%)*** | 112<br>(–0.7%) | 112<br>(–1%) | n/a | 112<br>(–0.8%) | 112<br>(–0.7%) |
-| [Derechos Digitales](https://www.derechosdigitales.org/) | 111 | 97<br>(–13.3%) | ***95<br>(–14.4%)*** | 100<br>(–10%) | 98<br>(–12.2%) | n/a | 98<br>(–12.3%) | 101<br>(–9.7%) |
+| [Correctiv](https://correctiv.org/) | 318 | 294<br>(–7.7%) | ***289<br>(–9.1%)*** | n/a | 290<br>(–8.8%) | n/a | 293<br>(–7.7%) | 295<br>(–7.2%) |
+| [DeepSeek](https://www.deepseek.com/) | 113 | 112<br>(–1.3%) | ***111<br>(–1.9%)*** | 113<br>(–0.7%) | 112<br>(–1.1%) | n/a | 113<br>(–0.8%) | 113<br>(–0.7%) |
+| [Derechos Digitales](https://www.derechosdigitales.org/) | 112 | 99<br>(–11.7%) | ***98<br>(–12.7%)*** | 101<br>(–10.1%) | 100<br>(–10.6%) | n/a | 100<br>(–10.6%) | 101<br>(–9.8%) |
 | [Digital Rights Foundation](https://digitalrightsfoundation.pk/) | 278 | 222<br>(–20.4%) | ***219<br>(–21.5%)*** | 270<br>(–3%) | 220<br>(–20.9%) | n/a | 223<br>(–20%) | 270<br>(–3.1%) |
-| [Digital Rights Watch](https://digitalrightswatch.org.au/) | 23 | 16<br>(–29.1%) | 16<br>(–30.8%) | 16<br>(–27.6%) | ***16<br>(–30.9%)*** | n/a | 16<br>(–29.4%) | 16<br>(–28.2%) |
-| [DIN](https://www.din.de/) | 256 | 181<br>(–29.2%) | ***177<br>(–31%)*** | 185<br>(–27.8%) | 179<br>(–30.2%) | n/a | 182<br>(–29.1%) | 184<br>(–28%) |
-| [DLR](https://www.dlr.de/) | 547 | 542<br>(–0.9%) | ***541<br>(–1.2%)*** | n/a | 542<br>(–1%) | n/a | 542<br>(–0.9%) | 544<br>(–0.5%) |
-| [dxsrc](https://dxsrc.org/) | 233 | 233<br>(0%) | 233<br>(0%) | ***233<br>(–0.2%)*** | 233<br>(0%) | n/a | 233<br>(0%) | 252<br>(+7.9%) |
-| [ECMAScript](https://tc39.es/ecma262/) | 7636 | 7168<br>(–6.1%) | ***7025<br>(–8%)*** | n/a | 7084<br>(–7.2%) | n/a | 7175<br>(–6%) | 7196<br>(–5.8%) |
-| [EDRi](https://edri.org/) | 85 | 78<br>(–8.3%) | ***78<br>(–8.7%)*** | 80<br>(–6.5%) | 79<br>(–7.5%) | n/a | 79<br>(–7.2%) | 80<br>(–6.5%) |
-| [EFF](https://www.eff.org/) | 55 | 49<br>(–10.4%) | ***47<br>(–13.4%)*** | 50<br>(–7.9%) | 48<br>(–12.3%) | n/a | 49<br>(–11.3%) | 49<br>(–9.8%) |
+| [Digital Rights Watch](https://digitalrightswatch.org.au/) | 23 | 16<br>(–29.2%) | 16<br>(–30.9%) | 16<br>(–27.7%) | ***16<br>(–30.9%)*** | n/a | 16<br>(–29.5%) | 16<br>(–28.4%) |
+| [DIN](https://www.din.de/) | 255 | 180<br>(–29.2%) | ***176<br>(–31%)*** | 184<br>(–27.7%) | 178<br>(–30.2%) | n/a | 181<br>(–29%) | 183<br>(–28%) |
+| [DLR](https://www.dlr.de/) | 547 | 542<br>(–0.9%) | ***540<br>(–1.2%)*** | n/a | 541<br>(–1%) | n/a | 542<br>(–0.9%) | 544<br>(–0.5%) |
+| [dxsrc](https://dxsrc.org/) | 237 | 237<br>(0%) | 237<br>(0%) | ***236<br>(–0.2%)*** | 237<br>(0%) | n/a | 237<br>(0%) | 256<br>(+7.9%) |
+| [ECMAScript](https://tc39.es/ecma262/) | 7643 | 7175<br>(–6.1%) | ***7032<br>(–8%)*** | n/a | 7090<br>(–7.2%) | n/a | 7182<br>(–6%) | 7203<br>(–5.8%) |
+| [EDRi](https://edri.org/) | 86 | 79<br>(–8.2%) | ***78<br>(–8.6%)*** | 80<br>(–6.4%) | 79<br>(–7.5%) | n/a | 79<br>(–7.1%) | 80<br>(–6.5%) |
+| [EFF](https://www.eff.org/) | 53 | 48<br>(–10.6%) | ***46<br>(–13.9%)*** | 49<br>(–8.1%) | 47<br>(–12.7%) | n/a | 47<br>(–11.6%) | 48<br>(–10.1%) |
 | [eMAG](https://emag.governoeletronico.gov.br/) | 240 | 192<br>(–20%) | ***188<br>(–21.6%)*** | 205<br>(–14.5%) | 200<br>(–16.6%) | n/a | 188<br>(–21.4%) | 205<br>(–14.6%) |
 | [European Alternatives](https://european-alternatives.eu/) | 50 | 33<br>(–33.9%) | ***33<br>(–34.2%)*** | 33<br>(–32.9%) | 33<br>(–33.9%) | n/a | 33<br>(–33.5%) | 33<br>(–33%) |
-| [European Green Party](https://europeangreens.eu/) | 445 | 438<br>(–1.6%) | ***437<br>(–1.8%)*** | n/a | 437<br>(–1.7%) | n/a | 437<br>(–1.7%) | 443<br>(–0.5%) |
-| [European Left Alliance](https://leftalliance.eu/) | 298 | 286<br>(–4%) | 286<br>(–4.1%) | n/a | ***285<br>(–4.2%)*** | n/a | 286<br>(–3.9%) | 289<br>(–3%) |
-| [European Network Against Racism](https://www.enar-eu.org/) | 211 | 204<br>(–3.6%) | ***193<br>(–8.9%)*** | 206<br>(–2.6%) | 196<br>(–7.1%) | n/a | 204<br>(–3.4%) | 205<br>(–2.7%) |
-| [Fairphone](https://www.fairphone.com/) | 155 | 97<br>(–37.4%) | ***88<br>(–43.4%)*** | 98<br>(–36.5%) | 92<br>(–40.4%) | n/a | 96<br>(–38%) | 97<br>(–37.2%) |
-| [FAZ](https://www.faz.net/aktuell/) | 1395 | 1333<br>(–4.4%) | ***1315<br>(–5.7%)*** | n/a | 1332<br>(–4.5%) | n/a | 1336<br>(–4.2%) | 1335<br>(–4.2%) |
-| [Folha de S.Paulo](https://www.folha.uol.com.br/) | 944 | 806<br>(–14.7%) | ***761<br>(–19.4%)*** | n/a | 818<br>(–13.4%) | n/a | 821<br>(–13.1%) | 819<br>(–13.3%) |
-| [Foundation for Media Alternatives](https://fma.ph/) | 121 | 116<br>(–4.6%) | ***115<br>(–5.2%)*** | 117<br>(–3.4%) | 116<br>(–4.9%) | n/a | 116<br>(–4.2%) | 117<br>(–3.7%) |
-| [French Tech](https://lafrenchtech.gouv.fr/) | 187 | 136<br>(–27.1%) | ***136<br>(–27.3%)*** | 138<br>(–26.3%) | 136<br>(–27.2%) | n/a | 137<br>(–27%) | 138<br>(–26.4%) |
-| [Front-End Social](https://front-end.social/) | 54 | 50<br>(–7.6%) | ***50<br>(–7.6%)*** | 52<br>(–3.7%) | 50<br>(–7.2%) | n/a | 50<br>(–7.2%) | 52<br>(–3.8%) |
+| [European Green Party](https://europeangreens.eu/) | 448 | 441<br>(–1.6%) | ***440<br>(–1.8%)*** | n/a | 440<br>(–1.7%) | n/a | 440<br>(–1.7%) | 445<br>(–0.5%) |
+| [European Left Alliance](https://leftalliance.eu/) | 297 | 285<br>(–4%) | ***284<br>(–4.2%)*** | n/a | 284<br>(–4.2%) | n/a | 285<br>(–3.9%) | 288<br>(–3%) |
+| [European Network Against Racism](https://www.enar-eu.org/) | 212 | 205<br>(–3.6%) | ***194<br>(–8.8%)*** | 207<br>(–2.6%) | 197<br>(–7%) | n/a | 205<br>(–3.3%) | 206<br>(–2.7%) |
+| [Fairphone](https://www.fairphone.com/) | 155 | 100<br>(–35.2%) | ***90<br>(–42%)*** | 102<br>(–34.3%) | 93<br>(–40.2%) | n/a | 99<br>(–35.8%) | 101<br>(–34.9%) |
+| [FAZ](https://www.faz.net/aktuell/) | 1515 | 1454<br>(–4%) | ***1434<br>(–5.3%)*** | n/a | 1452<br>(–4.1%) | n/a | 1456<br>(–3.9%) | 1456<br>(–3.9%) |
+| [Folha de S.Paulo](https://www.folha.uol.com.br/) | 926 | 792<br>(–14.5%) | ***749<br>(–19.1%)*** | n/a | 803<br>(–13.3%) | n/a | 806<br>(–12.9%) | 804<br>(–13.2%) |
+| [Foundation for Media Alternatives](https://fma.ph/) | 122 | 117<br>(–4.5%) | ***116<br>(–5.1%)*** | 118<br>(–3.4%) | 116<br>(–4.8%) | n/a | 117<br>(–4.1%) | 118<br>(–3.6%) |
+| [Framasoft](https://framasoft.org/) | 72 | 64<br>(–10.9%) | ***60<br>(–16.6%)*** | 68<br>(–5.1%) | 61<br>(–15.2%) | n/a | 64<br>(–10.9%) | 68<br>(–5.1%) |
+| [French Tech](https://lafrenchtech.gouv.fr/) | 187 | 136<br>(–27%) | ***136<br>(–27.2%)*** | 138<br>(–26.2%) | 136<br>(–27.1%) | n/a | 137<br>(–27%) | 138<br>(–26.4%) |
+| [Front-End Social](https://front-end.social/) | 37 | ***34<br>(–8%)*** | ***34<br>(–8%)*** | 35<br>(–4%) | 34<br>(–8%) | n/a | 34<br>(–7.9%) | 35<br>(–4.2%) |
 | [Gaza Maps](https://gazamaps.com/) | 15 | 12<br>(–19.3%) | ***11<br>(–26.9%)*** | 12<br>(–17%) | 11<br>(–26.3%) | n/a | 12<br>(–19.1%) | 12<br>(–18.4%) |
-| [Ground News](https://ground.news/) | 2660 | 2629<br>(–1.2%) | ***2581<br>(–3%)*** | n/a | 2613<br>(–1.8%) | n/a | 2636<br>(–0.9%) | 2646<br>(–0.5%) |
-| [heise online](https://www.heise.de/) | 860 | 840<br>(–2.4%) | ***819<br>(–4.7%)*** | n/a | 828<br>(–3.8%) | n/a | 843<br>(–2%) | 845<br>(–1.8%) |
-| [Hiperderecho](https://hiperderecho.org/) | 62 | 60<br>(–3.8%) | 60<br>(–4.1%) | 60<br>(–2.8%) | ***60<br>(–4.1%)*** | n/a | 60<br>(–3.7%) | 60<br>(–3.1%) |
-| [Hong Kong Free Press](https://hongkongfp.com/) | 396 | 368<br>(–7%) | ***367<br>(–7.4%)*** | n/a | 369<br>(–6.8%) | n/a | 371<br>(–6.4%) | 375<br>(–5.3%) |
+| [Ground News](https://ground.news/) | 4618 | 4587<br>(–0.7%) | ***4539<br>(–1.7%)*** | n/a | 4571<br>(–1%) | n/a | 4594<br>(–0.5%) | 4603<br>(–0.3%) |
+| [heise online](https://www.heise.de/) | 895 | 874<br>(–2.3%) | ***854<br>(–4.5%)*** | n/a | 862<br>(–3.6%) | n/a | 877<br>(–1.9%) | 879<br>(–1.7%) |
+| [Hiperderecho](https://hiperderecho.org/) | 62 | 59<br>(–3.8%) | 59<br>(–4.1%) | 60<br>(–2.9%) | ***59<br>(–4.1%)*** | n/a | 59<br>(–3.7%) | 60<br>(–3.2%) |
+| [Hong Kong Free Press](https://hongkongfp.com/) | 394 | 366<br>(–7.1%) | ***365<br>(–7.4%)*** | n/a | 367<br>(–6.8%) | n/a | 369<br>(–6.5%) | 373<br>(–5.3%) |
 | [HTML 3.2](https://www.w3.org/TR/2018/SPSD-html32-20180315/) | 123 | 119<br>(–2.9%) | ***119<br>(–3%)*** | 121<br>(–1.2%) | 120<br>(–2.2%) | n/a | 119<br>(–2.7%) | 123<br>(+0.5%) |
 | [HTML Living Standard](https://html.spec.whatwg.org/multipage/) | 152 | 151<br>(–0.2%) | 151<br>(–0.2%) | ***151<br>(–0.2%)*** | 151<br>(–0.2%) | n/a | 151<br>(–0.2%) | 157<br>(+3.8%) |
-| [Human Rights Watch](https://www.hrw.org/) | 278 | 235<br>(–15.4%) | ***232<br>(–16.7%)*** | 240<br>(–13.7%) | 233<br>(–16.1%) | n/a | 237<br>(–14.8%) | 239<br>(–14%) |
-| [IETF](https://www.ietf.org/) | 83 | 34<br>(–59.5%) | ***32<br>(–61.9%)*** | 35<br>(–57.3%) | 32<br>(–61.1%) | n/a | 34<br>(–59.5%) | 34<br>(–58.5%) |
-| [Igalia](https://www.igalia.com/) | 45 | 35<br>(–22.7%) | 34<br>(–23.7%) | 35<br>(–21.7%) | ***34<br>(–23.7%)*** | n/a | 35<br>(–22.7%) | 35<br>(–22.4%) |
-| [iLaw](https://www.ilaw.or.th/) | 410 | 383<br>(–6.7%) | ***377<br>(–8.1%)*** | n/a | 383<br>(–6.7%) | n/a | 388<br>(–5.3%) | 387<br>(–5.6%) |
-| [InfoQ China](https://www.infoq.cn/) | 676 | 650<br>(–3.9%) | ***646<br>(–4.5%)*** | n/a | 647<br>(–4.2%) | n/a | 650<br>(–3.8%) | 654<br>(–3.3%) |
-| [inkyfada](https://inkyfada.com/fr/) | 336 | 295<br>(–12.3%) | ***274<br>(–18.3%)*** | n/a | 295<br>(–12.1%) | n/a | 298<br>(–11.1%) | 300<br>(–10.6%) |
-| [Intervozes](https://intervozes.org.br/) | 152 | 139<br>(–8.4%) | ***138<br>(–8.8%)*** | 144<br>(–5%) | 140<br>(–7.4%) | n/a | 141<br>(–7.1%) | 144<br>(–4.9%) |
-| [iTnews](https://www.itnews.com.au/) | 139 | 81<br>(–42.1%) | ***78<br>(–43.9%)*** | 84<br>(–39.9%) | 80<br>(–42.5%) | n/a | 81<br>(–42.1%) | 83<br>(–40.5%) |
-| [ITWeb](https://www.itweb.co.za/) | 326 | 301<br>(–7.8%) | ***282<br>(–13.5%)*** | n/a | 290<br>(–11.1%) | n/a | 305<br>(–6.4%) | 306<br>(–6.3%) |
-| [Jinbonet](https://act.jinbo.net/) | 414 | 360<br>(–12.9%) | ***357<br>(–13.8%)*** | n/a | 357<br>(–13.7%) | n/a | 360<br>(–12.9%) | 402<br>(–2.9%) |
-| [KDE](https://kde.org/) | 51 | 50<br>(–1.5%) | ***50<br>(–2%)*** | 51<br>(–0.8%) | 51<br>(–1.3%) | n/a | 50<br>(–1.6%) | 51<br>(0%) |
-| [Kenya Human Rights Commission](https://www.khrc.or.ke/) | 242 | 236<br>(–2.5%) | 235<br>(–3%) | 237<br>(–2.1%) | 236<br>(–2.8%) | n/a | 236<br>(–2.5%) | ***227<br>(–6.5%)*** |
-| [Kloop](https://kloop.kg/) | 196 | 179<br>(–8.8%) | ***172<br>(–12%)*** | 184<br>(–6%) | 176<br>(–10%) | n/a | 179<br>(–8.4%) | 183<br>(–6.3%) |
-| [KoRo](https://www.koro.com/) | 765 | 716<br>(–6.3%) | ***705<br>(–7.8%)*** | n/a | 714<br>(–6.6%) | n/a | 726<br>(–5.1%) | 737<br>(–3.6%) |
-| [La Quadrature du Net](https://www.laquadrature.net/) | 53 | 45<br>(–15%) | 42<br>(–20.7%) | 46<br>(–12.1%) | ***42<br>(–20.9%)*** | n/a | 46<br>(–13.4%) | 45<br>(–14.3%) |
-| [Ladybird](https://ladybird.org/) | 34 | 32<br>(–5.7%) | ***32<br>(–6.3%)*** | 32<br>(–5%) | 32<br>(–5.9%) | n/a | 32<br>(–5.5%) | 32<br>(–4.9%) |
-| [Leanpub](https://leanpub.com/) | 518 | 508<br>(–2%) | 497<br>(–4.1%) | n/a | ***495<br>(–4.6%)*** | n/a | 509<br>(–1.7%) | 510<br>(–1.6%) |
-| [Legal Resources Centre](https://lrc.org.za/) | 169 | 166<br>(–1.7%) | ***156<br>(–7.5%)*** | 167<br>(–1.2%) | 157<br>(–6.7%) | n/a | 166<br>(–1.7%) | 166<br>(–1.3%) |
+| [Human Rights Watch](https://www.hrw.org/) | 283 | 240<br>(–15.1%) | ***236<br>(–16.4%)*** | 244<br>(–13.5%) | 238<br>(–15.8%) | n/a | 241<br>(–14.6%) | 244<br>(–13.8%) |
+| [IETF](https://www.ietf.org/) | 83 | 34<br>(–59.2%) | ***32<br>(–61.6%)*** | 36<br>(–57.1%) | 33<br>(–60.8%) | n/a | 34<br>(–59.3%) | 35<br>(–58.3%) |
+| [Igalia](https://www.igalia.com/) | 45 | 34<br>(–22.9%) | 34<br>(–23.7%) | 35<br>(–21.9%) | ***34<br>(–23.9%)*** | n/a | 34<br>(–22.9%) | 34<br>(–22.6%) |
+| [iLaw](https://www.ilaw.or.th/) | 410 | 383<br>(–6.7%) | ***377<br>(–8.1%)*** | n/a | 382<br>(–6.7%) | n/a | 388<br>(–5.3%) | 387<br>(–5.6%) |
+| [Infomaniak](https://www.infomaniak.com/en) | 2637 | 2627<br>(–0.4%) | ***2623<br>(–0.5%)*** | n/a | 2626<br>(–0.4%) | n/a | 2630<br>(–0.3%) | 2630<br>(–0.3%) |
+| [InfoQ China](https://www.infoq.cn/) | 684 | 658<br>(–3.8%) | ***653<br>(–4.5%)*** | n/a | 655<br>(–4.2%) | n/a | 658<br>(–3.8%) | 662<br>(–3.3%) |
+| [inkyfada](https://inkyfada.com/fr/) | 300 | 264<br>(–11.7%) | ***245<br>(–18.2%)*** | n/a | 264<br>(–11.9%) | n/a | 268<br>(–10.7%) | 269<br>(–10.2%) |
+| [Intervozes](https://intervozes.org.br/) | 151 | 139<br>(–8.4%) | ***138<br>(–8.8%)*** | 144<br>(–5%) | 140<br>(–7.4%) | n/a | 141<br>(–7.1%) | 144<br>(–4.9%) |
+| [iTnews](https://www.itnews.com.au/) | 140 | 80<br>(–42.6%) | ***78<br>(–44.3%)*** | 83<br>(–40.2%) | 80<br>(–42.8%) | n/a | 80<br>(–42.5%) | 83<br>(–40.8%) |
+| [ITWeb](https://www.itweb.co.za/) | 338 | 312<br>(–7.8%) | ***292<br>(–13.8%)*** | n/a | 300<br>(–11.5%) | n/a | 317<br>(–6.3%) | 317<br>(–6.3%) |
+| [Jinbonet](https://act.jinbo.net/) | 414 | 360<br>(–12.9%) | ***357<br>(–13.8%)*** | n/a | 357<br>(–13.7%) | n/a | 361<br>(–12.9%) | 402<br>(–2.9%) |
+| [Kathmandu Post](https://kathmandupost.com/) | 117 | 114<br>(–2.9%) | ***112<br>(–4.2%)*** | 115<br>(–1.5%) | 112<br>(–4.1%) | n/a | 114<br>(–2.9%) | 115<br>(–2.1%) |
+| [KDE](https://kde.org/) | 51 | 51<br>(–1.5%) | ***50<br>(–1.9%)*** | 51<br>(–0.8%) | 51<br>(–1.3%) | n/a | 51<br>(–1.6%) | 51<br>(0%) |
+| [Kenya Human Rights Commission](https://www.khrc.or.ke/) | 271 | 264<br>(–2.4%) | 263<br>(–2.9%) | 265<br>(–2.1%) | 263<br>(–2.8%) | n/a | 264<br>(–2.5%) | ***253<br>(–6.5%)*** |
+| [KICTANet](https://www.kictanet.or.ke/) | 1015 | 991<br>(–2.4%) | ***989<br>(–2.6%)*** | n/a | 991<br>(–2.4%) | n/a | 992<br>(–2.3%) | 991<br>(–2.3%) |
+| [Kloop](https://kloop.kg/) | 199 | 182<br>(–8.6%) | ***176<br>(–11.8%)*** | 187<br>(–5.9%) | 179<br>(–9.9%) | n/a | 183<br>(–8.3%) | 187<br>(–6.2%) |
+| [KoRo](https://www.koro.com/) | 830 | 777<br>(–6.4%) | ***765<br>(–7.8%)*** | n/a | 775<br>(–6.7%) | n/a | 787<br>(–5.1%) | 800<br>(–3.6%) |
+| [La Quadrature du Net](https://www.laquadrature.net/) | 54 | 46<br>(–14.8%) | 43<br>(–20.2%) | 48<br>(–11.8%) | ***43<br>(–20.4%)*** | n/a | 47<br>(–13.2%) | 46<br>(–14%) |
+| [Ladybird](https://ladybird.org/) | 37 | 35<br>(–6.1%) | ***35<br>(–6.8%)*** | 35<br>(–5.4%) | 35<br>(–6.2%) | n/a | 35<br>(–5.9%) | 35<br>(–5.3%) |
+| [Leanpub](https://leanpub.com/) | 530 | 519<br>(–2%) | 508<br>(–4.1%) | n/a | ***506<br>(–4.6%)*** | n/a | 521<br>(–1.8%) | 522<br>(–1.6%) |
+| [Legal Resources Centre](https://lrc.org.za/) | 262 | 259<br>(–1.3%) | ***249<br>(–5%)*** | 260<br>(–0.8%) | 251<br>(–4.5%) | n/a | 259<br>(–1.2%) | 260<br>(–0.9%) |
 | [Legge Stanca](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2004-01-17&atto.codiceRedazionale=004G0015&elenco30giorni=false) | 17 | 12<br>(–30.6%) | ***12<br>(–31.4%)*** | 12<br>(–27%) | 12<br>(–30.2%) | n/a | 12<br>(–30.1%) | 12<br>(–27.5%) |
-| [Mada Masr](https://www.madamasr.com/en/) | 175 | 152<br>(–13.4%) | ***91<br>(–48.1%)*** | 153<br>(–12.4%) | 148<br>(–15.7%) | n/a | 152<br>(–13.3%) | 152<br>(–13%) |
-| [Mastodon](https://mastodon.social/explore) | 46 | 43<br>(–7.1%) | ***43<br>(–7.1%)*** | 44<br>(–3.5%) | 43<br>(–6.7%) | n/a | 43<br>(–6.7%) | 44<br>(–3.7%) |
-| [MDN](https://developer.mozilla.org/en-US/) | 119 | 70<br>(–41.2%) | ***69<br>(–41.8%)*** | 73<br>(–38.7%) | 71<br>(–40.3%) | n/a | 70<br>(–41.1%) | 73<br>(–39.1%) |
-| [Médecins Sans Frontières](https://www.msf.org/) | 350 | 303<br>(–13.3%) | ***297<br>(–15%)*** | n/a | 302<br>(–13.5%) | n/a | 308<br>(–12%) | 308<br>(–12%) |
-| [Media Foundation for West Africa](https://mfwa.org/) | 332 | 301<br>(–9.3%) | ***294<br>(–11.3%)*** | n/a | 298<br>(–10.3%) | n/a | 301<br>(–9.1%) | 307<br>(–7.3%) |
-| [Mistral AI](https://mistral.ai/) | 314 | 302<br>(–4%) | ***249<br>(–20.9%)*** | n/a | 264<br>(–16.1%) | n/a | 305<br>(–2.9%) | 313<br>(–0.3%) |
-| [Mondoweiss](https://mondoweiss.net/) | 131 | 119<br>(–9.6%) | ***115<br>(–11.9%)*** | 119<br>(–9%) | 116<br>(–11.7%) | n/a | 119<br>(–9.6%) | 119<br>(–8.9%) |
+| [Mada Masr](https://www.madamasr.com/en/) | 172 | 149<br>(–13.5%) | ***90<br>(–47.6%)*** | 151<br>(–12.5%) | 145<br>(–16%) | n/a | 149<br>(–13.5%) | 150<br>(–13.2%) |
+| [Mastodon](https://mastodon.social/explore) | 36 | 34<br>(–8%) | ***34<br>(–8%)*** | 35<br>(–4.1%) | 34<br>(–8%) | n/a | 34<br>(–7.9%) | 35<br>(–4.3%) |
+| [MDN](https://developer.mozilla.org/en-US/) | 117 | 68<br>(–41.5%) | ***68<br>(–42.2%)*** | 71<br>(–39%) | 69<br>(–40.6%) | n/a | 68<br>(–41.4%) | 71<br>(–39.3%) |
+| [Médecins Sans Frontières](https://www.msf.org/) | 347 | 301<br>(–13.4%) | ***295<br>(–15.1%)*** | n/a | 300<br>(–13.6%) | n/a | 305<br>(–12.1%) | 305<br>(–12.1%) |
+| [Media Foundation for West Africa](https://mfwa.org/) | 326 | 295<br>(–9.5%) | ***289<br>(–11.5%)*** | n/a | 292<br>(–10.4%) | n/a | 296<br>(–9.3%) | 302<br>(–7.4%) |
+| [Meduza](https://meduza.io/en) | 182 | 180<br>(–1%) | ***180<br>(–1.2%)*** | 181<br>(–0.7%) | 180<br>(–0.9%) | n/a | 180<br>(–0.8%) | 180<br>(–0.7%) |
+| [Mistral AI](https://mistral.ai/) | 298 | 286<br>(–4.1%) | ***241<br>(–19.3%)*** | n/a | 254<br>(–14.7%) | n/a | 290<br>(–2.8%) | 295<br>(–1%) |
+| [Mondoweiss](https://mondoweiss.net/) | 126 | 113<br>(–10.1%) | ***110<br>(–12.5%)*** | 114<br>(–9.4%) | 110<br>(–12.3%) | n/a | 113<br>(–10.1%) | 114<br>(–9.3%) |
 | [Mozilla](https://www.mozilla.org/) | 47 | 35<br>(–24.3%) | ***35<br>(–26%)*** | 36<br>(–22.1%) | 35<br>(–25.8%) | n/a | 35<br>(–25.5%) | 36<br>(–22.9%) |
-| [netzpolitik.org](https://netzpolitik.org/) | 334 | 309<br>(–7.3%) | ***308<br>(–7.8%)*** | n/a | 308<br>(–7.8%) | n/a | 310<br>(–7.1%) | 311<br>(–6.8%) |
-| [Nextcloud](https://nextcloud.com/) | 236 | 211<br>(–10.6%) | ***206<br>(–12.7%)*** | 217<br>(–8.3%) | 208<br>(–12.1%) | n/a | 212<br>(–10.2%) | 213<br>(–9.8%) |
-| [Nikkei](https://www.nikkei.com/) | 698 | 651<br>(–6.7%) | ***633<br>(–9.3%)*** | n/a | 648<br>(–7.1%) | n/a | 651<br>(–6.7%) | 688<br>(–1.4%) |
-| [noyb](https://noyb.eu/en) | 47 | 35<br>(–25%) | ***35<br>(–26%)*** | 36<br>(–23.3%) | 35<br>(–25.7%) | n/a | 35<br>(–25%) | 36<br>(–23.6%) |
+| [netzpolitik.org](https://netzpolitik.org/) | 346 | 320<br>(–7.3%) | 320<br>(–7.6%) | n/a | ***319<br>(–7.6%)*** | n/a | 321<br>(–7.1%) | 323<br>(–6.7%) |
+| [Nextcloud](https://nextcloud.com/) | 242 | 216<br>(–10.8%) | ***211<br>(–12.8%)*** | 221<br>(–8.5%) | 213<br>(–12%) | n/a | 217<br>(–10.3%) | 218<br>(–9.9%) |
+| [Nikkei](https://www.nikkei.com/) | 712 | 664<br>(–6.7%) | ***646<br>(–9.3%)*** | n/a | 661<br>(–7.1%) | n/a | 664<br>(–6.7%) | 702<br>(–1.3%) |
+| [noyb](https://noyb.eu/en) | 46 | 35<br>(–25.3%) | ***34<br>(–26.3%)*** | 35<br>(–23.6%) | 34<br>(–26%) | n/a | 35<br>(–25.3%) | 35<br>(–23.9%) |
 | [Omas gegen Rechts](https://www.omas-gegen-rechts.org/) | 123 | 119<br>(–3.8%) | 118<br>(–4.3%) | 120<br>(–2.8%) | ***117<br>(–5.3%)*** | n/a | 119<br>(–3.7%) | 120<br>(–2.9%) |
-| [Open Net Korea](https://www.opennetkorea.org/) | 325 | 318<br>(–1.9%) | ***316<br>(–2.5%)*** | n/a | 316<br>(–2.5%) | n/a | 318<br>(–1.9%) | 319<br>(–1.7%) |
+| [Open Net Korea](https://www.opennetkorea.org/) | 365 | 362<br>(–0.9%) | ***360<br>(–1.5%)*** | n/a | 360<br>(–1.5%) | n/a | 362<br>(–0.9%) | 363<br>(–0.7%) |
 | [Open Rights Group](https://www.openrightsgroup.org/) | 110 | 103<br>(–5.9%) | ***97<br>(–11.5%)*** | 104<br>(–5.1%) | 97<br>(–11.2%) | n/a | 103<br>(–5.6%) | 104<br>(–5.2%) |
-| [Opera](https://www.opera.com/) | 192 | 142<br>(–26.1%) | ***140<br>(–27%)*** | 144<br>(–25.3%) | 142<br>(–26.2%) | n/a | 143<br>(–25.9%) | 143<br>(–25.8%) |
-| [OSCE](https://www.osce.org/) | 177 | 145<br>(–17.8%) | ***144<br>(–18.4%)*** | 149<br>(–15.8%) | 148<br>(–16.5%) | n/a | 147<br>(–16.8%) | 149<br>(–15.7%) |
+| [OpenMedia](https://openmedia.org/) | 58 | 49<br>(–14.8%) | ***47<br>(–18.3%)*** | 50<br>(–13.4%) | 49<br>(–14.7%) | n/a | 49<br>(–14.3%) | 50<br>(–13.6%) |
+| [Opera](https://www.opera.com/) | 193 | 143<br>(–26.2%) | ***141<br>(–27.1%)*** | 144<br>(–25.3%) | 142<br>(–26.3%) | n/a | 143<br>(–25.9%) | 143<br>(–25.9%) |
+| [OSCE](https://www.osce.org/) | 175 | 144<br>(–18%) | ***143<br>(–18.5%)*** | 147<br>(–15.9%) | 146<br>(–16.6%) | n/a | 146<br>(–16.9%) | 147<br>(–15.8%) |
 | [OZeWAI](https://ozewai.org/) | 146 | 142<br>(–3%) | ***141<br>(–3.6%)*** | 143<br>(–2.1%) | 141<br>(–3.5%) | n/a | 142<br>(–3%) | 143<br>(–2.2%) |
-| [Página 12](https://www.pagina12.com.ar/) | 877 | 881<br>(+0.4%) | ***865<br>(–1.4%)*** | n/a | 866<br>(–1.3%) | n/a | 870<br>(–0.8%) | 872<br>(–0.6%) |
-| [Paradigm Initiative](https://paradigmhq.org/) | 425 | 361<br>(–15.1%) | ***351<br>(–17.4%)*** | n/a | 355<br>(–16.4%) | n/a | 362<br>(–14.9%) | 400<br>(–5.9%) |
-| [PC Watch](https://pc.watch.impress.co.jp/) | 168 | 159<br>(–5.1%) | ***156<br>(–7.2%)*** | 164<br>(–2.6%) | 156<br>(–6.9%) | n/a | 159<br>(–5.1%) | 164<br>(–2.5%) |
-| [Piccalilli](https://piccalil.li/) | 78 | 75<br>(–4.5%) | ***75<br>(–4.8%)*** | 77<br>(–2.3%) | 75<br>(–4.2%) | n/a | 75<br>(–4%) | 77<br>(–2.4%) |
+| [Página 12](https://www.pagina12.com.ar/) | 931 | 938<br>(+0.7%) | ***918<br>(–1.5%)*** | n/a | 919<br>(–1.3%) | n/a | 923<br>(–0.9%) | 925<br>(–0.7%) |
+| [Paradigm Initiative](https://paradigmhq.org/) | 427 | 362<br>(–15.2%) | ***352<br>(–17.5%)*** | n/a | 356<br>(–16.5%) | n/a | 363<br>(–15%) | 401<br>(–5.9%) |
+| [PC Watch](https://pc.watch.impress.co.jp/) | 181 | 172<br>(–5.1%) | ***168<br>(–7.1%)*** | 177<br>(–2.6%) | 169<br>(–6.8%) | n/a | 172<br>(–5.1%) | 177<br>(–2.5%) |
+| [Piccalilli](https://piccalil.li/) | 80 | 76<br>(–4.6%) | ***76<br>(–4.7%)*** | 78<br>(–2.3%) | 76<br>(–4.1%) | n/a | 76<br>(–4.1%) | 78<br>(–2.4%) |
 | [Pollicy](https://pollicy.org/) | 83 | 60<br>(–27.7%) | ***59<br>(–29.6%)*** | 63<br>(–24.7%) | 61<br>(–26.5%) | n/a | 62<br>(–25.3%) | 63<br>(–24.6%) |
-| [Proton](https://proton.me/) | 425 | 391<br>(–8.1%) | 387<br>(–8.9%) | n/a | ***383<br>(–9.8%)*** | n/a | 393<br>(–7.6%) | 416<br>(–2%) |
-| [Qiita](https://qiita.com/) | 369 | 358<br>(–2.9%) | ***358<br>(–3%)*** | n/a | 359<br>(–2.7%) | n/a | 359<br>(–2.7%) | 362<br>(–1.9%) |
+| [Proton](https://proton.me/) | 435 | 400<br>(–8%) | 396<br>(–9%) | n/a | ***392<br>(–9.9%)*** | n/a | 403<br>(–7.5%) | 427<br>(–2%) |
+| [Public Eye](https://www.publiceye.ch/en) | 289 | 190<br>(–34.5%) | ***79<br>(–72.6%)*** | 191<br>(–34.1%) | 188<br>(–34.9%) | n/a | 190<br>(–34.4%) | 190<br>(–34.4%) |
+| [Qiita](https://qiita.com/) | 428 | 416<br>(–2.9%) | ***416<br>(–3%)*** | n/a | 417<br>(–2.5%) | n/a | 417<br>(–2.5%) | 420<br>(–1.9%) |
 | [Qooxdoo](https://qooxdoo.org/) | 37 | 28<br>(–23.4%) | ***28<br>(–25.3%)*** | 32<br>(–13.5%) | 31<br>(–16.3%) | n/a | 29<br>(–21.5%) | 30<br>(–19.5%) |
-| [Qwant](https://www.qwant.com/) | 154 | 151<br>(–1.7%) | ***151<br>(–1.7%)*** | 152<br>(–1.1%) | 152<br>(–1.2%) | n/a | 152<br>(–1.2%) | 152<br>(–1.2%) |
+| [Qwant](https://www.qwant.com/) | 137 | 134<br>(–1.9%) | ***134<br>(–2%)*** | 135<br>(–1.2%) | 135<br>(–1.4%) | n/a | 135<br>(–1.4%) | 135<br>(–1.3%) |
 | [R3D](https://r3d.mx/) | 309 | 305<br>(–1.4%) | 304<br>(–1.6%) | n/a | ***304<br>(–1.6%)*** | n/a | 305<br>(–1.4%) | 305<br>(–1.3%) |
-| [Rappler](https://www.rappler.com/) | 788 | 744<br>(–5.6%) | ***737<br>(–6.5%)*** | n/a | 751<br>(–4.7%) | n/a | 752<br>(–4.6%) | 760<br>(–3.6%) |
+| [Rappler](https://www.rappler.com/) | 796 | 752<br>(–5.6%) | ***745<br>(–6.4%)*** | n/a | 759<br>(–4.6%) | n/a | 760<br>(–4.5%) | 768<br>(–3.5%) |
 | [REJECT AIPAC](https://rejectaipac.org/) | 71 | 69<br>(–2.3%) | ***67<br>(–6%)*** | 69<br>(–2%) | 67<br>(–5.3%) | n/a | 69<br>(–2.2%) | 69<br>(–2%) |
+| [Reporters Without Borders](https://rsf.org/en) | 114 | 104<br>(–9.3%) | ***103<br>(–9.9%)*** | 106<br>(–7.2%) | 104<br>(–9.4%) | n/a | 104<br>(–9.3%) | 106<br>(–7.4%) |
 | [Research ICT Africa](https://researchictafrica.net/) | 183 | 170<br>(–7.4%) | ***168<br>(–8.2%)*** | 174<br>(–4.9%) | 170<br>(–7.4%) | n/a | 171<br>(–6.7%) | 174<br>(–4.9%) |
-| [RIPE NCC](https://www.ripe.net/) | 134 | 91<br>(–32.1%) | ***84<br>(–37.3%)*** | 93<br>(–30.6%) | 84<br>(–37.2%) | n/a | 91<br>(–32.1%) | 94<br>(–30.1%) |
-| [SAFEnet](https://safenet.or.id/) | 812 | 783<br>(–3.5%) | ***778<br>(–4.3%)*** | n/a | 783<br>(–3.6%) | n/a | 785<br>(–3.3%) | 791<br>(–2.6%) |
+| [RIPE NCC](https://www.ripe.net/) | 134 | 91<br>(–32%) | ***84<br>(–37.2%)*** | 93<br>(–30.5%) | 84<br>(–37.1%) | n/a | 91<br>(–32%) | 94<br>(–30%) |
+| [SAFEnet](https://safenet.or.id/) | 268 | 239<br>(–10.7%) | ***233<br>(–13%)*** | 247<br>(–7.6%) | 239<br>(–10.7%) | n/a | 241<br>(–10%) | 246<br>(–8%) |
 | [Scrum Guide](https://scrumguides.org/scrum-guide.html) | 34 | 31<br>(–9.8%) | ***30<br>(–10.9%)*** | 32<br>(–7.3%) | 30<br>(–10.7%) | n/a | 31<br>(–10%) | 31<br>(–7.8%) |
 | [SELFHTML](https://wiki.selfhtml.org/) | 21 | 18<br>(–13.3%) | ***18<br>(–14.7%)*** | 18<br>(–11%) | 18<br>(–14.5%) | n/a | 18<br>(–13.5%) | 18<br>(–11.4%) |
 | [SFLC.in](https://sflc.in/) | 213 | 208<br>(–2.4%) | ***205<br>(–3.4%)*** | 210<br>(–1.2%) | 207<br>(–2.7%) | n/a | 209<br>(–1.7%) | 210<br>(–1.1%) |
-| [SitePoint](https://www.sitepoint.com/) | 226 | 221<br>(–1.9%) | ***219<br>(–2.9%)*** | 224<br>(–0.7%) | 221<br>(–1.8%) | n/a | 223<br>(–1%) | 224<br>(–0.7%) |
-| [Smashing Magazine](https://www.smashingmagazine.com/) | 272 | 271<br>(–0.4%) | ***270<br>(–0.6%)*** | 272<br>(–0.1%) | 271<br>(–0.4%) | n/a | 271<br>(–0.4%) | 272<br>(0%) |
-| [SMEX](https://smex.org/) | 175 | 171<br>(–2.2%) | ***165<br>(–5.5%)*** | 172<br>(–1.6%) | 165<br>(–5.4%) | n/a | 171<br>(–2.1%) | 172<br>(–1.5%) |
-| [Startup-Verband](https://startupverband.de/) | 58 | 41<br>(–28.6%) | ***40<br>(–30.5%)*** | 42<br>(–27.2%) | 41<br>(–29.5%) | n/a | 41<br>(–28.1%) | 42<br>(–27.3%) |
-| [TAZ](https://taz.de/) | 420 | 390<br>(–7.2%) | ***367<br>(–12.8%)*** | n/a | 383<br>(–8.9%) | n/a | 390<br>(–7.2%) | 392<br>(–6.7%) |
-| [TEDIC](https://www.tedic.org/) | 98 | 88<br>(–10.5%) | ***86<br>(–12.2%)*** | 89<br>(–9.5%) | 88<br>(–10.6%) | n/a | 88<br>(–10.2%) | 88<br>(–10.1%) |
-| [TetraLogical](https://tetralogical.com/) | 93 | 86<br>(–7.7%) | ***85<br>(–8%)*** | 87<br>(–5.9%) | 87<br>(–6.4%) | n/a | 87<br>(–6.2%) | 87<br>(–6%) |
-| [The Daily Star](https://www.thedailystar.net/) | 272 | 219<br>(–19.6%) | ***217<br>(–20.4%)*** | 224<br>(–17.9%) | 220<br>(–19.4%) | n/a | 220<br>(–19.2%) | 221<br>(–18.7%) |
-| [The Kyiv Independent](https://kyivindependent.com/) | 400 | 390<br>(–2.5%) | ***385<br>(–3.9%)*** | n/a | 388<br>(–3.1%) | n/a | 392<br>(–2.1%) | 396<br>(–1%) |
-| [The Left](https://left.eu/) | 128 | 113<br>(–11.9%) | ***109<br>(–14.5%)*** | 117<br>(–8.3%) | 111<br>(–13%) | n/a | 113<br>(–11.5%) | 117<br>(–8.4%) |
-| [The Register](https://www.theregister.com/) | 1110 | 885<br>(–20.3%) | ***834<br>(–24.9%)*** | n/a | 853<br>(–23.1%) | n/a | 889<br>(–20%) | 890<br>(–19.9%) |
-| [The Spinoff](https://thespinoff.co.nz/) | 483 | 466<br>(–3.5%) | ***444<br>(–8.1%)*** | n/a | 448<br>(–7.4%) | n/a | 474<br>(–2%) | 477<br>(–1.2%) |
-| [Threema](https://threema.com/en) | 700 | 470<br>(–32.8%) | ***365<br>(–47.8%)*** | n/a | 471<br>(–32.8%) | n/a | 494<br>(–29.5%) | 371<br>(–47%) |
-| [Toss Tech](https://toss.tech/) | 298 | 295<br>(–0.7%) | ***295<br>(–0.9%)*** | 296<br>(–0.5%) | 295<br>(–0.8%) | n/a | 295<br>(–0.7%) | 296<br>(–0.6%) |
-| [TPGi](https://www.tpgi.com/) | 195 | 173<br>(–11.3%) | ***172<br>(–11.5%)*** | 179<br>(–8.2%) | 176<br>(–9.9%) | n/a | 176<br>(–9.7%) | 179<br>(–8.2%) |
-| [Track AIPAC](https://www.trackaipac.com/) | 59 | 56<br>(–4.9%) | ***56<br>(–5.4%)*** | 57<br>(–3.3%) | 56<br>(–5%) | n/a | 56<br>(–4.8%) | 57<br>(–3.3%) |
-| [United Nations](https://www.un.org/en/) | 162 | 139<br>(–14.1%) | ***134<br>(–17.1%)*** | 141<br>(–12.9%) | 135<br>(–16.8%) | n/a | 139<br>(–14.3%) | 140<br>(–13.1%) |
-| [Vivaldi](https://vivaldi.com/) | 79 | 69<br>(–12.5%) | ***68<br>(–13.1%)*** | 70<br>(–10.7%) | 69<br>(–12%) | n/a | 69<br>(–12%) | 70<br>(–10.7%) |
-| [W3C](https://www.w3.org/) | 48 | 39<br>(–19.8%) | ***39<br>(–20.1%)*** | 40<br>(–18.4%) | 39<br>(–19.7%) | n/a | 39<br>(–19.7%) | 40<br>(–18.3%) |
-| [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) | 260 | 244<br>(–5.9%) | ***240<br>(–7.4%)*** | 248<br>(–4.5%) | 241<br>(–7.2%) | n/a | 244<br>(–5.9%) | 248<br>(–4.5%) |
-| [WordPress Blog](https://wordpress.com/blog/) | 225 | 205<br>(–8.9%) | ***203<br>(–9.7%)*** | 209<br>(–7.2%) | 205<br>(–8.9%) | n/a | 206<br>(–8.3%) | 209<br>(–7.1%) |
-| [Yle](https://yle.fi/) | 555 | 550<br>(–1%) | ***524<br>(–5.7%)*** | n/a | 528<br>(–4.8%) | n/a | 550<br>(–0.9%) | 550<br>(–1%) |
-| [報導者](https://www.twreporter.org/) | 344 | 341<br>(–1%) | ***332<br>(–3.6%)*** | n/a | 338<br>(–1.8%) | n/a | 342<br>(–0.6%) | 342<br>(–0.5%) |
-| [博客园](https://www.cnblogs.com/) | 80 | 55<br>(–31.4%) | ***54<br>(–32.2%)*** | 58<br>(–28%) | 57<br>(–29.2%) | n/a | 57<br>(–28.6%) | 58<br>(–28%) |
-| [稀土掘金](https://juejin.cn/) | 77 | 74<br>(–4.7%) | ***72<br>(–6.9%)*** | 75<br>(–3.3%) | 74<br>(–4%) | n/a | 74<br>(–3.9%) | 75<br>(–3.5%) |
-| **Sites processed (of sites overall)** |  | 124/124 | 124/124 | 86/124 | 124/124 | n/a | 124/124 | 124/124 |
-| **Average processing time** |  | 22 ms | 16 ms | 194 ms<br>(estimate) | 31 ms | n/a | ***4.9 ms*** | 103 ms |
-| **Median processing time** |  | 11 ms | 7.9 ms | 201 ms<br>(estimate) | 16 ms | n/a | ***2.0 ms*** | 33 ms |
-| **Average result (KB)** | 334 | 307<br>(–8%) | ***299<br>(–10.4%)*** | 325<br>(–2.8%) | 304<br>(–9%) | n/a | 308<br>(–7.6%) | 311<br>(–6.8%) |
+| [SitePoint](https://www.sitepoint.com/) | 228 | 223<br>(–1.9%) | ***221<br>(–2.9%)*** | 226<br>(–0.7%) | 224<br>(–1.8%) | n/a | 225<br>(–1%) | 226<br>(–0.7%) |
+| [Smashing Magazine](https://www.smashingmagazine.com/) | 289 | 288<br>(–0.4%) | ***288<br>(–0.6%)*** | 289<br>(–0.1%) | 288<br>(–0.4%) | n/a | 288<br>(–0.4%) | 290<br>(0%) |
+| [SMEX](https://smex.org/) | 178 | 174<br>(–2.2%) | ***169<br>(–5.4%)*** | 176<br>(–1.6%) | 169<br>(–5.3%) | n/a | 175<br>(–2.1%) | 176<br>(–1.5%) |
+| [Solidar](https://www.solidar.org/) | 363 | 354<br>(–2.6%) | ***351<br>(–3.2%)*** | n/a | 354<br>(–2.5%) | n/a | 355<br>(–2.1%) | 357<br>(–1.6%) |
+| [Startup-Verband](https://startupverband.de/) | 59 | 42<br>(–28.7%) | ***41<br>(–30.6%)*** | 43<br>(–27.3%) | 41<br>(–29.6%) | n/a | 42<br>(–28.3%) | 43<br>(–27.4%) |
+| [TAZ](https://taz.de/) | 406 | 378<br>(–6.8%) | ***356<br>(–12.3%)*** | n/a | 372<br>(–8.3%) | n/a | 378<br>(–6.8%) | 380<br>(–6.3%) |
+| [TEDIC](https://www.tedic.org/) | 99 | 88<br>(–10.5%) | ***87<br>(–12.2%)*** | 89<br>(–9.4%) | 88<br>(–10.6%) | n/a | 88<br>(–10.2%) | 89<br>(–10.1%) |
+| [TetraLogical](https://tetralogical.com/) | 93 | 86<br>(–7.7%) | ***85<br>(–8%)*** | 87<br>(–5.9%) | 87<br>(–6.4%) | n/a | 87<br>(–6.2%) | 87<br>(–5.9%) |
+| [The Daily Star](https://www.thedailystar.net/) | 281 | 224<br>(–20.3%) | ***222<br>(–21.1%)*** | 229<br>(–18.6%) | 225<br>(–20.1%) | n/a | 226<br>(–19.8%) | 227<br>(–19.4%) |
+| [The Kyiv Independent](https://kyivindependent.com/) | 399 | 390<br>(–2.4%) | ***384<br>(–3.7%)*** | n/a | 387<br>(–3%) | n/a | 391<br>(–2.1%) | 395<br>(–1%) |
+| [The Left](https://left.eu/) | 165 | 145<br>(–12%) | ***141<br>(–14.5%)*** | 152<br>(–7.8%) | 143<br>(–13.2%) | n/a | 146<br>(–11.6%) | 152<br>(–7.9%) |
+| [The Register](https://www.theregister.com/) | 1118 | 893<br>(–20.1%) | ***841<br>(–24.7%)*** | n/a | 861<br>(–23%) | n/a | 896<br>(–19.8%) | 897<br>(–19.7%) |
+| [The Spinoff](https://thespinoff.co.nz/) | 496 | 479<br>(–3.5%) | ***457<br>(–8%)*** | n/a | 460<br>(–7.2%) | n/a | 486<br>(–2%) | 490<br>(–1.2%) |
+| [Threema](https://threema.com/en) | 694 | 465<br>(–33%) | ***362<br>(–47.8%)*** | n/a | 465<br>(–32.9%) | n/a | 489<br>(–29.6%) | 368<br>(–47%) |
+| [Toss Tech](https://toss.tech/) | 303 | 301<br>(–0.7%) | ***300<br>(–0.8%)*** | 301<br>(–0.5%) | 300<br>(–0.8%) | n/a | 301<br>(–0.7%) | 301<br>(–0.6%) |
+| [TPGi](https://www.tpgi.com/) | 369 | 353<br>(–4.4%) | ***351<br>(–4.9%)*** | n/a | 355<br>(–3.9%) | n/a | 355<br>(–3.9%) | 360<br>(–2.5%) |
+| [Track AIPAC](https://www.trackaipac.com/) | 59 | 56<br>(–5%) | ***56<br>(–5.5%)*** | 57<br>(–3.3%) | 56<br>(–5.1%) | n/a | 56<br>(–4.8%) | 57<br>(–3.3%) |
+| [Triodos Bank](https://www.triodos.com/en) | 82 | 79<br>(–4.2%) | ***78<br>(–4.7%)*** | 80<br>(–2.8%) | 79<br>(–4.4%) | n/a | 79<br>(–4%) | 79<br>(–4%) |
+| [Tuta](https://tuta.com/) | 247 | 231<br>(–6.5%) | ***229<br>(–7.1%)*** | 239<br>(–3.1%) | 233<br>(–5.5%) | n/a | 233<br>(–5.5%) | 239<br>(–3.4%) |
+| [United Nations](https://www.un.org/en/) | 163 | 140<br>(–14%) | ***135<br>(–17%)*** | 142<br>(–12.8%) | 135<br>(–16.8%) | n/a | 140<br>(–14.3%) | 141<br>(–13.1%) |
+| [Vivaldi](https://vivaldi.com/) | 79 | 69<br>(–12.6%) | ***69<br>(–13.2%)*** | 71<br>(–10.8%) | 70<br>(–12.1%) | n/a | 70<br>(–12%) | 71<br>(–10.7%) |
+| [W3C](https://www.w3.org/) | 48 | 38<br>(–20%) | ***38<br>(–20.3%)*** | 39<br>(–18.6%) | 38<br>(–19.9%) | n/a | 38<br>(–19.9%) | 39<br>(–18.5%) |
+| [Wikimedia Foundation](https://wikimediafoundation.org/) | 230 | 219<br>(–4.9%) | ***218<br>(–5.3%)*** | 222<br>(–3.6%) | 219<br>(–4.8%) | n/a | 220<br>(–4.5%) | 222<br>(–3.7%) |
+| [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) | 254 | 239<br>(–6%) | ***235<br>(–7.5%)*** | 242<br>(–4.5%) | 235<br>(–7.3%) | n/a | 238<br>(–6%) | 242<br>(–4.6%) |
+| [WordPress Blog](https://wordpress.com/blog/) | 229 | 208<br>(–9.1%) | ***206<br>(–9.9%)*** | 212<br>(–7.4%) | 208<br>(–9.1%) | n/a | 209<br>(–8.5%) | 212<br>(–7.3%) |
+| [Yle](https://yle.fi/) | 499 | 494<br>(–1.1%) | ***469<br>(–6%)*** | n/a | 473<br>(–5.1%) | n/a | 494<br>(–1%) | 494<br>(–1%) |
+| [報導者](https://www.twreporter.org/) | 342 | 339<br>(–1%) | ***330<br>(–3.6%)*** | n/a | 336<br>(–1.8%) | n/a | 340<br>(–0.6%) | 340<br>(–0.5%) |
+| [博客园](https://www.cnblogs.com/) | 78 | 54<br>(–31.6%) | ***53<br>(–32.5%)*** | 56<br>(–28.3%) | 55<br>(–29.4%) | n/a | 56<br>(–28.8%) | 56<br>(–28.2%) |
+| [稀土掘金](https://juejin.cn/) | 78 | 74<br>(–4.7%) | ***73<br>(–6.8%)*** | 75<br>(–3.3%) | 75<br>(–4%) | n/a | 75<br>(–3.9%) | 75<br>(–3.5%) |
+| **Sites processed (of sites overall)** |  | 139/139 | 139/139 | 96/139 | 139/139 | n/a | 139/139 | 139/139 |
+| **Average processing time** |  | 23 ms | 16 ms | 308 ms<br>(estimate) | 32 ms | n/a | ***4.9 ms*** | 99 ms |
+| **Median processing time** |  | 12 ms | 8.0 ms | 207 ms<br>(estimate) | 16 ms | n/a | ***2.1 ms*** | 35 ms |
+| **Average result (KB)** | 356 | 330<br>(–7.2%) | ***322<br>(–9.5%)*** | 346<br>(–2.6%) | 327<br>(–8%) | n/a | 331<br>(–6.9%) | 334<br>(–6.1%) |
 
 ## 2. Maximum Minification Compared
 
 | Site | Original Size (KB) | [@swc/html](https://github.com/swc-project/swc) | [HTML Minifier](https://github.com/j9t/html-minifier) | [html­com­pressor.­com](https://htmlcompressor.com/) | [htmlnano](https://github.com/maltsev/htmlnano) | [minify](https://github.com/tdewolff/minify) | [minify-html](https://github.com/wilsonzlin/minify-html) | [minimize](https://github.com/Swaagie/minimize) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Minifier Test](https://hell.meiert.org/core/html/minifier-test.html) | 105 | 81<br>(–23.2%) | ***78<br>(–25.8%)*** | 84<br>(–19.6%) | 79<br>(–24.9%) | 82<br>(–21.7%) | 81<br>(–23.2%) | 90<br>(–14.6%) |
-| [A List Apart](https://alistapart.com/) | 64 | 57<br>(–10.9%) | 41<br>(–35.2%) | 58<br>(–9.9%) | ***39<br>(–38.7%)*** | 57<br>(–10.3%) | 57<br>(–11.4%) | 59<br>(–7.1%) |
-| [accessibility.nl](https://www.accessibility.nl/) | 136 | 112<br>(–17.9%) | 108<br>(–20.9%) | 113<br>(–16.9%) | ***107<br>(–21.1%)*** | 112<br>(–17.6%) | 112<br>(–17.6%) | 113<br>(–16.8%) |
-| [African Declaration on Internet Rights](https://africaninternetrights.net/) | 62 | 50<br>(–20.1%) | ***49<br>(–21.3%)*** | 51<br>(–19.1%) | 49<br>(–21%) | 50<br>(–20.1%) | 50<br>(–20%) | 50<br>(–19.5%) |
-| [AfricTivistes](https://www.africtivistes.org/) | 457 | 404<br>(–11.5%) | 393<br>(–13.9%) | n/a | ***388<br>(–14.9%)*** | 407<br>(–10.8%) | 408<br>(–10.7%) | 449<br>(–1.6%) |
-| [Al-Haq](https://www.alhaq.org/) | 90 | 49<br>(–45.2%) | 42<br>(–53.7%) | 49<br>(–45.6%) | ***40<br>(–55.5%)*** | 47<br>(–47.1%) | 51<br>(–43.1%) | 64<br>(–29%) |
-| [Amnesty International Australia](https://www.amnesty.org.au/) | 196 | 157<br>(–19.6%) | 122<br>(–37.5%) | 158<br>(–19.1%) | ***118<br>(–39.5%)*** | n/a | 160<br>(–18.2%) | 173<br>(–11.4%) |
-| [BBC](https://www.bbc.co.uk/) | 708 | 663<br>(–6.5%) | ***651<br>(–8.1%)*** | n/a | 653<br>(–7.8%) | 675<br>(–4.7%) | 664<br>(–6.3%) | 703<br>(–0.8%) |
-| [Bits of Freedom](https://www.bitsoffreedom.nl/) | 102 | 84<br>(–17.3%) | ***67<br>(–34.7%)*** | 87<br>(–15.1%) | 68<br>(–33.2%) | 83<br>(–18.4%) | 84<br>(–17.3%) | 87<br>(–14.7%) |
+| [A List Apart](https://alistapart.com/) | 65 | 58<br>(–10.8%) | 43<br>(–34.6%) | 59<br>(–9.8%) | ***41<br>(–38%)*** | 59<br>(–10.1%) | 58<br>(–11.2%) | 61<br>(–7%) |
+| [accessibility.nl](https://www.accessibility.nl/) | 137 | 112<br>(–18%) | 108<br>(–20.9%) | 113<br>(–17%) | ***108<br>(–21.2%)*** | 112<br>(–17.7%) | 112<br>(–17.7%) | 114<br>(–16.9%) |
+| [African Declaration on Internet Rights](https://africaninternetrights.net/) | 62 | 50<br>(–20.2%) | ***49<br>(–21.4%)*** | 50<br>(–19.1%) | 49<br>(–21.1%) | 50<br>(–20.1%) | 50<br>(–20.1%) | 50<br>(–19.6%) |
+| [AfricTivistes](https://www.africtivistes.org/) | 476 | 421<br>(–11.6%) | 409<br>(–14.1%) | n/a | ***404<br>(–15%)*** | 424<br>(–11%) | 425<br>(–10.8%) | 468<br>(–1.6%) |
+| [Al-Haq](https://www.alhaq.org/) | 90 | 49<br>(–45.1%) | 42<br>(–53.5%) | 49<br>(–45.5%) | ***40<br>(–55.4%)*** | 48<br>(–47%) | 51<br>(–43%) | 64<br>(–29%) |
+| [Amnesty International](https://www.amnesty.org/en/) | 119 | 108<br>(–9.8%) | 68<br>(–42.8%) | 109<br>(–8.3%) | ***68<br>(–43.1%)*** | 108<br>(–9.5%) | 108<br>(–9.2%) | 117<br>(–1.9%) |
+| [Amnesty International Australia](https://www.amnesty.org.au/) | 191 | 154<br>(–19.2%) | 120<br>(–37%) | 154<br>(–19%) | ***117<br>(–38.7%)*** | n/a | 156<br>(–17.9%) | 168<br>(–11.6%) |
+| [Association for Progressive Communications](https://www.apc.org/) | 53 | 45<br>(–15%) | ***44<br>(–17.9%)*** | 46<br>(–13%) | 44<br>(–16.9%) | 46<br>(–13.8%) | 46<br>(–14.1%) | 46<br>(–13.4%) |
+| [BBC](https://www.bbc.co.uk/) | 685 | 641<br>(–6.5%) | ***630<br>(–8%)*** | n/a | 633<br>(–7.7%) | 654<br>(–4.6%) | 642<br>(–6.3%) | 680<br>(–0.7%) |
+| [Bits of Freedom](https://www.bitsoffreedom.nl/) | 102 | 84<br>(–17.3%) | ***67<br>(–34.7%)*** | 86<br>(–15.1%) | 68<br>(–33.2%) | 83<br>(–18.4%) | 84<br>(–17.3%) | 87<br>(–14.7%) |
 | [BITV 2.0](https://www.gesetze-im-internet.de/bitv_2_0/BJNR184300011.html) | 36 | 33<br>(–8.6%) | ***32<br>(–10.4%)*** | 35<br>(–2.6%) | 32<br>(–9.6%) | 34<br>(–6.1%) | 33<br>(–9.4%) | 35<br>(–2.4%) |
-| [Canaltech](https://canaltech.com.br/) | 278 | 261<br>(–6.2%) | ***207<br>(–25.6%)*** | 275<br>(–1.3%) | 210<br>(–24.6%) | 261<br>(–6.2%) | 264<br>(–5.3%) | 275<br>(–1.2%) |
-| [CCC](https://www.ccc.de/) | 70 | 53<br>(–24.9%) | ***52<br>(–25.7%)*** | 55<br>(–21.8%) | 52<br>(–25.7%) | 53<br>(–24.8%) | 53<br>(–24.3%) | 55<br>(–21.8%) |
-| [CERN](https://home.cern/) | 292 | 262<br>(–10.3%) | 224<br>(–23.2%) | 269<br>(–7.7%) | ***213<br>(–27%)*** | 268<br>(–8.1%) | 263<br>(–9.8%) | 279<br>(–4.3%) |
-| [Citizen Lab](https://citizenlab.ca/) | 133 | 123<br>(–7.9%) | 89<br>(–33%) | 125<br>(–6.4%) | ***89<br>(–33.3%)*** | 122<br>(–8.3%) | 123<br>(–7.4%) | 127<br>(–4.7%) |
+| [Canaltech](https://canaltech.com.br/) | 275 | 258<br>(–6.2%) | ***204<br>(–25.9%)*** | 271<br>(–1.3%) | 207<br>(–24.8%) | 258<br>(–6.2%) | 260<br>(–5.3%) | 272<br>(–1.2%) |
+| [CCC](https://www.ccc.de/) | 71 | 53<br>(–24.9%) | ***53<br>(–25.7%)*** | 55<br>(–21.9%) | 53<br>(–25.7%) | 53<br>(–24.8%) | 54<br>(–24.4%) | 55<br>(–21.9%) |
+| [CERN](https://home.cern/) | 357 | 327<br>(–8.4%) | 283<br>(–20.8%) | n/a | ***273<br>(–23.3%)*** | 332<br>(–6.9%) | 328<br>(–8.2%) | 344<br>(–3.5%) |
+| [Citizen Lab](https://citizenlab.ca/) | 132 | 121<br>(–8%) | 88<br>(–33.4%) | 123<br>(–6.5%) | ***87<br>(–33.7%)*** | 121<br>(–8.4%) | 122<br>(–7.5%) | 125<br>(–4.7%) |
 | [Codeberg](https://codeberg.org/) | 34 | 30<br>(–9.7%) | 28<br>(–18.1%) | 31<br>(–9.3%) | ***28<br>(–18.4%)*** | 30<br>(–10.3%) | 30<br>(–9.9%) | 31<br>(–7.9%) |
 | [Coding Rights](https://codingrights.org/) | 123 | 103<br>(–16%) | ***81<br>(–34.3%)*** | 108<br>(–11.8%) | 83<br>(–32.6%) | 105<br>(–14.6%) | 105<br>(–14.6%) | 115<br>(–6%) |
-| [DeepSeek](https://www.deepseek.com/) | 113 | 107<br>(–5.2%) | ***84<br>(–25.2%)*** | 112<br>(–1.1%) | 85<br>(–24.9%) | 106<br>(–6.3%) | 108<br>(–4.4%) | 112<br>(–0.7%) |
-| [Derechos Digitales](https://www.derechosdigitales.org/) | 111 | 94<br>(–15.9%) | 66<br>(–40.6%) | 98<br>(–11.7%) | ***66<br>(–40.7%)*** | 93<br>(–16.6%) | 95<br>(–14.4%) | 101<br>(–9.7%) |
+| [Correctiv](https://correctiv.org/) | 318 | 289<br>(–9.1%) | ***260<br>(–18.3%)*** | n/a | 260<br>(–18.1%) | 292<br>(–8.2%) | 290<br>(–8.8%) | 295<br>(–7.2%) |
+| [DeepSeek](https://www.deepseek.com/) | 113 | 108<br>(–5.2%) | ***85<br>(–25.2%)*** | 112<br>(–1.1%) | 85<br>(–24.8%) | 106<br>(–6.3%) | 108<br>(–4.4%) | 113<br>(–0.7%) |
+| [Derechos Digitales](https://www.derechosdigitales.org/) | 112 | 96<br>(–14.2%) | 68<br>(–39.3%) | 99<br>(–11.8%) | ***68<br>(–39.3%)*** | 95<br>(–15%) | 98<br>(–12.8%) | 101<br>(–9.8%) |
 | [Digital Rights Foundation](https://digitalrightsfoundation.pk/) | 278 | 216<br>(–22.4%) | ***178<br>(–36.2%)*** | 266<br>(–4.6%) | 178<br>(–36%) | 216<br>(–22.3%) | 218<br>(–21.8%) | 270<br>(–3.1%) |
-| [Digital Rights Watch](https://digitalrightswatch.org.au/) | 23 | 16<br>(–30.3%) | 15<br>(–32.4%) | 16<br>(–28.9%) | ***15<br>(–32.6%)*** | 16<br>(–30.5%) | 16<br>(–30.4%) | 16<br>(–28.2%) |
-| [DIN](https://www.din.de/) | 256 | 175<br>(–31.7%) | ***134<br>(–47.7%)*** | n/a | 135<br>(–47.3%) | n/a | 176<br>(–31.1%) | 184<br>(–28%) |
-| [DLR](https://www.dlr.de/) | 547 | 512<br>(–6.5%) | 505<br>(–7.8%) | n/a | ***500<br>(–8.7%)*** | 505<br>(–7.8%) | 506<br>(–7.5%) | 544<br>(–0.5%) |
-| [dxsrc](https://dxsrc.org/) | 233 | 233<br>(0%) | ***226<br>(–3.1%)*** | 233<br>(–0.2%) | 226<br>(–3%) | 233<br>(0%) | 233<br>(0%) | 252<br>(+7.9%) |
-| [ECMAScript](https://tc39.es/ecma262/) | 7636 | 7168<br>(–6.1%) | ***7024<br>(–8%)*** | n/a | 7083<br>(–7.3%) | 7144<br>(–6.5%) | 7175<br>(–6%) | 7196<br>(–5.8%) |
-| [EDRi](https://edri.org/) | 85 | 75<br>(–11.8%) | ***56<br>(–34.7%)*** | 77<br>(–9.3%) | 56<br>(–33.8%) | 75<br>(–11.3%) | 76<br>(–10.6%) | 80<br>(–6.5%) |
-| [EFF](https://www.eff.org/) | 55 | 48<br>(–13.2%) | ***44<br>(–19.4%)*** | 49<br>(–10.1%) | 45<br>(–18.2%) | 47<br>(–13.3%) | 48<br>(–12.2%) | 49<br>(–9.8%) |
+| [Digital Rights Watch](https://digitalrightswatch.org.au/) | 23 | 16<br>(–30.4%) | 15<br>(–32.5%) | 16<br>(–29%) | ***15<br>(–32.7%)*** | 16<br>(–30.7%) | 16<br>(–30.5%) | 16<br>(–28.4%) |
+| [DIN](https://www.din.de/) | 255 | 174<br>(–31.7%) | ***133<br>(–47.7%)*** | n/a | 134<br>(–47.3%) | n/a | 175<br>(–31.1%) | 183<br>(–28%) |
+| [DLR](https://www.dlr.de/) | 547 | 512<br>(–6.5%) | 504<br>(–7.8%) | n/a | ***499<br>(–8.7%)*** | 504<br>(–7.8%) | 506<br>(–7.5%) | 544<br>(–0.5%) |
+| [dxsrc](https://dxsrc.org/) | 237 | 237<br>(0%) | ***230<br>(–3.1%)*** | 236<br>(–0.2%) | 230<br>(–3%) | 237<br>(0%) | 237<br>(0%) | 256<br>(+7.9%) |
+| [ECMAScript](https://tc39.es/ecma262/) | 7643 | 7175<br>(–6.1%) | ***7031<br>(–8%)*** | n/a | 7089<br>(–7.2%) | 7151<br>(–6.4%) | 7182<br>(–6%) | 7203<br>(–5.8%) |
+| [EDRi](https://edri.org/) | 86 | 76<br>(–11.7%) | ***56<br>(–34.5%)*** | 78<br>(–9.2%) | 57<br>(–33.7%) | 76<br>(–11.3%) | 77<br>(–10.5%) | 80<br>(–6.5%) |
+| [EFF](https://www.eff.org/) | 53 | 46<br>(–13.5%) | ***43<br>(–20.1%)*** | 48<br>(–10.4%) | 43<br>(–18.8%) | 46<br>(–13.6%) | 47<br>(–12.6%) | 48<br>(–10.1%) |
 | [eMAG](https://emag.governoeletronico.gov.br/) | 240 | 192<br>(–20%) | ***188<br>(–21.6%)*** | 205<br>(–14.5%) | 200<br>(–16.6%) | 200<br>(–16.6%) | 188<br>(–21.4%) | 205<br>(–14.6%) |
-| [European Alternatives](https://european-alternatives.eu/) | 50 | 33<br>(–33.9%) | ***31<br>(–38%)*** | 33<br>(–33%) | 31<br>(–37.8%) | 33<br>(–33.9%) | 33<br>(–33.5%) | 33<br>(–33%) |
-| [European Green Party](https://europeangreens.eu/) | 445 | 433<br>(–2.8%) | 113<br>(–74.6%) | n/a | ***112<br>(–74.9%)*** | 436<br>(–2%) | 432<br>(–2.9%) | 443<br>(–0.5%) |
-| [European Left Alliance](https://leftalliance.eu/) | 298 | 282<br>(–5.4%) | 245<br>(–17.7%) | n/a | ***241<br>(–19.1%)*** | 280<br>(–6%) | 282<br>(–5.2%) | 289<br>(–3%) |
-| [European Network Against Racism](https://www.enar-eu.org/) | 211 | 195<br>(–7.7%) | ***142<br>(–32.6%)*** | 200<br>(–5.3%) | 144<br>(–32%) | 198<br>(–6.5%) | 196<br>(–7.3%) | 205<br>(–2.7%) |
-| [Fairphone](https://www.fairphone.com/) | 155 | 92<br>(–40.8%) | ***82<br>(–47.2%)*** | n/a | 86<br>(–44.5%) | 91<br>(–41%) | 93<br>(–39.7%) | 97<br>(–37.2%) |
-| [FAZ](https://www.faz.net/aktuell/) | 1395 | 1266<br>(–9.3%) | 1158<br>(–16.9%) | n/a | ***1148<br>(–17.7%)*** | 1335<br>(–4.3%) | 1330<br>(–4.6%) | 1335<br>(–4.2%) |
-| [Folha de S.Paulo](https://www.folha.uol.com.br/) | 944 | 799<br>(–15.4%) | ***682<br>(–27.7%)*** | n/a | 723<br>(–23.5%) | 784<br>(–17%) | 818<br>(–13.3%) | 819<br>(–13.3%) |
-| [Foundation for Media Alternatives](https://fma.ph/) | 121 | 111<br>(–8.4%) | 69<br>(–42.9%) | 114<br>(–5.9%) | ***68<br>(–44%)*** | 113<br>(–7.2%) | 113<br>(–7.2%) | 117<br>(–3.7%) |
-| [French Tech](https://lafrenchtech.gouv.fr/) | 187 | 130<br>(–30.7%) | ***56<br>(–69.9%)*** | 132<br>(–29.5%) | 56<br>(–69.8%) | 131<br>(–29.9%) | 130<br>(–30.5%) | 138<br>(–26.4%) |
-| [Front-End Social](https://front-end.social/) | 54 | 49<br>(–8.6%) | ***46<br>(–14%)*** | 52<br>(–4%) | 47<br>(–13.6%) | 51<br>(–5.8%) | 50<br>(–7.6%) | 52<br>(–3.8%) |
+| [European Alternatives](https://european-alternatives.eu/) | 50 | 33<br>(–33.9%) | ***31<br>(–38%)*** | 33<br>(–32.9%) | 31<br>(–37.7%) | 33<br>(–33.9%) | 33<br>(–33.5%) | 33<br>(–33%) |
+| [European Green Party](https://europeangreens.eu/) | 448 | 436<br>(–2.7%) | 115<br>(–74.3%) | n/a | ***114<br>(–74.6%)*** | 439<br>(–2%) | 435<br>(–2.9%) | 445<br>(–0.5%) |
+| [European Left Alliance](https://leftalliance.eu/) | 297 | 281<br>(–5.1%) | 243<br>(–17.9%) | n/a | ***240<br>(–19.1%)*** | 279<br>(–6.1%) | 282<br>(–4.9%) | 288<br>(–3%) |
+| [European Network Against Racism](https://www.enar-eu.org/) | 212 | 196<br>(–7.7%) | ***143<br>(–32.7%)*** | 201<br>(–5.3%) | 144<br>(–32.2%) | 199<br>(–6.5%) | 197<br>(–7.3%) | 206<br>(–2.7%) |
+| [Fairphone](https://www.fairphone.com/) | 155 | 94<br>(–39%) | ***83<br>(–46.4%)*** | n/a | 86<br>(–44.8%) | 94<br>(–39.3%) | 96<br>(–37.9%) | 101<br>(–34.9%) |
+| [FAZ](https://www.faz.net/aktuell/) | 1515 | 1386<br>(–8.5%) | 1276<br>(–15.8%) | n/a | ***1265<br>(–16.5%)*** | 1455<br>(–3.9%) | 1451<br>(–4.2%) | 1456<br>(–3.9%) |
+| [Folha de S.Paulo](https://www.folha.uol.com.br/) | 926 | 784<br>(–15.4%) | ***672<br>(–27.4%)*** | n/a | 711<br>(–23.3%) | 771<br>(–16.8%) | 804<br>(–13.2%) | 804<br>(–13.2%) |
+| [Foundation for Media Alternatives](https://fma.ph/) | 122 | 112<br>(–8.4%) | 69<br>(–43.2%) | 115<br>(–5.9%) | ***68<br>(–44.4%)*** | 113<br>(–7.2%) | 113<br>(–7.2%) | 118<br>(–3.6%) |
+| [Framasoft](https://framasoft.org/) | 72 | 64<br>(–10.9%) | ***58<br>(–19.4%)*** | 68<br>(–5.1%) | 59<br>(–18%) | 65<br>(–9.4%) | 64<br>(–10.9%) | 68<br>(–5.1%) |
+| [French Tech](https://lafrenchtech.gouv.fr/) | 187 | 130<br>(–30.6%) | ***56<br>(–69.9%)*** | 132<br>(–29.4%) | 56<br>(–69.8%) | 131<br>(–29.8%) | 130<br>(–30.4%) | 138<br>(–26.4%) |
+| [Front-End Social](https://front-end.social/) | 37 | 33<br>(–9.2%) | ***33<br>(–9.7%)*** | 35<br>(–4.4%) | 33<br>(–9.7%) | 35<br>(–5.5%) | 34<br>(–8.3%) | 35<br>(–4.2%) |
 | [Gaza Maps](https://gazamaps.com/) | 15 | 12<br>(–19.3%) | ***10<br>(–31%)*** | 12<br>(–18.2%) | 10<br>(–30.4%) | 12<br>(–19.2%) | 12<br>(–19.1%) | 12<br>(–18.4%) |
-| [Ground News](https://ground.news/) | 2660 | 2483<br>(–6.6%) | ***2400<br>(–9.8%)*** | n/a | 2424<br>(–8.9%) | 2485<br>(–6.6%) | 2484<br>(–6.6%) | 2646<br>(–0.5%) |
-| [heise online](https://www.heise.de/) | 860 | 839<br>(–2.5%) | ***815<br>(–5.2%)*** | n/a | 822<br>(–4.4%) | 824<br>(–4.2%) | 841<br>(–2.2%) | 845<br>(–1.8%) |
-| [Hiperderecho](https://hiperderecho.org/) | 62 | 55<br>(–11.8%) | 34<br>(–46%) | 57<br>(–7.9%) | ***33<br>(–46.6%)*** | 56<br>(–9%) | 55<br>(–11%) | 60<br>(–3.1%) |
-| [Hong Kong Free Press](https://hongkongfp.com/) | 396 | 363<br>(–8.4%) | ***312<br>(–21.3%)*** | n/a | 313<br>(–20.9%) | 365<br>(–8%) | 367<br>(–7.4%) | 375<br>(–5.3%) |
+| [Ground News](https://ground.news/) | 4618 | 4290<br>(–7.1%) | ***4208<br>(–8.9%)*** | n/a | 4228<br>(–8.4%) | 4287<br>(–7.2%) | 4286<br>(–7.2%) | 4603<br>(–0.3%) |
+| [heise online](https://www.heise.de/) | 895 | 873<br>(–2.4%) | ***850<br>(–5%)*** | n/a | 857<br>(–4.2%) | 858<br>(–4.1%) | 876<br>(–2.1%) | 879<br>(–1.7%) |
+| [Hiperderecho](https://hiperderecho.org/) | 62 | 54<br>(–11.9%) | 33<br>(–46.3%) | 57<br>(–8%) | ***33<br>(–46.9%)*** | 56<br>(–9.1%) | 55<br>(–11%) | 60<br>(–3.2%) |
+| [Hong Kong Free Press](https://hongkongfp.com/) | 394 | 360<br>(–8.6%) | ***309<br>(–21.5%)*** | n/a | 311<br>(–21.2%) | 362<br>(–8.2%) | 364<br>(–7.6%) | 373<br>(–5.3%) |
 | [HTML 3.2](https://www.w3.org/TR/2018/SPSD-html32-20180315/) | 123 | 119<br>(–2.9%) | ***119<br>(–3.4%)*** | 121<br>(–1.3%) | 120<br>(–2.5%) | 121<br>(–1.6%) | 119<br>(–2.8%) | 123<br>(+0.5%) |
-| [HTML Living Standard](https://html.spec.whatwg.org/multipage/) | 152 | 151<br>(–0.3%) | ***151<br>(–0.4%)*** | 151<br>(–0.3%) | 151<br>(–0.4%) | 151<br>(–0.3%) | 151<br>(–0.3%) | 157<br>(+3.8%) |
-| [Human Rights Watch](https://www.hrw.org/) | 278 | 232<br>(–16.5%) | ***220<br>(–20.7%)*** | 239<br>(–14.1%) | 222<br>(–20.3%) | 233<br>(–16%) | 236<br>(–15.2%) | 239<br>(–14%) |
-| [IETF](https://www.ietf.org/) | 83 | 33<br>(–59.7%) | ***31<br>(–62.6%)*** | 35<br>(–58.2%) | 32<br>(–61.9%) | 33<br>(–60.1%) | 34<br>(–59.7%) | 34<br>(–58.5%) |
-| [Igalia](https://www.igalia.com/) | 45 | 34<br>(–24.5%) | 33<br>(–26.4%) | 34<br>(–23.4%) | ***33<br>(–27%)*** | 34<br>(–25.2%) | 34<br>(–24.4%) | 35<br>(–22.4%) |
-| [iLaw](https://www.ilaw.or.th/) | 410 | 350<br>(–14.7%) | ***288<br>(–29.9%)*** | n/a | 299<br>(–27.1%) | 351<br>(–14.4%) | 357<br>(–12.9%) | 387<br>(–5.6%) |
-| [InfoQ China](https://www.infoq.cn/) | 676 | 648<br>(–4.1%) | 583<br>(–13.7%) | n/a | ***489<br>(–27.7%)*** | 649<br>(–4%) | 648<br>(–4.1%) | 654<br>(–3.3%) |
-| [inkyfada](https://inkyfada.com/fr/) | 336 | 290<br>(–13.8%) | ***217<br>(–35.3%)*** | n/a | 230<br>(–31.6%) | 287<br>(–14.5%) | 294<br>(–12.4%) | 300<br>(–10.6%) |
-| [Intervozes](https://intervozes.org.br/) | 152 | 136<br>(–10.3%) | ***119<br>(–21.5%)*** | 143<br>(–6%) | 120<br>(–21%) | 136<br>(–10%) | 138<br>(–8.9%) | 144<br>(–4.9%) |
-| [iTnews](https://www.itnews.com.au/) | 139 | 80<br>(–42.5%) | ***76<br>(–45.4%)*** | 83<br>(–40.2%) | 78<br>(–44%) | 82<br>(–41.4%) | 80<br>(–42.3%) | 83<br>(–40.5%) |
-| [ITWeb](https://www.itweb.co.za/) | 326 | 296<br>(–9.3%) | 173<br>(–47%) | n/a | ***172<br>(–47.4%)*** | 301<br>(–7.6%) | 300<br>(–8%) | 306<br>(–6.3%) |
-| [Jinbonet](https://act.jinbo.net/) | 414 | 342<br>(–17.3%) | 176<br>(–57.4%) | n/a | ***169<br>(–59.1%)*** | 346<br>(–16.3%) | 342<br>(–17.3%) | 402<br>(–2.9%) |
-| [KDE](https://kde.org/) | 51 | 50<br>(–1.5%) | 44<br>(–14.4%) | 51<br>(–0.8%) | ***44<br>(–14.4%)*** | 51<br>(–0.6%) | 50<br>(–1.6%) | 51<br>(0%) |
-| [Kenya Human Rights Commission](https://www.khrc.or.ke/) | 242 | 214<br>(–11.7%) | 210<br>(–13.3%) | 233<br>(–4%) | ***209<br>(–13.8%)*** | 217<br>(–10.6%) | 227<br>(–6.2%) | 227<br>(–6.5%) |
-| [Kloop](https://kloop.kg/) | 196 | 158<br>(–19.5%) | ***126<br>(–35.5%)*** | 178<br>(–9.3%) | 128<br>(–34.5%) | 168<br>(–14%) | 160<br>(–18.4%) | 183<br>(–6.3%) |
-| [KoRo](https://www.koro.com/) | 765 | 712<br>(–6.9%) | ***698<br>(–8.7%)*** | n/a | 704<br>(–8%) | 725<br>(–5.2%) | 722<br>(–5.6%) | 737<br>(–3.6%) |
-| [La Quadrature du Net](https://www.laquadrature.net/) | 53 | 42<br>(–20.7%) | 26<br>(–50.5%) | 44<br>(–17.3%) | ***25<br>(–53.6%)*** | 44<br>(–17.5%) | 43<br>(–19%) | 45<br>(–14.3%) |
-| [Ladybird](https://ladybird.org/) | 34 | 32<br>(–6.1%) | 31<br>(–8.3%) | 32<br>(–5.6%) | ***31<br>(–8.4%)*** | 32<br>(–6.4%) | 32<br>(–5.9%) | 32<br>(–4.9%) |
-| [Leanpub](https://leanpub.com/) | 518 | 489<br>(–5.6%) | 471<br>(–9.1%) | n/a | ***469<br>(–9.5%)*** | 492<br>(–5%) | 490<br>(–5.4%) | 510<br>(–1.6%) |
-| [Legal Resources Centre](https://lrc.org.za/) | 169 | 163<br>(–3.5%) | ***133<br>(–20.9%)*** | 165<br>(–2.4%) | 134<br>(–20.6%) | 163<br>(–3.3%) | 163<br>(–3.5%) | 166<br>(–1.3%) |
+| [HTML Living Standard](https://html.spec.whatwg.org/multipage/) | 152 | 151<br>(–0.3%) | ***151<br>(–0.4%)*** | 151<br>(–0.3%) | 151<br>(–0.4%) | 151<br>(–0.3%) | 151<br>(–0.2%) | 157<br>(+3.8%) |
+| [Human Rights Watch](https://www.hrw.org/) | 283 | 236<br>(–16.4%) | ***223<br>(–21%)*** | 243<br>(–13.9%) | 225<br>(–20.6%) | 238<br>(–15.8%) | 240<br>(–15%) | 244<br>(–13.8%) |
+| [IETF](https://www.ietf.org/) | 83 | 34<br>(–59.4%) | ***31<br>(–62.4%)*** | 35<br>(–58%) | 32<br>(–61.6%) | 34<br>(–59.8%) | 34<br>(–59.4%) | 35<br>(–58.3%) |
+| [Igalia](https://www.igalia.com/) | 45 | 33<br>(–25%) | 33<br>(–26.7%) | 34<br>(–23.7%) | ***32<br>(–27.4%)*** | 33<br>(–25.6%) | 33<br>(–24.9%) | 34<br>(–22.6%) |
+| [iLaw](https://www.ilaw.or.th/) | 410 | 350<br>(–14.7%) | ***287<br>(–29.9%)*** | n/a | 299<br>(–27%) | 351<br>(–14.4%) | 357<br>(–12.9%) | 387<br>(–5.6%) |
+| [Infomaniak](https://www.infomaniak.com/en) | 2637 | 2617<br>(–0.7%) | 447<br>(–83%) | n/a | ***441<br>(–83.3%)*** | 2619<br>(–0.7%) | 2620<br>(–0.6%) | 2630<br>(–0.3%) |
+| [InfoQ China](https://www.infoq.cn/) | 684 | 656<br>(–4.1%) | 591<br>(–13.6%) | n/a | ***498<br>(–27.3%)*** | 657<br>(–3.9%) | 657<br>(–4%) | 662<br>(–3.3%) |
+| [inkyfada](https://inkyfada.com/fr/) | 300 | 260<br>(–13.1%) | ***192<br>(–35.8%)*** | n/a | 203<br>(–32.4%) | 258<br>(–13.9%) | 264<br>(–11.8%) | 269<br>(–10.2%) |
+| [Intervozes](https://intervozes.org.br/) | 151 | 136<br>(–10.3%) | ***119<br>(–21.5%)*** | 142<br>(–6%) | 120<br>(–21%) | 136<br>(–10%) | 138<br>(–9%) | 144<br>(–4.9%) |
+| [iTnews](https://www.itnews.com.au/) | 140 | 80<br>(–42.9%) | ***76<br>(–45.8%)*** | 83<br>(–40.6%) | 78<br>(–44.3%) | 81<br>(–41.7%) | 80<br>(–42.8%) | 83<br>(–40.8%) |
+| [ITWeb](https://www.itweb.co.za/) | 338 | 307<br>(–9.2%) | 182<br>(–46.1%) | n/a | ***181<br>(–46.5%)*** | 313<br>(–7.6%) | 312<br>(–7.9%) | 317<br>(–6.3%) |
+| [Jinbonet](https://act.jinbo.net/) | 414 | 342<br>(–17.3%) | 176<br>(–57.4%) | n/a | ***169<br>(–59.2%)*** | 347<br>(–16.3%) | 342<br>(–17.3%) | 402<br>(–2.9%) |
+| [Kathmandu Post](https://kathmandupost.com/) | 117 | 108<br>(–7.9%) | ***98<br>(–16.6%)*** | 109<br>(–6.7%) | 101<br>(–13.8%) | 106<br>(–9.2%) | 111<br>(–5.3%) | 115<br>(–2.1%) |
+| [KDE](https://kde.org/) | 51 | 51<br>(–1.5%) | 44<br>(–14.4%) | 51<br>(–0.8%) | ***44<br>(–14.4%)*** | 51<br>(–0.6%) | 51<br>(–1.6%) | 51<br>(0%) |
+| [Kenya Human Rights Commission](https://www.khrc.or.ke/) | 271 | 241<br>(–10.8%) | 238<br>(–12.2%) | 259<br>(–4.3%) | ***236<br>(–12.6%)*** | 244<br>(–9.8%) | 254<br>(–6.3%) | 253<br>(–6.5%) |
+| [KICTANet](https://www.kictanet.or.ke/) | 1015 | 965<br>(–4.9%) | 938<br>(–7.6%) | n/a | ***927<br>(–8.7%)*** | 968<br>(–4.7%) | 963<br>(–5.1%) | 991<br>(–2.3%) |
+| [Kloop](https://kloop.kg/) | 199 | 161<br>(–19.1%) | ***130<br>(–35%)*** | 181<br>(–9.2%) | 132<br>(–33.9%) | 172<br>(–13.8%) | 163<br>(–18.1%) | 187<br>(–6.2%) |
+| [KoRo](https://www.koro.com/) | 830 | 773<br>(–6.8%) | ***758<br>(–8.7%)*** | n/a | 764<br>(–7.9%) | 787<br>(–5.2%) | 783<br>(–5.6%) | 800<br>(–3.6%) |
+| [La Quadrature du Net](https://www.laquadrature.net/) | 54 | 43<br>(–21.1%) | 27<br>(–50.1%) | 45<br>(–17.5%) | ***25<br>(–53%)*** | 44<br>(–17.9%) | 44<br>(–19.1%) | 46<br>(–14%) |
+| [Ladybird](https://ladybird.org/) | 37 | 35<br>(–6.4%) | 34<br>(–9.2%) | 35<br>(–6%) | ***34<br>(–9.7%)*** | 35<br>(–6.6%) | 35<br>(–6.3%) | 35<br>(–5.3%) |
+| [Leanpub](https://leanpub.com/) | 530 | 501<br>(–5.6%) | 483<br>(–9%) | n/a | ***480<br>(–9.4%)*** | 504<br>(–5%) | 502<br>(–5.4%) | 522<br>(–1.6%) |
+| [Legal Resources Centre](https://lrc.org.za/) | 262 | 254<br>(–3.2%) | 216<br>(–17.8%) | 258<br>(–1.7%) | ***208<br>(–20.9%)*** | 256<br>(–2.6%) | 254<br>(–3.2%) | 260<br>(–0.9%) |
 | [Legge Stanca](https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2004-01-17&atto.codiceRedazionale=004G0015&elenco30giorni=false) | 17 | 9<br>(–45.8%) | ***9<br>(–47.8%)*** | 10<br>(–42.7%) | 9<br>(–47.1%) | 9<br>(–45.8%) | 10<br>(–40.3%) | 12<br>(–27.5%) |
-| [Mada Masr](https://www.madamasr.com/en/) | 175 | 144<br>(–17.8%) | ***65<br>(–62.8%)*** | 147<br>(–15.9%) | 119<br>(–32%) | 143<br>(–18.1%) | 146<br>(–16.7%) | 152<br>(–13%) |
-| [Mastodon](https://mastodon.social/explore) | 46 | 42<br>(–8.1%) | ***39<br>(–14.4%)*** | 44<br>(–3.8%) | 40<br>(–14%) | 43<br>(–5.7%) | 43<br>(–7%) | 44<br>(–3.7%) |
-| [MDN](https://developer.mozilla.org/en-US/) | 119 | 70<br>(–41.3%) | 68<br>(–42.9%) | 73<br>(–38.7%) | ***62<br>(–47.9%)*** | 70<br>(–41.1%) | 70<br>(–41.1%) | 73<br>(–39.1%) |
-| [Médecins Sans Frontières](https://www.msf.org/) | 350 | 302<br>(–13.6%) | ***220<br>(–37.1%)*** | n/a | 222<br>(–36.6%) | 280<br>(–19.9%) | 307<br>(–12%) | 308<br>(–12%) |
-| [Media Foundation for West Africa](https://mfwa.org/) | 332 | 293<br>(–11.5%) | ***238<br>(–28.1%)*** | n/a | 253<br>(–23.6%) | 289<br>(–12.7%) | 295<br>(–10.9%) | 307<br>(–7.3%) |
-| [Mistral AI](https://mistral.ai/) | 314 | 298<br>(–5.2%) | ***180<br>(–42.8%)*** | n/a | 187<br>(–40.5%) | 291<br>(–7.5%) | 303<br>(–3.6%) | 313<br>(–0.3%) |
-| [Mondoweiss](https://mondoweiss.net/) | 131 | 115<br>(–12.5%) | 96<br>(–26.6%) | 117<br>(–10.6%) | ***96<br>(–26.7%)*** | 116<br>(–11.8%) | 115<br>(–12%) | 119<br>(–8.9%) |
+| [Mada Masr](https://www.madamasr.com/en/) | 172 | 141<br>(–17.9%) | ***65<br>(–62.5%)*** | 145<br>(–16%) | 116<br>(–32.4%) | 141<br>(–18.2%) | 143<br>(–16.8%) | 150<br>(–13.2%) |
+| [Mastodon](https://mastodon.social/explore) | 36 | 33<br>(–9.3%) | ***33<br>(–9.8%)*** | 35<br>(–4.4%) | 33<br>(–9.7%) | 34<br>(–5.5%) | 33<br>(–8.3%) | 35<br>(–4.3%) |
+| [MDN](https://developer.mozilla.org/en-US/) | 117 | 68<br>(–41.6%) | 66<br>(–43.2%) | 71<br>(–39%) | ***60<br>(–48.4%)*** | 68<br>(–41.5%) | 68<br>(–41.5%) | 71<br>(–39.3%) |
+| [Médecins Sans Frontières](https://www.msf.org/) | 347 | 300<br>(–13.7%) | ***217<br>(–37.4%)*** | n/a | 219<br>(–36.8%) | 278<br>(–20.1%) | 305<br>(–12.1%) | 305<br>(–12.1%) |
+| [Media Foundation for West Africa](https://mfwa.org/) | 326 | 289<br>(–11.4%) | ***240<br>(–26.3%)*** | n/a | 255<br>(–21.7%) | 284<br>(–12.9%) | 291<br>(–10.8%) | 302<br>(–7.4%) |
+| [Meduza](https://meduza.io/en) | 182 | 150<br>(–17.7%) | ***148<br>(–18.9%)*** | n/a | 148<br>(–18.7%) | 149<br>(–18.1%) | 151<br>(–17.1%) | 180<br>(–0.7%) |
+| [Mistral AI](https://mistral.ai/) | 298 | 282<br>(–5.3%) | ***179<br>(–39.9%)*** | n/a | 187<br>(–37.3%) | 273<br>(–8.3%) | 287<br>(–3.6%) | 295<br>(–1%) |
+| [Mondoweiss](https://mondoweiss.net/) | 126 | 110<br>(–12.5%) | 92<br>(–27.2%) | 112<br>(–11.1%) | ***91<br>(–27.4%)*** | 111<br>(–11.8%) | 111<br>(–12%) | 114<br>(–9.3%) |
 | [Mozilla](https://www.mozilla.org/) | 47 | 35<br>(–24.3%) | ***32<br>(–31.9%)*** | 36<br>(–22.1%) | 32<br>(–31.8%) | 35<br>(–25.2%) | 35<br>(–25.5%) | 36<br>(–22.9%) |
-| [netzpolitik.org](https://netzpolitik.org/) | 334 | 298<br>(–10.9%) | 250<br>(–25%) | n/a | ***249<br>(–25.4%)*** | 304<br>(–9%) | 298<br>(–10.6%) | 311<br>(–6.8%) |
-| [Nextcloud](https://nextcloud.com/) | 236 | 195<br>(–17.6%) | ***173<br>(–26.8%)*** | 202<br>(–14.6%) | 174<br>(–26.6%) | 195<br>(–17.3%) | 200<br>(–15.4%) | 213<br>(–9.8%) |
-| [Nikkei](https://www.nikkei.com/) | 698 | 648<br>(–7.1%) | ***615<br>(–11.9%)*** | n/a | 630<br>(–9.7%) | 673<br>(–3.5%) | 651<br>(–6.7%) | 688<br>(–1.4%) |
-| [noyb](https://noyb.eu/en) | 47 | 35<br>(–25%) | ***34<br>(–27.3%)*** | 36<br>(–23.3%) | 34<br>(–26.9%) | 35<br>(–24.9%) | 35<br>(–25%) | 36<br>(–23.6%) |
+| [netzpolitik.org](https://netzpolitik.org/) | 346 | 308<br>(–10.8%) | 262<br>(–24.2%) | n/a | ***260<br>(–24.8%)*** | 315<br>(–9%) | 309<br>(–10.5%) | 323<br>(–6.7%) |
+| [Nextcloud](https://nextcloud.com/) | 242 | 199<br>(–17.6%) | ***177<br>(–26.7%)*** | 207<br>(–14.6%) | 178<br>(–26.4%) | 200<br>(–17.3%) | 205<br>(–15.4%) | 218<br>(–9.9%) |
+| [Nikkei](https://www.nikkei.com/) | 712 | 661<br>(–7.1%) | ***627<br>(–11.9%)*** | n/a | 642<br>(–9.7%) | 686<br>(–3.5%) | 664<br>(–6.7%) | 702<br>(–1.3%) |
+| [noyb](https://noyb.eu/en) | 46 | 35<br>(–25.3%) | ***34<br>(–27.7%)*** | 35<br>(–23.6%) | 34<br>(–27.3%) | 35<br>(–25.2%) | 35<br>(–25.3%) | 35<br>(–23.9%) |
 | [Omas gegen Rechts](https://www.omas-gegen-rechts.org/) | 123 | 113<br>(–8.3%) | 68<br>(–44.9%) | 116<br>(–5.8%) | ***64<br>(–47.9%)*** | 114<br>(–7.3%) | 114<br>(–7.7%) | 120<br>(–2.9%) |
-| [Open Net Korea](https://www.opennetkorea.org/) | 325 | 311<br>(–4%) | 115<br>(–64.6%) | n/a | ***107<br>(–67.2%)*** | 315<br>(–3.1%) | 312<br>(–3.9%) | 319<br>(–1.7%) |
+| [Open Net Korea](https://www.opennetkorea.org/) | 365 | 354<br>(–3.3%) | 122<br>(–66.5%) | n/a | ***118<br>(–67.8%)*** | 359<br>(–1.8%) | 354<br>(–3.1%) | 363<br>(–0.7%) |
 | [Open Rights Group](https://www.openrightsgroup.org/) | 110 | 97<br>(–11.2%) | 60<br>(–45.5%) | 102<br>(–7.2%) | ***58<br>(–46.7%)*** | 100<br>(–8.7%) | 98<br>(–10.9%) | 104<br>(–5.2%) |
-| [Opera](https://www.opera.com/) | 192 | 137<br>(–28.7%) | ***89<br>(–53.7%)*** | 143<br>(–25.7%) | 91<br>(–52.9%) | 141<br>(–26.7%) | 138<br>(–28.2%) | 143<br>(–25.8%) |
-| [OSCE](https://www.osce.org/) | 177 | 145<br>(–17.9%) | ***142<br>(–19.8%)*** | 149<br>(–15.9%) | 145<br>(–18.1%) | 148<br>(–16.6%) | 147<br>(–16.9%) | 149<br>(–15.7%) |
-| [OZeWAI](https://ozewai.org/) | 146 | 135<br>(–7.9%) | 85<br>(–41.5%) | 139<br>(–4.7%) | ***81<br>(–44.8%)*** | 138<br>(–5.5%) | 135<br>(–7.7%) | 143<br>(–2.2%) |
-| [Página 12](https://www.pagina12.com.ar/) | 877 | 840<br>(–4.3%) | 791<br>(–9.8%) | n/a | ***788<br>(–10.1%)*** | 823<br>(–6.1%) | 825<br>(–5.9%) | 872<br>(–0.6%) |
-| [Paradigm Initiative](https://paradigmhq.org/) | 425 | 348<br>(–18.2%) | ***305<br>(–28.2%)*** | n/a | 307<br>(–27.7%) | 351<br>(–17.4%) | 351<br>(–17.4%) | 400<br>(–5.9%) |
-| [PC Watch](https://pc.watch.impress.co.jp/) | 168 | 140<br>(–16.4%) | ***132<br>(–21.5%)*** | 148<br>(–11.8%) | 132<br>(–21.2%) | 140<br>(–16.7%) | 144<br>(–14.5%) | 164<br>(–2.5%) |
-| [Piccalilli](https://piccalil.li/) | 78 | 74<br>(–5.7%) | 64<br>(–18.2%) | 76<br>(–3%) | ***62<br>(–21.3%)*** | 73<br>(–6.6%) | 75<br>(–4.9%) | 77<br>(–2.4%) |
-| [Pollicy](https://pollicy.org/) | 83 | 60<br>(–28%) | ***46<br>(–44.8%)*** | 62<br>(–25%) | 48<br>(–42%) | 58<br>(–30.6%) | 62<br>(–25.6%) | 63<br>(–24.6%) |
-| [Proton](https://proton.me/) | 425 | 380<br>(–10.5%) | 373<br>(–12.3%) | n/a | ***370<br>(–13%)*** | 384<br>(–9.6%) | 388<br>(–8.7%) | 416<br>(–2%) |
-| [Qiita](https://qiita.com/) | 369 | 351<br>(–4.9%) | ***312<br>(–15.4%)*** | n/a | 316<br>(–14.3%) | 355<br>(–3.8%) | 353<br>(–4.4%) | 362<br>(–1.9%) |
+| [OpenMedia](https://openmedia.org/) | 58 | 49<br>(–14.9%) | ***46<br>(–20.8%)*** | 50<br>(–13.6%) | 48<br>(–17.1%) | 49<br>(–14.5%) | 49<br>(–14.4%) | 50<br>(–13.6%) |
+| [Opera](https://www.opera.com/) | 193 | 137<br>(–28.9%) | ***89<br>(–53.8%)*** | 143<br>(–25.8%) | 91<br>(–53%) | 141<br>(–26.9%) | 138<br>(–28.3%) | 143<br>(–25.9%) |
+| [OSCE](https://www.osce.org/) | 175 | 144<br>(–18%) | ***140<br>(–19.9%)*** | 147<br>(–16%) | 143<br>(–18.2%) | 146<br>(–16.7%) | 145<br>(–17%) | 147<br>(–15.8%) |
+| [OZeWAI](https://ozewai.org/) | 146 | 135<br>(–7.9%) | 86<br>(–41.5%) | 140<br>(–4.7%) | ***81<br>(–44.8%)*** | 138<br>(–5.5%) | 135<br>(–7.7%) | 143<br>(–2.2%) |
+| [Página 12](https://www.pagina12.com.ar/) | 931 | 894<br>(–4%) | 840<br>(–9.8%) | n/a | ***838<br>(–10%)*** | 874<br>(–6.1%) | 876<br>(–6%) | 925<br>(–0.7%) |
+| [Paradigm Initiative](https://paradigmhq.org/) | 427 | 348<br>(–18.3%) | ***305<br>(–28.4%)*** | n/a | 307<br>(–27.9%) | 352<br>(–17.4%) | 352<br>(–17.5%) | 401<br>(–5.9%) |
+| [PC Watch](https://pc.watch.impress.co.jp/) | 181 | 153<br>(–15.7%) | ***144<br>(–20.6%)*** | 161<br>(–11.1%) | 144<br>(–20.4%) | 152<br>(–15.9%) | 156<br>(–13.9%) | 177<br>(–2.5%) |
+| [Piccalilli](https://piccalil.li/) | 80 | 75<br>(–5.8%) | 65<br>(–17.9%) | 77<br>(–3%) | ***64<br>(–19.2%)*** | 74<br>(–6.6%) | 76<br>(–4.9%) | 78<br>(–2.4%) |
+| [Pollicy](https://pollicy.org/) | 83 | 60<br>(–28%) | ***46<br>(–44.7%)*** | 62<br>(–25%) | 48<br>(–42%) | 58<br>(–30.6%) | 62<br>(–25.6%) | 63<br>(–24.6%) |
+| [Proton](https://proton.me/) | 435 | 390<br>(–10.4%) | 381<br>(–12.4%) | n/a | ***378<br>(–13.1%)*** | 394<br>(–9.5%) | 398<br>(–8.6%) | 427<br>(–2%) |
+| [Public Eye](https://www.publiceye.ch/en) | 289 | 188<br>(–35.2%) | ***77<br>(–73.5%)*** | 189<br>(–34.8%) | 186<br>(–35.9%) | 187<br>(–35.4%) | 189<br>(–34.8%) | 190<br>(–34.4%) |
+| [Qiita](https://qiita.com/) | 428 | 408<br>(–4.7%) | ***347<br>(–19%)*** | n/a | 353<br>(–17.5%) | 410<br>(–4.3%) | 411<br>(–4%) | 420<br>(–1.9%) |
 | [Qooxdoo](https://qooxdoo.org/) | 37 | 28<br>(–23.4%) | ***21<br>(–42.5%)*** | 32<br>(–13.5%) | 22<br>(–41.7%) | 28<br>(–24.1%) | 29<br>(–21.5%) | 30<br>(–19.5%) |
-| [Qwant](https://www.qwant.com/) | 154 | 135<br>(–11.8%) | ***129<br>(–15.8%)*** | 152<br>(–1.2%) | 130<br>(–15.2%) | 135<br>(–12.3%) | 136<br>(–11.5%) | 152<br>(–1.2%) |
+| [Qwant](https://www.qwant.com/) | 137 | 121<br>(–11.8%) | ***115<br>(–16.3%)*** | 135<br>(–1.4%) | 116<br>(–15.6%) | 120<br>(–12.3%) | 121<br>(–11.4%) | 135<br>(–1.3%) |
 | [R3D](https://r3d.mx/) | 309 | 297<br>(–4%) | 107<br>(–65.3%) | n/a | ***106<br>(–65.6%)*** | 301<br>(–2.6%) | 297<br>(–4%) | 305<br>(–1.3%) |
-| [Rappler](https://www.rappler.com/) | 788 | 727<br>(–7.7%) | ***452<br>(–42.6%)*** | n/a | 456<br>(–42.1%) | 724<br>(–8.1%) | 736<br>(–6.6%) | 760<br>(–3.6%) |
+| [Rappler](https://www.rappler.com/) | 796 | 735<br>(–7.7%) | ***459<br>(–42.3%)*** | n/a | 463<br>(–41.8%) | 732<br>(–8.1%) | 743<br>(–6.6%) | 768<br>(–3.5%) |
 | [REJECT AIPAC](https://rejectaipac.org/) | 71 | 64<br>(–9.1%) | 44<br>(–37.6%) | 66<br>(–6.6%) | ***43<br>(–39.2%)*** | 66<br>(–7.4%) | 65<br>(–8.1%) | 69<br>(–2%) |
+| [Reporters Without Borders](https://rsf.org/en) | 114 | 104<br>(–9.4%) | ***95<br>(–17.4%)*** | 106<br>(–7.2%) | 95<br>(–17.1%) | 104<br>(–9.5%) | 104<br>(–9.3%) | 106<br>(–7.4%) |
 | [Research ICT Africa](https://researchictafrica.net/) | 183 | 164<br>(–10.4%) | 141<br>(–22.9%) | 171<br>(–6.6%) | ***140<br>(–23.6%)*** | 165<br>(–9.8%) | 166<br>(–9.3%) | 174<br>(–4.9%) |
-| [RIPE NCC](https://www.ripe.net/) | 134 | 91<br>(–32.2%) | ***83<br>(–37.9%)*** | 93<br>(–30.7%) | 83<br>(–37.9%) | 91<br>(–32.2%) | 91<br>(–32.2%) | 94<br>(–30.1%) |
-| [SAFEnet](https://safenet.or.id/) | 812 | 658<br>(–19%) | 636<br>(–21.7%) | n/a | ***635<br>(–21.8%)*** | 651<br>(–19.8%) | 656<br>(–19.2%) | 791<br>(–2.6%) |
+| [RIPE NCC](https://www.ripe.net/) | 134 | 91<br>(–32.1%) | ***83<br>(–37.8%)*** | 93<br>(–30.6%) | 83<br>(–37.8%) | 91<br>(–32.1%) | 91<br>(–32.1%) | 94<br>(–30%) |
+| [SAFEnet](https://safenet.or.id/) | 268 | 233<br>(–12.9%) | ***208<br>(–22.4%)*** | 244<br>(–8.8%) | 211<br>(–21.2%) | 231<br>(–13.6%) | 236<br>(–11.7%) | 246<br>(–8%) |
 | [Scrum Guide](https://scrumguides.org/scrum-guide.html) | 34 | 31<br>(–9.9%) | ***30<br>(–11.1%)*** | 32<br>(–7.3%) | 30<br>(–11%) | 31<br>(–10.3%) | 31<br>(–10%) | 31<br>(–7.8%) |
 | [SELFHTML](https://wiki.selfhtml.org/) | 21 | 18<br>(–14.2%) | ***17<br>(–16.5%)*** | 18<br>(–11.8%) | 17<br>(–16.3%) | 18<br>(–14.1%) | 18<br>(–14.4%) | 18<br>(–11.4%) |
 | [SFLC.in](https://sflc.in/) | 213 | 202<br>(–4.8%) | ***173<br>(–18.5%)*** | 210<br>(–1.4%) | 175<br>(–17.7%) | 206<br>(–3.3%) | 204<br>(–4.2%) | 210<br>(–1.1%) |
-| [SitePoint](https://www.sitepoint.com/) | 226 | 213<br>(–5.4%) | ***201<br>(–11%)*** | 216<br>(–4.1%) | 203<br>(–10.1%) | 212<br>(–6.2%) | 215<br>(–4.6%) | 224<br>(–0.7%) |
-| [Smashing Magazine](https://www.smashingmagazine.com/) | 272 | 270<br>(–0.9%) | 259<br>(–5%) | 272<br>(–0.1%) | ***258<br>(–5.3%)*** | 271<br>(–0.2%) | 270<br>(–0.9%) | 272<br>(0%) |
-| [SMEX](https://smex.org/) | 175 | 165<br>(–5.7%) | 130<br>(–25.8%) | 170<br>(–2.7%) | ***127<br>(–27.6%)*** | 166<br>(–5.1%) | 166<br>(–5.2%) | 172<br>(–1.5%) |
-| [Startup-Verband](https://startupverband.de/) | 58 | 41<br>(–28.6%) | ***39<br>(–32.6%)*** | 42<br>(–27.3%) | 39<br>(–31.6%) | 41<br>(–28.7%) | 41<br>(–28.3%) | 42<br>(–27.3%) |
-| [TAZ](https://taz.de/) | 420 | 355<br>(–15.5%) | ***322<br>(–23.3%)*** | n/a | 347<br>(–17.4%) | 364<br>(–13.3%) | 368<br>(–12.4%) | 392<br>(–6.7%) |
-| [TEDIC](https://www.tedic.org/) | 98 | 81<br>(–17.8%) | ***49<br>(–50%)*** | 83<br>(–16.1%) | 50<br>(–49.5%) | 82<br>(–16.9%) | 83<br>(–16.1%) | 88<br>(–10.1%) |
-| [TetraLogical](https://tetralogical.com/) | 93 | 85<br>(–7.8%) | ***82<br>(–11.4%)*** | 87<br>(–6%) | 83<br>(–10.2%) | 84<br>(–9.1%) | 87<br>(–6.3%) | 87<br>(–6%) |
-| [The Daily Star](https://www.thedailystar.net/) | 272 | 215<br>(–21.1%) | ***206<br>(–24.4%)*** | 221<br>(–18.9%) | 208<br>(–23.7%) | 215<br>(–21%) | 219<br>(–19.8%) | 221<br>(–18.7%) |
-| [The Kyiv Independent](https://kyivindependent.com/) | 400 | 372<br>(–7%) | ***346<br>(–13.6%)*** | n/a | 349<br>(–12.7%) | 374<br>(–6.6%) | 372<br>(–7%) | 396<br>(–1%) |
-| [The Left](https://left.eu/) | 128 | 106<br>(–16.7%) | ***92<br>(–28.2%)*** | 114<br>(–11.1%) | 93<br>(–27%) | 108<br>(–15.5%) | 108<br>(–15.1%) | 117<br>(–8.4%) |
-| [The Register](https://www.theregister.com/) | 1110 | 839<br>(–24.4%) | ***763<br>(–31.3%)*** | n/a | 784<br>(–29.4%) | 843<br>(–24.1%) | 852<br>(–23.3%) | 890<br>(–19.9%) |
-| [The Spinoff](https://thespinoff.co.nz/) | 483 | 465<br>(–3.7%) | ***421<br>(–12.8%)*** | n/a | 437<br>(–9.5%) | n/a | 473<br>(–2%) | 477<br>(–1.2%) |
-| [Threema](https://threema.com/en) | 700 | 470<br>(–32.9%) | ***350<br>(–50%)*** | n/a | 352<br>(–49.7%) | 421<br>(–39.9%) | 387<br>(–44.7%) | 371<br>(–47%) |
-| [Toss Tech](https://toss.tech/) | 298 | 288<br>(–3.2%) | 285<br>(–4.4%) | 289<br>(–3%) | ***284<br>(–4.4%)*** | 287<br>(–3.6%) | 286<br>(–3.8%) | 296<br>(–0.6%) |
-| [TPGi](https://www.tpgi.com/) | 195 | 148<br>(–24%) | 132<br>(–32.4%) | 158<br>(–18.7%) | ***131<br>(–32.7%)*** | 150<br>(–22.9%) | 153<br>(–21.3%) | 179<br>(–8.2%) |
-| [Track AIPAC](https://www.trackaipac.com/) | 59 | 56<br>(–4.9%) | 55<br>(–6%) | 57<br>(–3.3%) | ***55<br>(–6.3%)*** | 56<br>(–4.8%) | 56<br>(–4.8%) | 57<br>(–3.3%) |
-| [United Nations](https://www.un.org/en/) | 162 | 135<br>(–16.6%) | 90<br>(–44.4%) | 130<br>(–19.5%) | ***89<br>(–44.7%)*** | 131<br>(–19.1%) | 135<br>(–16.7%) | 140<br>(–13.1%) |
-| [Vivaldi](https://vivaldi.com/) | 79 | 67<br>(–15.2%) | ***60<br>(–23.1%)*** | 69<br>(–12.3%) | 61<br>(–22.2%) | n/a | 68<br>(–13.8%) | 70<br>(–10.7%) |
-| [W3C](https://www.w3.org/) | 48 | 37<br>(–23.7%) | ***35<br>(–28.7%)*** | 38<br>(–22.4%) | 35<br>(–28.3%) | 37<br>(–23.7%) | 37<br>(–23.6%) | 40<br>(–18.3%) |
-| [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) | 260 | 244<br>(–6.1%) | ***226<br>(–12.9%)*** | 247<br>(–4.7%) | 226<br>(–12.8%) | 244<br>(–5.8%) | 244<br>(–6.1%) | 248<br>(–4.5%) |
-| [WordPress Blog](https://wordpress.com/blog/) | 225 | 183<br>(–18.6%) | ***153<br>(–31.9%)*** | 195<br>(–13.4%) | 154<br>(–31.6%) | 185<br>(–17.6%) | 193<br>(–14.2%) | 209<br>(–7.1%) |
-| [Yle](https://yle.fi/) | 555 | 502<br>(–9.6%) | 447<br>(–19.4%) | n/a | ***444<br>(–20.1%)*** | 507<br>(–8.7%) | 500<br>(–10%) | 550<br>(–1%) |
-| [報導者](https://www.twreporter.org/) | 344 | 317<br>(–7.8%) | ***284<br>(–17.4%)*** | n/a | 289<br>(–15.9%) | 324<br>(–5.8%) | 319<br>(–7.4%) | 342<br>(–0.5%) |
-| [博客园](https://www.cnblogs.com/) | 80 | 55<br>(–31.9%) | ***51<br>(–36.7%)*** | 57<br>(–28.5%) | 53<br>(–34.2%) | 55<br>(–31.5%) | 57<br>(–28.8%) | 58<br>(–28%) |
-| [稀土掘金](https://juejin.cn/) | 77 | 65<br>(–15.5%) | ***59<br>(–24.3%)*** | 73<br>(–5.9%) | 59<br>(–23.4%) | 65<br>(–16%) | 66<br>(–14.7%) | 75<br>(–3.5%) |
-| **Sites processed (of sites overall)** |  | 124/124 | 124/124 | 84/124 | 124/124 | 120/124 | 124/124 | 124/124 |
-| **Average processing time** |  | 27 ms | 37 ms | 840 ms<br>(estimate) | 137 ms | ***6.3 ms*** | 7.4 ms | 106 ms |
-| **Median processing time** |  | 14 ms | 19 ms | 849 ms<br>(estimate) | 87 ms | ***4.0 ms*** | 4.3 ms | 34 ms |
-| **Average result (KB)** | 334 | 297<br>(–10.9%) | ***262<br>(–21.5%)*** | 324<br>(–3.1%) | 264<br>(–21%) | 299<br>(–10.4%) | 299<br>(–10.4%) | 311<br>(–6.8%) |
+| [SitePoint](https://www.sitepoint.com/) | 228 | 215<br>(–5.4%) | ***203<br>(–11%)*** | 218<br>(–4.1%) | 205<br>(–10%) | 214<br>(–6.2%) | 217<br>(–4.6%) | 226<br>(–0.7%) |
+| [Smashing Magazine](https://www.smashingmagazine.com/) | 289 | 287<br>(–0.9%) | 276<br>(–4.7%) | 289<br>(–0.1%) | ***275<br>(–5%)*** | 289<br>(–0.2%) | 287<br>(–0.9%) | 290<br>(0%) |
+| [SMEX](https://smex.org/) | 178 | 168<br>(–5.7%) | 132<br>(–26.1%) | 173<br>(–2.7%) | ***127<br>(–28.6%)*** | 169<br>(–5.1%) | 169<br>(–5.2%) | 176<br>(–1.5%) |
+| [Solidar](https://www.solidar.org/) | 363 | 332<br>(–8.4%) | 241<br>(–33.6%) | n/a | ***207<br>(–43%)*** | 344<br>(–5.3%) | 334<br>(–7.9%) | 357<br>(–1.6%) |
+| [Startup-Verband](https://startupverband.de/) | 59 | 42<br>(–28.8%) | ***40<br>(–32.7%)*** | 43<br>(–27.5%) | 40<br>(–31.8%) | 42<br>(–28.9%) | 42<br>(–28.4%) | 43<br>(–27.4%) |
+| [TAZ](https://taz.de/) | 406 | 338<br>(–16.8%) | ***307<br>(–24.5%)*** | n/a | 332<br>(–18.3%) | 347<br>(–14.4%) | 353<br>(–13%) | 380<br>(–6.3%) |
+| [TEDIC](https://www.tedic.org/) | 99 | 81<br>(–17.8%) | ***49<br>(–50%)*** | 83<br>(–16%) | 50<br>(–49.5%) | 82<br>(–16.8%) | 83<br>(–16%) | 89<br>(–10.1%) |
+| [TetraLogical](https://tetralogical.com/) | 93 | 86<br>(–7.8%) | ***82<br>(–11.4%)*** | 87<br>(–6%) | 83<br>(–10.2%) | 84<br>(–9.1%) | 87<br>(–6.3%) | 87<br>(–5.9%) |
+| [The Daily Star](https://www.thedailystar.net/) | 281 | 220<br>(–21.7%) | ***211<br>(–25%)*** | 226<br>(–19.6%) | 213<br>(–24.3%) | 221<br>(–21.6%) | 224<br>(–20.4%) | 227<br>(–19.4%) |
+| [The Kyiv Independent](https://kyivindependent.com/) | 399 | 371<br>(–7%) | ***348<br>(–12.8%)*** | n/a | 351<br>(–11.9%) | 373<br>(–6.5%) | 371<br>(–7%) | 395<br>(–1%) |
+| [The Left](https://left.eu/) | 165 | 139<br>(–15.8%) | ***123<br>(–25.4%)*** | 148<br>(–10.1%) | 125<br>(–24.5%) | 140<br>(–14.8%) | 141<br>(–14.6%) | 152<br>(–7.9%) |
+| [The Register](https://www.theregister.com/) | 1118 | 842<br>(–24.7%) | ***765<br>(–31.6%)*** | n/a | 785<br>(–29.7%) | 846<br>(–24.3%) | 855<br>(–23.5%) | 897<br>(–19.7%) |
+| [The Spinoff](https://thespinoff.co.nz/) | 496 | 478<br>(–3.7%) | ***433<br>(–12.7%)*** | n/a | 450<br>(–9.4%) | 484<br>(–2.5%) | 486<br>(–2%) | 490<br>(–1.2%) |
+| [Threema](https://threema.com/en) | 694 | 465<br>(–33%) | ***347<br>(–50%)*** | n/a | 349<br>(–49.7%) | 417<br>(–40%) | 384<br>(–44.7%) | 368<br>(–47%) |
+| [Toss Tech](https://toss.tech/) | 303 | 293<br>(–3.4%) | 289<br>(–4.5%) | 293<br>(–3.1%) | ***289<br>(–4.5%)*** | 291<br>(–3.7%) | 291<br>(–4%) | 301<br>(–0.6%) |
+| [TPGi](https://www.tpgi.com/) | 369 | 325<br>(–12%) | 299<br>(–19.2%) | n/a | ***273<br>(–26.2%)*** | 332<br>(–10.1%) | 338<br>(–8.6%) | 360<br>(–2.5%) |
+| [Track AIPAC](https://www.trackaipac.com/) | 59 | 56<br>(–5%) | 55<br>(–6.1%) | 57<br>(–3.3%) | ***55<br>(–6.3%)*** | 56<br>(–4.9%) | 56<br>(–4.8%) | 57<br>(–3.3%) |
+| [Triodos Bank](https://www.triodos.com/en) | 82 | 78<br>(–4.6%) | 77<br>(–6.5%) | 79<br>(–3.3%) | ***76<br>(–7.2%)*** | 79<br>(–4.3%) | 79<br>(–4.4%) | 79<br>(–4%) |
+| [Tuta](https://tuta.com/) | 247 | 231<br>(–6.5%) | ***225<br>(–9%)*** | 239<br>(–3.2%) | 226<br>(–8.3%) | 231<br>(–6.5%) | 233<br>(–5.7%) | 239<br>(–3.4%) |
+| [United Nations](https://www.un.org/en/) | 163 | 136<br>(–16.6%) | 90<br>(–44.4%) | 131<br>(–19.4%) | ***90<br>(–44.7%)*** | 132<br>(–19%) | 136<br>(–16.7%) | 141<br>(–13.1%) |
+| [Vivaldi](https://vivaldi.com/) | 79 | 67<br>(–15.3%) | ***61<br>(–23.1%)*** | 70<br>(–12.4%) | 62<br>(–22.2%) | n/a | 68<br>(–13.8%) | 71<br>(–10.7%) |
+| [W3C](https://www.w3.org/) | 48 | 37<br>(–23.9%) | ***34<br>(–28.9%)*** | 37<br>(–22.5%) | 34<br>(–28.6%) | 37<br>(–23.9%) | 37<br>(–23.8%) | 39<br>(–18.5%) |
+| [Wikimedia Foundation](https://wikimediafoundation.org/) | 230 | 210<br>(–8.8%) | ***162<br>(–29.8%)*** | 216<br>(–6.2%) | 165<br>(–28.1%) | 213<br>(–7.5%) | 211<br>(–8.3%) | 222<br>(–3.7%) |
+| [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) | 254 | 238<br>(–6.2%) | ***221<br>(–12.8%)*** | 242<br>(–4.8%) | 221<br>(–12.7%) | 239<br>(–5.9%) | 238<br>(–6.2%) | 242<br>(–4.6%) |
+| [WordPress Blog](https://wordpress.com/blog/) | 229 | 185<br>(–19.1%) | ***155<br>(–32.2%)*** | 198<br>(–13.7%) | 156<br>(–31.9%) | 188<br>(–18%) | 196<br>(–14.5%) | 212<br>(–7.3%) |
+| [Yle](https://yle.fi/) | 499 | 451<br>(–9.7%) | 407<br>(–18.4%) | n/a | ***405<br>(–18.9%)*** | 454<br>(–9%) | 449<br>(–10%) | 494<br>(–1%) |
+| [報導者](https://www.twreporter.org/) | 342 | 315<br>(–7.9%) | ***282<br>(–17.5%)*** | n/a | 287<br>(–16%) | 322<br>(–5.8%) | 317<br>(–7.4%) | 340<br>(–0.5%) |
+| [博客园](https://www.cnblogs.com/) | 78 | 53<br>(–32.2%) | ***49<br>(–37%)*** | 56<br>(–28.8%) | 51<br>(–34.4%) | 53<br>(–31.8%) | 56<br>(–29%) | 56<br>(–28.2%) |
+| [稀土掘金](https://juejin.cn/) | 78 | 66<br>(–15.6%) | ***59<br>(–24.3%)*** | 73<br>(–6%) | 60<br>(–23.4%) | 65<br>(–16.1%) | 66<br>(–14.8%) | 75<br>(–3.5%) |
+| **Sites processed (of sites overall)** |  | 139/139 | 139/139 | 93/139 | 139/139 | 136/139 | 139/139 | 139/139 |
+| **Average processing time** |  | 29 ms | 39 ms | 1002 ms<br>(estimate) | 178 ms | ***6.6 ms*** | 8.1 ms | 99 ms |
+| **Median processing time** |  | 14 ms | 21 ms | 913 ms<br>(estimate) | 88 ms | ***3.9 ms*** | ***4.1 ms*** | 35 ms |
+| **Average result (KB)** | 356 | 320<br>(–9.9%) | ***270<br>(–24.1%)*** | 345<br>(–2.9%) | 272<br>(–23.6%) | 322<br>(–9.5%) | 322<br>(–9.5%) | 334<br>(–6.1%) |
 
-Benchmarks last updated: Nov 11, 2026 (Node.js 26.13.0, macOS 15.7.9, Apple M4)
+Benchmarks last updated: Dec 3, 2026 (Node.js 26.14.0, macOS 15.7.9, Apple M4)
 <!-- End auto-generated -->
 
 ## Notes
