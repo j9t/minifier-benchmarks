@@ -149,7 +149,7 @@ function formatDate(date) {
   return [date.getFullYear(), date.getMonth() + 1, date.getDate()].map(part => String(part).padStart(2, '0')).join('-');
 }
 
-// Results for the website (`site/data/`), with the same values as the README tables
+// Results for the website (`site/public/data/`), with the same values as the README tables
 export function getResultsData({ rows, fileNames, urls, minifierNames, minifierInfo, remoteMinifierNames, excludedMinifierNames = new Set(), mode, date, environment }) {
   const fileNamesProcessed = fileNames.filter(fileName => rows[fileName]);
   const timeStats = getTimeStats({ rows, fileNames, minifierNames, remoteMinifierNames, excludedMinifierNames });

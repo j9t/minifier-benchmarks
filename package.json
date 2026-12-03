@@ -3,14 +3,15 @@
     "@minify-html/node": "^0.18.1",
     "@swc/html": "^1.16.22",
     "@tdewolff/minify": "^2.24.8",
-    "html-minifier": "^5.4.1",
+    "html-minifier": "^5.5.2",
     "htmlnano": "^3.7.0",
     "minimize": "^2.2.0"
   },
   "devDependencies": {
     "cli-table3": "^0.6.5",
     "lzma": "^2.3.2",
-    "progress": "^2.0.3"
+    "progress": "^2.0.3",
+    "vite": "^8.4.1"
   },
   "name": "minifier-benchmarks",
   "peerDependencies": {
@@ -28,7 +29,11 @@
     "benchmarks:html": "node src/benchmark.js --mode=html",
     "benchmarks:max": "node src/benchmark.js --mode=max",
     "benchmarks": "npm run benchmarks:html && npm run benchmarks:max",
-    "test": "node --test"
+    "build:site": "vite build --base /minifier-benchmarks/ && cd site && html-minifier --input-dir=build --output-dir=build --preset comprehensive --no-remove-attribute-quotes --no-remove-optional-tags",
+    "preview:site": "vite preview --base /minifier-benchmarks/",
+    "serve": "vite",
+    "test": "node --test \"test/*.test.js\" && npm run test:site",
+    "test:site": "node --test \"site/test/*.test.js\""
   },
   "type": "module"
 }
