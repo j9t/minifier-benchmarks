@@ -1,17 +1,17 @@
 {
   "dependencies": {
     "@minify-html/node": "^0.18.1",
-    "@swc/html": "^1.16.30",
+    "@swc/html": "^1.16.31",
     "@tdewolff/minify": "^2.24.8",
-    "html-minifier": "^5.5.2",
-    "htmlnano": "^3.7.0",
+    "html-minifier": "^5.5.3",
+    "htmlnano": "^3.8.0",
     "minimize": "^2.2.0"
   },
   "devDependencies": {
     "cli-table3": "^0.6.5",
     "lzma": "^2.3.2",
     "progress": "^2.0.3",
-    "vite": "^8.4.1"
+    "vite": "^8.4.4"
   },
   "name": "minifier-benchmarks",
   "peerDependencies": {
