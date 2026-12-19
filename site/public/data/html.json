@@ -1,9 +1,9 @@
 {
   "mode": "html",
-  "date": "2026-12-04",
-  "environment": "Node.js 26.14.0, macOS 15.7.9, Apple M4",
-  "siteCount": 138,
-  "averageOriginalKb": 357,
+  "date": "2026-12-19",
+  "environment": "Node.js 26.15.1, macOS 27.2.1, Apple M4",
+  "siteCount": 145,
+  "averageOriginalKb": 333,
   "minifiers": [
     {
       "id": "swchtml",
@@ -11,12 +11,12 @@
       "url": "https://github.com/swc-project/swc",
       "isRemote": false,
       "isExcluded": false,
-      "processed": 138,
-      "kb": 331,
-      "delta": -7.2,
+      "processed": 145,
+      "kb": 309,
+      "delta": -7.4,
       "isSmallest": false,
-      "averageMs": 23,
-      "medianMs": 11.2,
+      "averageMs": 19.3,
+      "medianMs": 9.9,
       "isTimeReliable": true,
       "isFastestAverage": false,
       "isFastestMedian": false
@@ -27,12 +27,12 @@
       "url": "https://github.com/j9t/html-minifier",
       "isRemote": false,
       "isExcluded": false,
-      "processed": 138,
-      "kb": 323,
-      "delta": -9.5,
+      "processed": 145,
+      "kb": 301,
+      "delta": -9.7,
       "isSmallest": true,
-      "averageMs": 16.6,
-      "medianMs": 7.9,
+      "averageMs": 16.1,
+      "medianMs": 7.6,
       "isTimeReliable": true,
       "isFastestAverage": false,
       "isFastestMedian": false
@@ -43,12 +43,12 @@
       "url": "https://htmlcompressor.com/",
       "isRemote": true,
       "isExcluded": false,
-      "processed": 95,
-      "kb": 348,
-      "delta": -2.6,
+      "processed": 101,
+      "kb": 324,
+      "delta": -2.7,
       "isSmallest": false,
-      "averageMs": 289.6,
-      "medianMs": 131,
+      "averageMs": 267.6,
+      "medianMs": 120.9,
       "isTimeReliable": true,
       "isFastestAverage": false,
       "isFastestMedian": false
@@ -59,12 +59,12 @@
       "url": "https://github.com/maltsev/htmlnano",
       "isRemote": false,
       "isExcluded": false,
-      "processed": 138,
-      "kb": 328,
-      "delta": -8,
+      "processed": 145,
+      "kb": 305,
+      "delta": -8.5,
       "isSmallest": false,
-      "averageMs": 32.2,
-      "medianMs": 16.1,
+      "averageMs": 54.2,
+      "medianMs": 24,
       "isTimeReliable": true,
       "isFastestAverage": false,
       "isFastestMedian": false
@@ -91,12 +91,12 @@
       "url": "https://github.com/wilsonzlin/minify-html",
       "isRemote": false,
       "isExcluded": false,
-      "processed": 138,
-      "kb": 333,
-      "delta": -6.8,
+      "processed": 145,
+      "kb": 310,
+      "delta": -7,
       "isSmallest": false,
-      "averageMs": 4.8,
-      "medianMs": 2.2,
+      "averageMs": 3.9,
+      "medianMs": 1.8,
       "isTimeReliable": true,
       "isFastestAverage": true,
       "isFastestMedian": true
@@ -107,12 +107,12 @@
       "url": "https://github.com/Swaagie/minimize",
       "isRemote": false,
       "isExcluded": false,
-      "processed": 138,
-      "kb": 335,
-      "delta": -6,
+      "processed": 145,
+      "kb": 312,
+      "delta": -6.2,
       "isSmallest": false,
-      "averageMs": 96.9,
-      "medianMs": 34.8,
+      "averageMs": 87.8,
+      "medianMs": 30,
       "isTimeReliable": true,
       "isFastestAverage": false,
       "isFastestMedian": false
@@ -141,7 +141,7 @@
         },
         "htmlnano": {
           "kb": 86,
-          "delta": -18,
+          "delta": -18.5,
           "isBest": false
         },
         "minify": null,
@@ -160,37 +160,37 @@
     {
       "name": "A List Apart",
       "url": "https://alistapart.com/",
-      "kb": 65,
+      "kb": 67,
       "results": {
         "swchtml": {
-          "kb": 61,
-          "delta": -7.3,
+          "kb": 62,
+          "delta": -7.2,
           "isBest": false
         },
         "minifier": {
-          "kb": 60,
-          "delta": -7.5,
+          "kb": 62,
+          "delta": -7.4,
           "isBest": false
         },
         "compressor": {
-          "kb": 61,
-          "delta": -7,
+          "kb": 62,
+          "delta": -6.9,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 60,
-          "delta": -8,
+          "kb": 61,
+          "delta": -7.9,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 60,
-          "delta": -7.9,
+          "kb": 61,
+          "delta": -7.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 61,
-          "delta": -7,
+          "kb": 62,
+          "delta": -6.9,
           "isBest": false
         }
       }
@@ -207,7 +207,7 @@
         },
         "minifier": {
           "kb": 111,
-          "delta": -19,
+          "delta": -19.1,
           "isBest": true
         },
         "compressor": {
@@ -217,7 +217,7 @@
         },
         "htmlnano": {
           "kb": 112,
-          "delta": -17.9,
+          "delta": -18.3,
           "isBest": false
         },
         "minify": null,
@@ -227,7 +227,7 @@
           "isBest": false
         },
         "minimize": {
-          "kb": 114,
+          "kb": 113,
           "delta": -16.9,
           "isBest": false
         }
@@ -245,11 +245,11 @@
         },
         "minifier": {
           "kb": 49,
-          "delta": -21,
+          "delta": -20.9,
           "isBest": true
         },
         "compressor": {
-          "kb": 50,
+          "kb": 51,
           "delta": -19,
           "isBest": false
         },
@@ -274,32 +274,32 @@
     {
       "name": "AfricTivistes",
       "url": "https://www.africtivistes.org/",
-      "kb": 476,
+      "kb": 479,
       "results": {
         "swchtml": {
-          "kb": 423,
-          "delta": -11.1,
+          "kb": 425,
+          "delta": -11.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 411,
-          "delta": -13.7,
-          "isBest": true
+          "kb": 413,
+          "delta": -13.8,
+          "isBest": false
         },
         "compressor": null,
         "htmlnano": {
           "kb": 412,
-          "delta": -13.4,
-          "isBest": false
+          "delta": -14,
+          "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 427,
-          "delta": -10.3,
+          "kb": 429,
+          "delta": -10.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 468,
+          "kb": 472,
           "delta": -1.6,
           "isBest": false
         }
@@ -312,33 +312,71 @@
       "results": {
         "swchtml": {
           "kb": 62,
-          "delta": -30.8,
+          "delta": -30.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 61,
-          "delta": -32.7,
+          "kb": 60,
+          "delta": -32.8,
           "isBest": true
         },
         "compressor": {
           "kb": 64,
-          "delta": -28.8,
+          "delta": -28.9,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 62,
-          "delta": -31.4,
+          "kb": 61,
+          "delta": -31.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 63,
-          "delta": -29.7,
+          "delta": -29.8,
           "isBest": false
         },
         "minimize": {
           "kb": 64,
-          "delta": -29,
+          "delta": -29.1,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Alianza Contra la Corrupción",
+      "url": "https://alianzacontracorrupcion.es/",
+      "kb": 14,
+      "results": {
+        "swchtml": {
+          "kb": 13,
+          "delta": -7.9,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 13,
+          "delta": -8,
+          "isBest": true
+        },
+        "compressor": {
+          "kb": 13,
+          "delta": -6.1,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 13,
+          "delta": -7.6,
+          "isBest": false
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 13,
+          "delta": -7.6,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 13,
+          "delta": -7.9,
           "isBest": false
         }
       }
@@ -365,7 +403,7 @@
         },
         "htmlnano": {
           "kb": 116,
-          "delta": -2.9,
+          "delta": -3,
           "isBest": true
         },
         "minify": null,
@@ -384,37 +422,113 @@
     {
       "name": "Amnesty International Australia",
       "url": "https://www.amnesty.org.au/",
-      "kb": 195,
+      "kb": 188,
       "results": {
         "swchtml": {
-          "kb": 169,
-          "delta": -13.3,
+          "kb": 162,
+          "delta": -13.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 166,
-          "delta": -14.9,
+          "kb": 159,
+          "delta": -15.3,
           "isBest": false
         },
         "compressor": {
-          "kb": 173,
-          "delta": -10.9,
+          "kb": 167,
+          "delta": -11.2,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 165,
-          "delta": -15.1,
+          "kb": 159,
+          "delta": -15.5,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 170,
-          "delta": -12.9,
+          "kb": 163,
+          "delta": -13.2,
           "isBest": false
         },
         "minimize": {
-          "kb": 173,
-          "delta": -11.4,
+          "kb": 166,
+          "delta": -11.7,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Anti Corruption",
+      "url": "https://info.anti-corruption.org/",
+      "kb": 246,
+      "results": {
+        "swchtml": {
+          "kb": 233,
+          "delta": -5.5,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 231,
+          "delta": -6.1,
+          "isBest": true
+        },
+        "compressor": {
+          "kb": 237,
+          "delta": -4,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 234,
+          "delta": -5.1,
+          "isBest": false
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 235,
+          "delta": -4.7,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 236,
+          "delta": -4,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Archive Genocide",
+      "url": "https://archivegenocide.com/",
+      "kb": 23,
+      "results": {
+        "swchtml": {
+          "kb": 20,
+          "delta": -13.7,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 20,
+          "delta": -13.8,
+          "isBest": false
+        },
+        "compressor": {
+          "kb": 20,
+          "delta": -12.9,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 20,
+          "delta": -13.9,
+          "isBest": true
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 20,
+          "delta": -13.8,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 20,
+          "delta": -12.4,
           "isBest": false
         }
       }
@@ -422,37 +536,37 @@
     {
       "name": "Association for Progressive Communications",
       "url": "https://www.apc.org/",
-      "kb": 53,
+      "kb": 52,
       "results": {
         "swchtml": {
-          "kb": 46,
-          "delta": -13.7,
+          "kb": 44,
+          "delta": -14,
           "isBest": false
         },
         "minifier": {
-          "kb": 45,
-          "delta": -15.3,
+          "kb": 44,
+          "delta": -15.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 46,
-          "delta": -12.8,
+          "kb": 45,
+          "delta": -13.1,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 46,
-          "delta": -14,
+          "kb": 44,
+          "delta": -14.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 46,
-          "delta": -13.9,
+          "kb": 44,
+          "delta": -14.2,
           "isBest": false
         },
         "minimize": {
-          "kb": 46,
-          "delta": -13.4,
+          "kb": 45,
+          "delta": -13.8,
           "isBest": false
         }
       }
@@ -460,32 +574,32 @@
     {
       "name": "BBC",
       "url": "https://www.bbc.co.uk/",
-      "kb": 710,
+      "kb": 761,
       "results": {
         "swchtml": {
-          "kb": 700,
+          "kb": 751,
           "delta": -1.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 699,
+          "kb": 749,
           "delta": -1.6,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 699,
-          "delta": -1.5,
+          "kb": 750,
+          "delta": -1.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 702,
+          "kb": 753,
           "delta": -1.2,
           "isBest": false
         },
         "minimize": {
-          "kb": 704,
+          "kb": 756,
           "delta": -0.8,
           "isBest": false
         }
@@ -494,36 +608,36 @@
     {
       "name": "Bits of Freedom",
       "url": "https://www.bitsoffreedom.nl/",
-      "kb": 102,
+      "kb": 103,
       "results": {
         "swchtml": {
-          "kb": 86,
-          "delta": -15.7,
+          "kb": 87,
+          "delta": -15.8,
           "isBest": false
         },
         "minifier": {
-          "kb": 83,
-          "delta": -18.8,
+          "kb": 84,
+          "delta": -18.9,
           "isBest": true
         },
         "compressor": {
-          "kb": 88,
-          "delta": -13.6,
+          "kb": 89,
+          "delta": -13.7,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 85,
-          "delta": -16.6,
+          "kb": 86,
+          "delta": -16.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 86,
-          "delta": -15.3,
+          "kb": 87,
+          "delta": -15.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 87,
+          "kb": 88,
           "delta": -14.7,
           "isBest": false
         }
@@ -570,7 +684,7 @@
     {
       "name": "Canaltech",
       "url": "https://canaltech.com.br/",
-      "kb": 276,
+      "kb": 275,
       "results": {
         "swchtml": {
           "kb": 259,
@@ -583,23 +697,23 @@
           "isBest": true
         },
         "compressor": {
-          "kb": 273,
+          "kb": 272,
           "delta": -1.2,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 213,
-          "delta": -22.6,
+          "kb": 212,
+          "delta": -22.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 262,
-          "delta": -5.2,
+          "kb": 261,
+          "delta": -5.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 273,
+          "kb": 272,
           "delta": -1.2,
           "isBest": false
         }
@@ -646,33 +760,33 @@
     {
       "name": "CERN",
       "url": "https://home.cern/",
-      "kb": 357,
+      "kb": 355,
       "results": {
         "swchtml": {
-          "kb": 343,
-          "delta": -3.9,
+          "kb": 342,
+          "delta": -3.8,
           "isBest": false
         },
         "minifier": {
-          "kb": 340,
-          "delta": -4.6,
+          "kb": 339,
+          "delta": -4.5,
           "isBest": false
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 338,
+          "kb": 336,
           "delta": -5.3,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 343,
-          "delta": -3.8,
+          "kb": 342,
+          "delta": -3.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 344,
-          "delta": -3.5,
+          "kb": 343,
+          "delta": -3.4,
           "isBest": false
         }
       }
@@ -680,37 +794,37 @@
     {
       "name": "Citizen Lab",
       "url": "https://citizenlab.ca/",
-      "kb": 132,
+      "kb": 134,
       "results": {
         "swchtml": {
-          "kb": 124,
-          "delta": -5.9,
+          "kb": 126,
+          "delta": -5.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 124,
-          "delta": -6,
+          "kb": 126,
+          "delta": -5.8,
           "isBest": true
         },
         "compressor": {
-          "kb": 125,
-          "delta": -4.9,
+          "kb": 127,
+          "delta": -4.7,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 124,
+          "kb": 126,
           "delta": -5.7,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 124,
-          "delta": -5.6,
+          "kb": 126,
+          "delta": -5.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 125,
-          "delta": -4.7,
+          "kb": 127,
+          "delta": -4.6,
           "isBest": false
         }
       }
@@ -737,7 +851,7 @@
         },
         "htmlnano": {
           "kb": 31,
-          "delta": -8.7,
+          "delta": -9.2,
           "isBest": false
         },
         "minify": null,
@@ -759,13 +873,13 @@
       "kb": 123,
       "results": {
         "swchtml": {
-          "kb": 113,
+          "kb": 114,
           "delta": -7.8,
           "isBest": false
         },
         "minifier": {
           "kb": 110,
-          "delta": -10.8,
+          "delta": -10.7,
           "isBest": true
         },
         "compressor": {
@@ -774,18 +888,18 @@
           "isBest": false
         },
         "htmlnano": {
-          "kb": 112,
-          "delta": -8.5,
+          "kb": 113,
+          "delta": -8.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 113,
+          "kb": 114,
           "delta": -7.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 115,
+          "kb": 116,
           "delta": -6,
           "isBest": false
         }
@@ -794,33 +908,33 @@
     {
       "name": "Correctiv",
       "url": "https://correctiv.org/",
-      "kb": 318,
+      "kb": 321,
       "results": {
         "swchtml": {
-          "kb": 293,
-          "delta": -7.7,
+          "kb": 299,
+          "delta": -6.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 289,
-          "delta": -9.1,
+          "kb": 295,
+          "delta": -8.2,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 290,
-          "delta": -8.8,
+          "kb": 296,
+          "delta": -7.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 293,
-          "delta": -7.8,
+          "kb": 299,
+          "delta": -6.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 295,
-          "delta": -7.2,
+          "kb": 301,
+          "delta": -6.3,
           "isBest": false
         }
       }
@@ -847,7 +961,7 @@
         },
         "htmlnano": {
           "kb": 112,
-          "delta": -1.1,
+          "delta": -1.3,
           "isBest": false
         },
         "minify": null,
@@ -866,37 +980,37 @@
     {
       "name": "Derechos Digitales",
       "url": "https://www.derechosdigitales.org/",
-      "kb": 112,
+      "kb": 114,
       "results": {
         "swchtml": {
-          "kb": 99,
-          "delta": -11.7,
+          "kb": 101,
+          "delta": -11.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 97,
-          "delta": -12.8,
+          "kb": 100,
+          "delta": -12.5,
           "isBest": true
         },
         "compressor": {
-          "kb": 100,
-          "delta": -10.1,
+          "kb": 102,
+          "delta": -10,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 100,
-          "delta": -10.6,
+          "kb": 101,
+          "delta": -10.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 100,
-          "delta": -10.7,
+          "kb": 102,
+          "delta": -10.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 101,
-          "delta": -9.8,
+          "kb": 103,
+          "delta": -9.6,
           "isBest": false
         }
       }
@@ -923,7 +1037,7 @@
         },
         "htmlnano": {
           "kb": 220,
-          "delta": -20.9,
+          "delta": -21,
           "isBest": false
         },
         "minify": null,
@@ -961,7 +1075,7 @@
         },
         "htmlnano": {
           "kb": 16,
-          "delta": -30.9,
+          "delta": -31,
           "isBest": true
         },
         "minify": null,
@@ -980,7 +1094,7 @@
     {
       "name": "DIN",
       "url": "https://www.din.de/",
-      "kb": 255,
+      "kb": 254,
       "results": {
         "swchtml": {
           "kb": 180,
@@ -989,7 +1103,7 @@
         },
         "minifier": {
           "kb": 176,
-          "delta": -31,
+          "delta": -30.9,
           "isBest": true
         },
         "compressor": {
@@ -998,19 +1112,19 @@
           "isBest": false
         },
         "htmlnano": {
-          "kb": 178,
-          "delta": -30.2,
+          "kb": 176,
+          "delta": -30.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 181,
+          "kb": 180,
           "delta": -29,
           "isBest": false
         },
         "minimize": {
           "kb": 183,
-          "delta": -28,
+          "delta": -27.9,
           "isBest": false
         }
       }
@@ -1018,33 +1132,109 @@
     {
       "name": "DLR",
       "url": "https://www.dlr.de/",
-      "kb": 547,
+      "kb": 551,
       "results": {
         "swchtml": {
-          "kb": 542,
+          "kb": 546,
           "delta": -0.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 540,
+          "kb": 544,
           "delta": -1.2,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 541,
+          "kb": 545,
           "delta": -1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 542,
+          "kb": 546,
           "delta": -0.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 544,
+          "kb": 548,
           "delta": -0.5,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Doctors Against Genocide",
+      "url": "https://doctorsagainstgenocide.org/",
+      "kb": 1,
+      "results": {
+        "swchtml": {
+          "kb": 1,
+          "delta": -17.6,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 1,
+          "delta": -17.8,
+          "isBest": true
+        },
+        "compressor": {
+          "kb": 1,
+          "delta": -13.1,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 1,
+          "delta": -17.8,
+          "isBest": true
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 1,
+          "delta": -17.1,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 1,
+          "delta": -14.2,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Documenting Genocide",
+      "url": "https://documentinggenocide.com/",
+      "kb": 4,
+      "results": {
+        "swchtml": {
+          "kb": 3,
+          "delta": -11.1,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 3,
+          "delta": -11.2,
+          "isBest": true
+        },
+        "compressor": {
+          "kb": 3,
+          "delta": -8.8,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 3,
+          "delta": -10.9,
+          "isBest": false
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 3,
+          "delta": -11,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 3,
+          "delta": -9.8,
           "isBest": false
         }
       }
@@ -1052,37 +1242,37 @@
     {
       "name": "dxsrc",
       "url": "https://dxsrc.org/",
-      "kb": 237,
+      "kb": 241,
       "results": {
         "swchtml": {
-          "kb": 237,
+          "kb": 241,
           "delta": 0,
           "isBest": false
         },
         "minifier": {
-          "kb": 237,
+          "kb": 241,
           "delta": 0,
           "isBest": false
         },
         "compressor": {
-          "kb": 237,
+          "kb": 241,
           "delta": -0.2,
           "isBest": true
         },
         "htmlnano": {
-          "kb": 237,
+          "kb": 241,
           "delta": 0,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 237,
+          "kb": 241,
           "delta": 0,
           "isBest": false
         },
         "minimize": {
-          "kb": 256,
-          "delta": 7.9,
+          "kb": 260,
+          "delta": 7.8,
           "isBest": false
         }
       }
@@ -1090,32 +1280,32 @@
     {
       "name": "ECMAScript",
       "url": "https://tc39.es/ecma262/",
-      "kb": 7643,
+      "kb": 7646,
       "results": {
         "swchtml": {
-          "kb": 7175,
+          "kb": 7178,
           "delta": -6.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 7032,
+          "kb": 7034,
           "delta": -8,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 7090,
+          "kb": 7093,
           "delta": -7.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 7182,
+          "kb": 7185,
           "delta": -6,
           "isBest": false
         },
         "minimize": {
-          "kb": 7203,
+          "kb": 7205,
           "delta": -5.8,
           "isBest": false
         }
@@ -1124,37 +1314,37 @@
     {
       "name": "EDRi",
       "url": "https://edri.org/",
-      "kb": 86,
+      "kb": 87,
       "results": {
         "swchtml": {
-          "kb": 79,
-          "delta": -8.2,
+          "kb": 80,
+          "delta": -8.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 78,
-          "delta": -8.6,
+          "kb": 79,
+          "delta": -8.5,
           "isBest": true
         },
         "compressor": {
-          "kb": 80,
-          "delta": -6.4,
+          "kb": 81,
+          "delta": -6.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 79,
+          "kb": 80,
           "delta": -7.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 79,
+          "kb": 81,
           "delta": -7.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 80,
-          "delta": -6.5,
+          "kb": 81,
+          "delta": -6.4,
           "isBest": false
         }
       }
@@ -1162,11 +1352,11 @@
     {
       "name": "EFF",
       "url": "https://www.eff.org/",
-      "kb": 53,
+      "kb": 54,
       "results": {
         "swchtml": {
           "kb": 48,
-          "delta": -10.6,
+          "delta": -10.8,
           "isBest": false
         },
         "minifier": {
@@ -1187,7 +1377,7 @@
         "minify": null,
         "minifyhtml": {
           "kb": 47,
-          "delta": -11.6,
+          "delta": -11.8,
           "isBest": false
         },
         "minimize": {
@@ -1242,17 +1432,17 @@
       "results": {
         "swchtml": {
           "kb": 33,
-          "delta": -33.9,
+          "delta": -33.8,
           "isBest": false
         },
         "minifier": {
           "kb": 33,
-          "delta": -34.2,
+          "delta": -34.1,
           "isBest": true
         },
         "compressor": {
           "kb": 33,
-          "delta": -32.9,
+          "delta": -32.8,
           "isBest": false
         },
         "htmlnano": {
@@ -1263,12 +1453,12 @@
         "minify": null,
         "minifyhtml": {
           "kb": 33,
-          "delta": -33.5,
+          "delta": -33.4,
           "isBest": false
         },
         "minimize": {
           "kb": 33,
-          "delta": -33,
+          "delta": -32.9,
           "isBest": false
         }
       }
@@ -1276,67 +1466,33 @@
     {
       "name": "European Green Party",
       "url": "https://europeangreens.eu/",
-      "kb": 448,
+      "kb": 439,
       "results": {
         "swchtml": {
-          "kb": 441,
-          "delta": -1.6,
+          "kb": 433,
+          "delta": -1.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 440,
-          "delta": -1.8,
+          "kb": 432,
+          "delta": -1.7,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 440,
+          "kb": 432,
           "delta": -1.7,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 440,
+          "kb": 432,
           "delta": -1.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 445,
+          "kb": 437,
           "delta": -0.5,
-          "isBest": false
-        }
-      }
-    },
-    {
-      "name": "European Left Alliance",
-      "url": "https://leftalliance.eu/",
-      "kb": 297,
-      "results": {
-        "swchtml": {
-          "kb": 285,
-          "delta": -4,
-          "isBest": false
-        },
-        "minifier": {
-          "kb": 284,
-          "delta": -4.2,
-          "isBest": true
-        },
-        "compressor": null,
-        "htmlnano": {
-          "kb": 284,
-          "delta": -4.2,
-          "isBest": false
-        },
-        "minify": null,
-        "minifyhtml": {
-          "kb": 285,
-          "delta": -3.9,
-          "isBest": false
-        },
-        "minimize": {
-          "kb": 288,
-          "delta": -3,
           "isBest": false
         }
       }
@@ -1344,36 +1500,36 @@
     {
       "name": "European Network Against Racism",
       "url": "https://www.enar-eu.org/",
-      "kb": 212,
+      "kb": 216,
       "results": {
         "swchtml": {
-          "kb": 205,
-          "delta": -3.6,
+          "kb": 208,
+          "delta": -3.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 194,
-          "delta": -8.8,
+          "kb": 197,
+          "delta": -8.6,
           "isBest": true
         },
         "compressor": {
-          "kb": 207,
+          "kb": 210,
           "delta": -2.6,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 197,
-          "delta": -7,
+          "kb": 201,
+          "delta": -6.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 205,
+          "kb": 209,
           "delta": -3.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 206,
+          "kb": 210,
           "delta": -2.7,
           "isBest": false
         }
@@ -1391,7 +1547,7 @@
         },
         "minifier": {
           "kb": 90,
-          "delta": -42,
+          "delta": -41.9,
           "isBest": true
         },
         "compressor": {
@@ -1400,7 +1556,7 @@
           "isBest": false
         },
         "htmlnano": {
-          "kb": 93,
+          "kb": 92,
           "delta": -40.2,
           "isBest": false
         },
@@ -1420,33 +1576,33 @@
     {
       "name": "FAZ",
       "url": "https://www.faz.net/aktuell/",
-      "kb": 1541,
+      "kb": 1499,
       "results": {
         "swchtml": {
-          "kb": 1479,
-          "delta": -4.1,
+          "kb": 1440,
+          "delta": -3.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 1458,
-          "delta": -5.4,
+          "kb": 1420,
+          "delta": -5.3,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 1477,
-          "delta": -4.2,
+          "kb": 1437,
+          "delta": -4.1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 1481,
-          "delta": -3.9,
+          "kb": 1443,
+          "delta": -3.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 1481,
-          "delta": -3.9,
+          "kb": 1447,
+          "delta": -3.4,
           "isBest": false
         }
       }
@@ -1454,33 +1610,33 @@
     {
       "name": "Folha de S.Paulo",
       "url": "https://www.folha.uol.com.br/",
-      "kb": 906,
+      "kb": 932,
       "results": {
         "swchtml": {
-          "kb": 779,
-          "delta": -14.1,
+          "kb": 799,
+          "delta": -14.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 737,
-          "delta": -18.7,
+          "kb": 754,
+          "delta": -19,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 789,
-          "delta": -13,
+          "kb": 807,
+          "delta": -13.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 792,
-          "delta": -12.6,
+          "kb": 813,
+          "delta": -12.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 789,
-          "delta": -12.9,
+          "kb": 810,
+          "delta": -13,
           "isBest": false
         }
       }
@@ -1488,36 +1644,36 @@
     {
       "name": "Foundation for Media Alternatives",
       "url": "https://fma.ph/",
-      "kb": 122,
+      "kb": 124,
       "results": {
         "swchtml": {
-          "kb": 117,
+          "kb": 118,
           "delta": -4.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 116,
+          "kb": 117,
           "delta": -5.1,
           "isBest": true
         },
         "compressor": {
-          "kb": 118,
-          "delta": -3.4,
+          "kb": 120,
+          "delta": -3.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 116,
-          "delta": -4.8,
+          "kb": 118,
+          "delta": -4.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 117,
+          "kb": 119,
           "delta": -4.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 118,
+          "kb": 119,
           "delta": -3.6,
           "isBest": false
         }
@@ -1564,37 +1720,37 @@
     {
       "name": "French Tech",
       "url": "https://lafrenchtech.gouv.fr/",
-      "kb": 187,
+      "kb": 188,
       "results": {
         "swchtml": {
-          "kb": 136,
-          "delta": -27,
+          "kb": 137,
+          "delta": -27.2,
           "isBest": false
         },
         "minifier": {
           "kb": 136,
-          "delta": -27.2,
+          "delta": -27.4,
           "isBest": true
         },
         "compressor": {
           "kb": 138,
-          "delta": -26.2,
+          "delta": -26.4,
           "isBest": false
         },
         "htmlnano": {
           "kb": 136,
-          "delta": -27.1,
+          "delta": -27.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 137,
-          "delta": -27,
+          "delta": -27.2,
           "isBest": false
         },
         "minimize": {
           "kb": 138,
-          "delta": -26.4,
+          "delta": -26.6,
           "isBest": false
         }
       }
@@ -1633,6 +1789,44 @@
         "minimize": {
           "kb": 35,
           "delta": -4.2,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Gaza Genocide Center",
+      "url": "https://www.gazagenocide.org/",
+      "kb": 114,
+      "results": {
+        "swchtml": {
+          "kb": 112,
+          "delta": -1.8,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 111,
+          "delta": -2.8,
+          "isBest": false
+        },
+        "compressor": {
+          "kb": 113,
+          "delta": -0.9,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 110,
+          "delta": -3.2,
+          "isBest": true
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 112,
+          "delta": -1.5,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 113,
+          "delta": -1,
           "isBest": false
         }
       }
@@ -1678,33 +1872,33 @@
     {
       "name": "Ground News",
       "url": "https://ground.news/",
-      "kb": 4715,
+      "kb": 2416,
       "results": {
         "swchtml": {
-          "kb": 4683,
-          "delta": -0.7,
+          "kb": 2375,
+          "delta": -1.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 4634,
-          "delta": -1.7,
+          "kb": 2319,
+          "delta": -4,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 4667,
-          "delta": -1,
+          "kb": 2353,
+          "delta": -2.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 4691,
-          "delta": -0.5,
+          "kb": 2384,
+          "delta": -1.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 4700,
-          "delta": -0.3,
+          "kb": 2401,
+          "delta": -0.6,
           "isBest": false
         }
       }
@@ -1712,33 +1906,33 @@
     {
       "name": "heise online",
       "url": "https://www.heise.de/",
-      "kb": 904,
+      "kb": 925,
       "results": {
         "swchtml": {
-          "kb": 883,
+          "kb": 904,
           "delta": -2.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 863,
-          "delta": -4.5,
+          "kb": 885,
+          "delta": -4.4,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 871,
-          "delta": -3.6,
+          "kb": 892,
+          "delta": -3.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 886,
+          "kb": 907,
           "delta": -1.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 888,
-          "delta": -1.8,
+          "kb": 909,
+          "delta": -1.7,
           "isBest": false
         }
       }
@@ -1746,37 +1940,37 @@
     {
       "name": "Hiperderecho",
       "url": "https://hiperderecho.org/",
-      "kb": 62,
+      "kb": 64,
       "results": {
         "swchtml": {
-          "kb": 59,
-          "delta": -3.8,
+          "kb": 62,
+          "delta": -3.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 59,
-          "delta": -4.1,
+          "kb": 62,
+          "delta": -3.9,
           "isBest": false
         },
         "compressor": {
-          "kb": 60,
-          "delta": -2.9,
+          "kb": 63,
+          "delta": -2.7,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 59,
-          "delta": -4.1,
+          "kb": 62,
+          "delta": -4,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 59,
-          "delta": -3.7,
+          "kb": 62,
+          "delta": -3.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 60,
-          "delta": -3.2,
+          "kb": 62,
+          "delta": -3,
           "isBest": false
         }
       }
@@ -1784,32 +1978,32 @@
     {
       "name": "Hong Kong Free Press",
       "url": "https://hongkongfp.com/",
-      "kb": 394,
+      "kb": 403,
       "results": {
         "swchtml": {
-          "kb": 366,
-          "delta": -7.1,
+          "kb": 375,
+          "delta": -7,
           "isBest": false
         },
         "minifier": {
-          "kb": 365,
-          "delta": -7.4,
+          "kb": 374,
+          "delta": -7.3,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 367,
+          "kb": 376,
           "delta": -6.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 369,
-          "delta": -6.5,
+          "kb": 378,
+          "delta": -6.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 373,
+          "kb": 382,
           "delta": -5.3,
           "isBest": false
         }
@@ -1885,7 +2079,7 @@
           "isBest": false
         },
         "minimize": {
-          "kb": 157,
+          "kb": 158,
           "delta": 3.8,
           "isBest": false
         }
@@ -1894,37 +2088,37 @@
     {
       "name": "Human Rights Watch",
       "url": "https://www.hrw.org/",
-      "kb": 283,
+      "kb": 279,
       "results": {
         "swchtml": {
-          "kb": 240,
-          "delta": -15.1,
+          "kb": 236,
+          "delta": -15.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 237,
-          "delta": -16.4,
+          "kb": 232,
+          "delta": -16.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 245,
-          "delta": -13.5,
+          "kb": 241,
+          "delta": -13.7,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 238,
-          "delta": -15.8,
+          "kb": 234,
+          "delta": -16.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 242,
-          "delta": -14.6,
+          "kb": 237,
+          "delta": -14.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 244,
-          "delta": -13.8,
+          "kb": 240,
+          "delta": -13.9,
           "isBest": false
         }
       }
@@ -1936,33 +2130,33 @@
       "results": {
         "swchtml": {
           "kb": 34,
-          "delta": -59.2,
+          "delta": -59.4,
           "isBest": false
         },
         "minifier": {
           "kb": 32,
-          "delta": -61.6,
+          "delta": -61.7,
           "isBest": true
         },
         "compressor": {
           "kb": 36,
-          "delta": -57.1,
+          "delta": -57.2,
           "isBest": false
         },
         "htmlnano": {
           "kb": 33,
-          "delta": -60.8,
+          "delta": -61,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 34,
-          "delta": -59.3,
+          "delta": -59.4,
           "isBest": false
         },
         "minimize": {
           "kb": 35,
-          "delta": -58.3,
+          "delta": -58.4,
           "isBest": false
         }
       }
@@ -1970,37 +2164,37 @@
     {
       "name": "Igalia",
       "url": "https://www.igalia.com/",
-      "kb": 45,
+      "kb": 50,
       "results": {
         "swchtml": {
-          "kb": 34,
-          "delta": -22.9,
+          "kb": 40,
+          "delta": -20.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 34,
-          "delta": -23.7,
-          "isBest": false
+          "kb": 39,
+          "delta": -21.4,
+          "isBest": true
         },
         "compressor": {
-          "kb": 35,
-          "delta": -21.9,
+          "kb": 40,
+          "delta": -19.8,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 34,
-          "delta": -23.9,
-          "isBest": true
+          "kb": 39,
+          "delta": -21.2,
+          "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 34,
-          "delta": -22.9,
+          "kb": 40,
+          "delta": -20.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 34,
-          "delta": -22.6,
+          "kb": 40,
+          "delta": -20.3,
           "isBest": false
         }
       }
@@ -2008,33 +2202,33 @@
     {
       "name": "iLaw",
       "url": "https://www.ilaw.or.th/",
-      "kb": 409,
+      "kb": 410,
       "results": {
         "swchtml": {
-          "kb": 382,
-          "delta": -6.7,
+          "kb": 386,
+          "delta": -5.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 376,
-          "delta": -8.1,
+          "kb": 380,
+          "delta": -7.4,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 382,
-          "delta": -6.7,
+          "kb": 385,
+          "delta": -6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 387,
-          "delta": -5.3,
+          "kb": 385,
+          "delta": -6,
           "isBest": false
         },
         "minimize": {
-          "kb": 386,
-          "delta": -5.6,
+          "kb": 390,
+          "delta": -4.8,
           "isBest": false
         }
       }
@@ -2042,32 +2236,32 @@
     {
       "name": "Infomaniak",
       "url": "https://www.infomaniak.com/en",
-      "kb": 2637,
+      "kb": 2622,
       "results": {
         "swchtml": {
-          "kb": 2627,
+          "kb": 2611,
           "delta": -0.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 2623,
+          "kb": 2608,
           "delta": -0.5,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 2626,
-          "delta": -0.4,
+          "kb": 2609,
+          "delta": -0.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 2630,
+          "kb": 2615,
           "delta": -0.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 2630,
+          "kb": 2615,
           "delta": -0.3,
           "isBest": false
         }
@@ -2076,33 +2270,33 @@
     {
       "name": "InfoQ China",
       "url": "https://www.infoq.cn/",
-      "kb": 675,
+      "kb": 666,
       "results": {
         "swchtml": {
-          "kb": 649,
+          "kb": 639,
           "delta": -3.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 644,
+          "kb": 635,
           "delta": -4.6,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 646,
+          "kb": 637,
           "delta": -4.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 649,
-          "delta": -3.8,
+          "kb": 640,
+          "delta": -3.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 652,
-          "delta": -3.3,
+          "kb": 643,
+          "delta": -3.4,
           "isBest": false
         }
       }
@@ -2110,33 +2304,33 @@
     {
       "name": "inkyfada",
       "url": "https://inkyfada.com/fr/",
-      "kb": 300,
+      "kb": 294,
       "results": {
         "swchtml": {
-          "kb": 264,
-          "delta": -11.7,
+          "kb": 257,
+          "delta": -12.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 245,
-          "delta": -18.2,
+          "kb": 239,
+          "delta": -18.6,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 264,
-          "delta": -11.9,
+          "kb": 255,
+          "delta": -13.1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 268,
-          "delta": -10.7,
+          "kb": 260,
+          "delta": -11.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 269,
-          "delta": -10.3,
+          "kb": 262,
+          "delta": -10.9,
           "isBest": false
         }
       }
@@ -2147,8 +2341,8 @@
       "kb": 151,
       "results": {
         "swchtml": {
-          "kb": 139,
-          "delta": -8.4,
+          "kb": 138,
+          "delta": -8.3,
           "isBest": false
         },
         "minifier": {
@@ -2157,23 +2351,23 @@
           "isBest": true
         },
         "compressor": {
-          "kb": 144,
+          "kb": 143,
           "delta": -5,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 140,
-          "delta": -7.4,
+          "kb": 139,
+          "delta": -7.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 141,
+          "kb": 140,
           "delta": -7.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 144,
+          "kb": 143,
           "delta": -4.9,
           "isBest": false
         }
@@ -2186,33 +2380,33 @@
       "results": {
         "swchtml": {
           "kb": 79,
-          "delta": -42.8,
+          "delta": -42.9,
           "isBest": false
         },
         "minifier": {
           "kb": 77,
-          "delta": -44.5,
+          "delta": -44.6,
           "isBest": true
         },
         "compressor": {
           "kb": 83,
-          "delta": -40.4,
+          "delta": -40.5,
           "isBest": false
         },
         "htmlnano": {
           "kb": 79,
-          "delta": -42.9,
+          "delta": -43.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 79,
-          "delta": -42.7,
+          "delta": -42.8,
           "isBest": false
         },
         "minimize": {
           "kb": 82,
-          "delta": -41,
+          "delta": -41.1,
           "isBest": false
         }
       }
@@ -2220,33 +2414,33 @@
     {
       "name": "ITWeb",
       "url": "https://www.itweb.co.za/",
-      "kb": 340,
+      "kb": 322,
       "results": {
         "swchtml": {
-          "kb": 313,
-          "delta": -7.8,
+          "kb": 296,
+          "delta": -8,
           "isBest": false
         },
         "minifier": {
-          "kb": 293,
-          "delta": -13.8,
+          "kb": 276,
+          "delta": -14.1,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 301,
-          "delta": -11.4,
+          "kb": 282,
+          "delta": -12.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 318,
-          "delta": -6.4,
+          "kb": 301,
+          "delta": -6.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 318,
-          "delta": -6.3,
+          "kb": 301,
+          "delta": -6.5,
           "isBest": false
         }
       }
@@ -2288,36 +2482,36 @@
     {
       "name": "Kathmandu Post",
       "url": "https://kathmandupost.com/",
-      "kb": 116,
+      "kb": 118,
       "results": {
         "swchtml": {
-          "kb": 113,
+          "kb": 114,
           "delta": -2.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 111,
+          "kb": 113,
           "delta": -4.3,
           "isBest": true
         },
         "compressor": {
-          "kb": 114,
+          "kb": 116,
           "delta": -1.5,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 111,
+          "kb": 113,
           "delta": -4.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 113,
+          "kb": 114,
           "delta": -2.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 114,
+          "kb": 115,
           "delta": -2.1,
           "isBest": false
         }
@@ -2345,7 +2539,7 @@
         },
         "htmlnano": {
           "kb": 51,
-          "delta": -1.3,
+          "delta": -1.6,
           "isBest": false
         },
         "minify": null,
@@ -2362,34 +2556,72 @@
       }
     },
     {
-      "name": "KICTANet",
-      "url": "https://www.kictanet.or.ke/",
-      "kb": 1014,
+      "name": "Kenya Human Rights Commission",
+      "url": "https://www.khrc.or.ke/",
+      "kb": 273,
       "results": {
         "swchtml": {
-          "kb": 990,
+          "kb": 266,
           "delta": -2.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 988,
+          "kb": 265,
+          "delta": -2.9,
+          "isBest": false
+        },
+        "compressor": {
+          "kb": 267,
+          "delta": -2.1,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 265,
+          "delta": -2.8,
+          "isBest": false
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 266,
+          "delta": -2.5,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 255,
+          "delta": -6.5,
+          "isBest": true
+        }
+      }
+    },
+    {
+      "name": "KICTANet",
+      "url": "https://www.kictanet.or.ke/",
+      "kb": 1009,
+      "results": {
+        "swchtml": {
+          "kb": 985,
+          "delta": -2.4,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 983,
           "delta": -2.6,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 990,
+          "kb": 985,
           "delta": -2.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 991,
+          "kb": 986,
           "delta": -2.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 991,
+          "kb": 986,
           "delta": -2.3,
           "isBest": false
         }
@@ -2398,37 +2630,37 @@
     {
       "name": "Kloop",
       "url": "https://kloop.kg/",
-      "kb": 199,
+      "kb": 202,
       "results": {
         "swchtml": {
-          "kb": 182,
-          "delta": -8.6,
+          "kb": 185,
+          "delta": -8.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 176,
-          "delta": -11.8,
+          "kb": 178,
+          "delta": -11.6,
           "isBest": true
         },
         "compressor": {
-          "kb": 187,
+          "kb": 190,
           "delta": -5.9,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 179,
-          "delta": -9.9,
+          "kb": 182,
+          "delta": -9.7,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 183,
-          "delta": -8.3,
+          "kb": 185,
+          "delta": -8.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 187,
-          "delta": -6.2,
+          "kb": 189,
+          "delta": -6.1,
           "isBest": false
         }
       }
@@ -2436,33 +2668,33 @@
     {
       "name": "KoRo",
       "url": "https://www.koro.com/",
-      "kb": 808,
+      "kb": 1097,
       "results": {
         "swchtml": {
-          "kb": 757,
-          "delta": -6.3,
+          "kb": 1050,
+          "delta": -4.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 745,
-          "delta": -7.8,
+          "kb": 1041,
+          "delta": -5.1,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 755,
-          "delta": -6.6,
+          "kb": 1050,
+          "delta": -4.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 767,
-          "delta": -5.1,
+          "kb": 1059,
+          "delta": -3.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 779,
-          "delta": -3.6,
+          "kb": 1071,
+          "delta": -2.4,
           "isBest": false
         }
       }
@@ -2470,16 +2702,16 @@
     {
       "name": "La Quadrature du Net",
       "url": "https://www.laquadrature.net/",
-      "kb": 85,
+      "kb": 86,
       "results": {
         "swchtml": {
-          "kb": 77,
-          "delta": -9.4,
+          "kb": 78,
+          "delta": -9.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 74,
-          "delta": -12.9,
+          "kb": 75,
+          "delta": -12.7,
           "isBest": false
         },
         "compressor": {
@@ -2488,8 +2720,8 @@
           "isBest": false
         },
         "htmlnano": {
-          "kb": 74,
-          "delta": -13,
+          "kb": 75,
+          "delta": -12.9,
           "isBest": true
         },
         "minify": null,
@@ -2500,7 +2732,7 @@
         },
         "minimize": {
           "kb": 78,
-          "delta": -8.9,
+          "delta": -8.8,
           "isBest": false
         }
       }
@@ -2508,36 +2740,36 @@
     {
       "name": "Ladybird",
       "url": "https://ladybird.org/",
-      "kb": 37,
+      "kb": 39,
       "results": {
         "swchtml": {
-          "kb": 35,
+          "kb": 36,
           "delta": -6.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 35,
-          "delta": -6.8,
+          "kb": 36,
+          "delta": -6.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 35,
+          "kb": 37,
           "delta": -5.4,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 35,
+          "kb": 36,
           "delta": -6.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 35,
-          "delta": -5.9,
+          "kb": 36,
+          "delta": -5.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 35,
+          "kb": 37,
           "delta": -5.3,
           "isBest": false
         }
@@ -2546,33 +2778,33 @@
     {
       "name": "Leanpub",
       "url": "https://leanpub.com/",
-      "kb": 529,
+      "kb": 650,
       "results": {
         "swchtml": {
-          "kb": 519,
-          "delta": -2.1,
+          "kb": 637,
+          "delta": -1.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 507,
-          "delta": -4.2,
+          "kb": 627,
+          "delta": -3.6,
           "isBest": false
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 505,
-          "delta": -4.6,
+          "kb": 623,
+          "delta": -4.1,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 520,
-          "delta": -1.8,
+          "kb": 639,
+          "delta": -1.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 521,
-          "delta": -1.6,
+          "kb": 641,
+          "delta": -1.4,
           "isBest": false
         }
       }
@@ -2580,20 +2812,20 @@
     {
       "name": "Legal Resources Centre",
       "url": "https://lrc.org.za/",
-      "kb": 262,
+      "kb": 263,
       "results": {
         "swchtml": {
-          "kb": 259,
+          "kb": 260,
           "delta": -1.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 249,
+          "kb": 250,
           "delta": -5,
           "isBest": true
         },
         "compressor": {
-          "kb": 260,
+          "kb": 261,
           "delta": -0.8,
           "isBest": false
         },
@@ -2604,12 +2836,12 @@
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 259,
+          "kb": 260,
           "delta": -1.2,
           "isBest": false
         },
         "minimize": {
-          "kb": 260,
+          "kb": 261,
           "delta": -0.9,
           "isBest": false
         }
@@ -2656,37 +2888,37 @@
     {
       "name": "Mada Masr",
       "url": "https://www.madamasr.com/en/",
-      "kb": 172,
+      "kb": 176,
       "results": {
         "swchtml": {
-          "kb": 149,
-          "delta": -13.5,
+          "kb": 152,
+          "delta": -13.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 90,
-          "delta": -47.6,
+          "kb": 92,
+          "delta": -47.8,
           "isBest": true
         },
         "compressor": {
-          "kb": 151,
-          "delta": -12.5,
+          "kb": 154,
+          "delta": -12.4,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 145,
-          "delta": -16,
+          "kb": 148,
+          "delta": -15.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 149,
-          "delta": -13.5,
+          "kb": 152,
+          "delta": -13.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 150,
-          "delta": -13.2,
+          "kb": 153,
+          "delta": -13,
           "isBest": false
         }
       }
@@ -2732,37 +2964,37 @@
     {
       "name": "MDN",
       "url": "https://developer.mozilla.org/en-US/",
-      "kb": 117,
+      "kb": 120,
       "results": {
         "swchtml": {
-          "kb": 68,
-          "delta": -41.6,
+          "kb": 70,
+          "delta": -41.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 67,
-          "delta": -42.2,
+          "kb": 69,
+          "delta": -42,
           "isBest": true
         },
         "compressor": {
-          "kb": 71,
-          "delta": -39,
+          "kb": 73,
+          "delta": -38.9,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 69,
-          "delta": -40.6,
+          "kb": 71,
+          "delta": -40.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 68,
-          "delta": -41.4,
+          "kb": 70,
+          "delta": -41.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 71,
-          "delta": -39.4,
+          "kb": 73,
+          "delta": -39.3,
           "isBest": false
         }
       }
@@ -2773,19 +3005,19 @@
       "kb": 347,
       "results": {
         "swchtml": {
-          "kb": 301,
+          "kb": 300,
           "delta": -13.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 295,
+          "kb": 294,
           "delta": -15.1,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 300,
-          "delta": -13.6,
+          "kb": 298,
+          "delta": -14.1,
           "isBest": false
         },
         "minify": null,
@@ -2804,33 +3036,33 @@
     {
       "name": "Media Foundation for West Africa",
       "url": "https://mfwa.org/",
-      "kb": 326,
+      "kb": 339,
       "results": {
         "swchtml": {
-          "kb": 295,
-          "delta": -9.5,
+          "kb": 308,
+          "delta": -9.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 289,
-          "delta": -11.5,
+          "kb": 301,
+          "delta": -11,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 292,
-          "delta": -10.4,
+          "kb": 305,
+          "delta": -10,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 296,
-          "delta": -9.3,
+          "kb": 309,
+          "delta": -8.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 302,
-          "delta": -7.4,
+          "kb": 315,
+          "delta": -7.1,
           "isBest": false
         }
       }
@@ -2838,37 +3070,37 @@
     {
       "name": "Meduza",
       "url": "https://meduza.io/en",
-      "kb": 169,
+      "kb": 129,
       "results": {
         "swchtml": {
-          "kb": 167,
-          "delta": -1,
+          "kb": 127,
+          "delta": -1.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 166,
-          "delta": -1.3,
+          "kb": 126,
+          "delta": -1.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 167,
-          "delta": -0.7,
+          "kb": 127,
+          "delta": -0.9,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 167,
-          "delta": -1,
+          "kb": 127,
+          "delta": -1.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 167,
-          "delta": -0.8,
+          "kb": 127,
+          "delta": -1.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 167,
-          "delta": -0.8,
+          "kb": 127,
+          "delta": -1,
           "isBest": false
         }
       }
@@ -2876,33 +3108,33 @@
     {
       "name": "Mistral AI",
       "url": "https://mistral.ai/",
-      "kb": 298,
+      "kb": 321,
       "results": {
         "swchtml": {
-          "kb": 286,
-          "delta": -4.1,
+          "kb": 307,
+          "delta": -4.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 241,
-          "delta": -19.3,
+          "kb": 253,
+          "delta": -21,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 254,
-          "delta": -14.7,
+          "kb": 263,
+          "delta": -18,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 290,
-          "delta": -2.8,
+          "kb": 311,
+          "delta": -2.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 295,
-          "delta": -1,
+          "kb": 318,
+          "delta": -0.9,
           "isBest": false
         }
       }
@@ -2910,37 +3142,37 @@
     {
       "name": "Mondoweiss",
       "url": "https://mondoweiss.net/",
-      "kb": 132,
+      "kb": 125,
       "results": {
         "swchtml": {
-          "kb": 119,
-          "delta": -9.6,
+          "kb": 112,
+          "delta": -10.2,
           "isBest": false
         },
         "minifier": {
-          "kb": 116,
-          "delta": -11.9,
+          "kb": 109,
+          "delta": -12.6,
           "isBest": true
         },
         "compressor": {
-          "kb": 120,
-          "delta": -9,
+          "kb": 113,
+          "delta": -9.5,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 116,
-          "delta": -11.7,
+          "kb": 109,
+          "delta": -12.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 119,
-          "delta": -9.6,
+          "kb": 112,
+          "delta": -10.2,
           "isBest": false
         },
         "minimize": {
-          "kb": 120,
-          "delta": -8.9,
+          "kb": 113,
+          "delta": -9.4,
           "isBest": false
         }
       }
@@ -2967,7 +3199,7 @@
         },
         "htmlnano": {
           "kb": 35,
-          "delta": -25.7,
+          "delta": -25.8,
           "isBest": false
         },
         "minify": null,
@@ -2986,33 +3218,33 @@
     {
       "name": "netzpolitik.org",
       "url": "https://netzpolitik.org/",
-      "kb": 345,
+      "kb": 346,
       "results": {
         "swchtml": {
-          "kb": 319,
-          "delta": -7.3,
+          "kb": 321,
+          "delta": -7.2,
           "isBest": false
         },
         "minifier": {
-          "kb": 319,
-          "delta": -7.5,
+          "kb": 320,
+          "delta": -7.4,
           "isBest": false
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 319,
+          "kb": 320,
           "delta": -7.6,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 320,
-          "delta": -7.1,
+          "kb": 322,
+          "delta": -7,
           "isBest": false
         },
         "minimize": {
-          "kb": 322,
-          "delta": -6.6,
+          "kb": 323,
+          "delta": -6.5,
           "isBest": false
         }
       }
@@ -3020,37 +3252,37 @@
     {
       "name": "Nextcloud",
       "url": "https://nextcloud.com/",
-      "kb": 242,
+      "kb": 238,
       "results": {
         "swchtml": {
-          "kb": 216,
-          "delta": -10.8,
+          "kb": 213,
+          "delta": -10.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 211,
-          "delta": -12.8,
+          "kb": 208,
+          "delta": -12.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 221,
-          "delta": -8.5,
+          "kb": 218,
+          "delta": -8.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 213,
+          "kb": 210,
           "delta": -12,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 217,
-          "delta": -10.3,
+          "kb": 214,
+          "delta": -10.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 218,
-          "delta": -9.9,
+          "kb": 215,
+          "delta": -9.8,
           "isBest": false
         }
       }
@@ -3058,33 +3290,33 @@
     {
       "name": "Nikkei",
       "url": "https://www.nikkei.com/",
-      "kb": 724,
+      "kb": 672,
       "results": {
         "swchtml": {
-          "kb": 676,
+          "kb": 628,
           "delta": -6.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 658,
-          "delta": -9.2,
+          "kb": 610,
+          "delta": -9.3,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 673,
+          "kb": 625,
           "delta": -7.1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 676,
+          "kb": 628,
           "delta": -6.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 714,
-          "delta": -1.3,
+          "kb": 663,
+          "delta": -1.4,
           "isBest": false
         }
       }
@@ -3092,37 +3324,37 @@
     {
       "name": "noyb",
       "url": "https://noyb.eu/en",
-      "kb": 47,
+      "kb": 48,
       "results": {
         "swchtml": {
           "kb": 36,
-          "delta": -24.7,
+          "delta": -24.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 35,
-          "delta": -25.7,
+          "kb": 36,
+          "delta": -25.4,
           "isBest": true
         },
         "compressor": {
           "kb": 37,
-          "delta": -23,
+          "delta": -22.8,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 35,
-          "delta": -25.4,
+          "kb": 36,
+          "delta": -25.1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 36,
-          "delta": -24.7,
+          "delta": -24.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 36,
-          "delta": -23.3,
+          "kb": 37,
+          "delta": -23.1,
           "isBest": false
         }
       }
@@ -3130,37 +3362,37 @@
     {
       "name": "Omas gegen Rechts",
       "url": "https://www.omas-gegen-rechts.org/",
-      "kb": 123,
+      "kb": 125,
       "results": {
         "swchtml": {
-          "kb": 119,
-          "delta": -3.8,
+          "kb": 120,
+          "delta": -3.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 118,
+          "kb": 120,
           "delta": -4.3,
           "isBest": false
         },
         "compressor": {
-          "kb": 120,
+          "kb": 121,
           "delta": -2.8,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 117,
+          "kb": 118,
           "delta": -5.3,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 119,
-          "delta": -3.7,
+          "kb": 120,
+          "delta": -3.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 120,
-          "delta": -2.9,
+          "kb": 121,
+          "delta": -2.8,
           "isBest": false
         }
       }
@@ -3171,29 +3403,29 @@
       "kb": 364,
       "results": {
         "swchtml": {
-          "kb": 360,
+          "kb": 361,
           "delta": -0.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 358,
+          "kb": 359,
           "delta": -1.5,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 358,
-          "delta": -1.5,
+          "kb": 359,
+          "delta": -1.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 360,
-          "delta": -0.9,
+          "kb": 361,
+          "delta": -0.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 361,
+          "kb": 362,
           "delta": -0.7,
           "isBest": false
         }
@@ -3240,37 +3472,37 @@
     {
       "name": "OpenMedia",
       "url": "https://openmedia.org/",
-      "kb": 58,
+      "kb": 64,
       "results": {
         "swchtml": {
-          "kb": 49,
-          "delta": -14.8,
+          "kb": 55,
+          "delta": -13.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 47,
-          "delta": -18.3,
+          "kb": 53,
+          "delta": -16.9,
           "isBest": true
         },
         "compressor": {
-          "kb": 50,
-          "delta": -13.4,
+          "kb": 56,
+          "delta": -12.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 49,
-          "delta": -14.7,
+          "kb": 55,
+          "delta": -13.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 49,
-          "delta": -14.3,
+          "kb": 56,
+          "delta": -13.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 50,
-          "delta": -13.6,
+          "kb": 56,
+          "delta": -12.5,
           "isBest": false
         }
       }
@@ -3316,37 +3548,37 @@
     {
       "name": "OSCE",
       "url": "https://www.osce.org/",
-      "kb": 175,
+      "kb": 178,
       "results": {
         "swchtml": {
-          "kb": 144,
-          "delta": -18,
+          "kb": 147,
+          "delta": -17.8,
           "isBest": false
         },
         "minifier": {
-          "kb": 143,
-          "delta": -18.5,
+          "kb": 146,
+          "delta": -18.4,
           "isBest": true
         },
         "compressor": {
-          "kb": 147,
-          "delta": -15.9,
+          "kb": 150,
+          "delta": -15.7,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 146,
-          "delta": -16.6,
+          "kb": 148,
+          "delta": -17,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 146,
-          "delta": -16.9,
+          "kb": 149,
+          "delta": -16.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 147,
-          "delta": -15.8,
+          "kb": 151,
+          "delta": -15.6,
           "isBest": false
         }
       }
@@ -3354,37 +3586,37 @@
     {
       "name": "OZeWAI",
       "url": "https://ozewai.org/",
-      "kb": 146,
+      "kb": 148,
       "results": {
         "swchtml": {
-          "kb": 142,
+          "kb": 143,
           "delta": -3,
           "isBest": false
         },
         "minifier": {
-          "kb": 141,
+          "kb": 142,
           "delta": -3.6,
           "isBest": true
         },
         "compressor": {
-          "kb": 143,
+          "kb": 144,
           "delta": -2.1,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 141,
+          "kb": 142,
           "delta": -3.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 142,
+          "kb": 143,
           "delta": -3,
           "isBest": false
         },
         "minimize": {
-          "kb": 143,
-          "delta": -2.2,
+          "kb": 144,
+          "delta": -2.1,
           "isBest": false
         }
       }
@@ -3392,32 +3624,32 @@
     {
       "name": "Página 12",
       "url": "https://www.pagina12.com.ar/",
-      "kb": 891,
+      "kb": 927,
       "results": {
         "swchtml": {
-          "kb": 897,
-          "delta": 0.6,
+          "kb": 929,
+          "delta": 0.2,
           "isBest": false
         },
         "minifier": {
-          "kb": 878,
-          "delta": -1.5,
+          "kb": 914,
+          "delta": -1.4,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 879,
-          "delta": -1.3,
+          "kb": 915,
+          "delta": -1.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 883,
+          "kb": 919,
           "delta": -0.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 885,
+          "kb": 922,
           "delta": -0.6,
           "isBest": false
         }
@@ -3426,32 +3658,32 @@
     {
       "name": "Paradigm Initiative",
       "url": "https://paradigmhq.org/",
-      "kb": 427,
+      "kb": 414,
       "results": {
         "swchtml": {
-          "kb": 363,
-          "delta": -15.2,
+          "kb": 349,
+          "delta": -15.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 353,
-          "delta": -17.5,
+          "kb": 340,
+          "delta": -17.9,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 357,
-          "delta": -16.5,
+          "kb": 344,
+          "delta": -16.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 363,
-          "delta": -15,
+          "kb": 350,
+          "delta": -15.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 402,
+          "kb": 389,
           "delta": -5.9,
           "isBest": false
         }
@@ -3460,36 +3692,36 @@
     {
       "name": "PC Watch",
       "url": "https://pc.watch.impress.co.jp/",
-      "kb": 177,
+      "kb": 169,
       "results": {
         "swchtml": {
-          "kb": 168,
-          "delta": -5.1,
+          "kb": 161,
+          "delta": -5,
           "isBest": false
         },
         "minifier": {
-          "kb": 164,
-          "delta": -7.2,
+          "kb": 157,
+          "delta": -7.1,
           "isBest": true
         },
         "compressor": {
-          "kb": 172,
+          "kb": 165,
           "delta": -2.6,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 165,
-          "delta": -6.9,
+          "kb": 158,
+          "delta": -6.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 168,
-          "delta": -5.1,
+          "kb": 161,
+          "delta": -5,
           "isBest": false
         },
         "minimize": {
-          "kb": 172,
+          "kb": 165,
           "delta": -2.4,
           "isBest": false
         }
@@ -3498,37 +3730,37 @@
     {
       "name": "Piccalilli",
       "url": "https://piccalil.li/",
-      "kb": 80,
+      "kb": 83,
       "results": {
         "swchtml": {
-          "kb": 76,
+          "kb": 79,
           "delta": -4.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 76,
+          "kb": 79,
           "delta": -4.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 78,
-          "delta": -2.3,
+          "kb": 81,
+          "delta": -2.4,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 76,
-          "delta": -4.1,
+          "kb": 79,
+          "delta": -4.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 76,
-          "delta": -4.1,
+          "kb": 79,
+          "delta": -4,
           "isBest": false
         },
         "minimize": {
-          "kb": 78,
-          "delta": -2.4,
+          "kb": 81,
+          "delta": -2.5,
           "isBest": false
         }
       }
@@ -3555,7 +3787,7 @@
         },
         "htmlnano": {
           "kb": 61,
-          "delta": -26.5,
+          "delta": -27,
           "isBest": false
         },
         "minify": null,
@@ -3574,32 +3806,32 @@
     {
       "name": "Proton",
       "url": "https://proton.me/",
-      "kb": 435,
+      "kb": 437,
       "results": {
         "swchtml": {
-          "kb": 400,
+          "kb": 402,
           "delta": -8,
           "isBest": false
         },
         "minifier": {
-          "kb": 396,
+          "kb": 397,
           "delta": -9,
           "isBest": false
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 392,
-          "delta": -9.9,
+          "kb": 393,
+          "delta": -10,
           "isBest": true
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 403,
+          "kb": 404,
           "delta": -7.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 427,
+          "kb": 428,
           "delta": -2,
           "isBest": false
         }
@@ -3608,37 +3840,37 @@
     {
       "name": "Public Eye",
       "url": "https://www.publiceye.ch/en",
-      "kb": 289,
+      "kb": 259,
       "results": {
         "swchtml": {
-          "kb": 190,
-          "delta": -34.5,
+          "kb": 167,
+          "delta": -35.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 79,
-          "delta": -72.6,
+          "kb": 73,
+          "delta": -71.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 191,
-          "delta": -34.1,
+          "kb": 168,
+          "delta": -35.1,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 188,
-          "delta": -34.9,
+          "kb": 166,
+          "delta": -36,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 190,
-          "delta": -34.4,
+          "kb": 167,
+          "delta": -35.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 190,
-          "delta": -34.4,
+          "kb": 167,
+          "delta": -35.4,
           "isBest": false
         }
       }
@@ -3646,7 +3878,7 @@
     {
       "name": "Qiita",
       "url": "https://qiita.com/",
-      "kb": 430,
+      "kb": 429,
       "results": {
         "swchtml": {
           "kb": 417,
@@ -3654,19 +3886,19 @@
           "isBest": false
         },
         "minifier": {
-          "kb": 417,
+          "kb": 416,
           "delta": -3,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 419,
-          "delta": -2.5,
+          "kb": 417,
+          "delta": -2.9,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 419,
+          "kb": 418,
           "delta": -2.5,
           "isBest": false
         },
@@ -3699,7 +3931,7 @@
         },
         "htmlnano": {
           "kb": 31,
-          "delta": -16.3,
+          "delta": -16.8,
           "isBest": false
         },
         "minify": null,
@@ -3718,37 +3950,37 @@
     {
       "name": "Qwant",
       "url": "https://www.qwant.com/",
-      "kb": 137,
+      "kb": 127,
       "results": {
         "swchtml": {
-          "kb": 135,
-          "delta": -1.9,
+          "kb": 125,
+          "delta": -1.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 134,
-          "delta": -2,
+          "kb": 125,
+          "delta": -1.8,
           "isBest": true
         },
         "compressor": {
-          "kb": 135,
-          "delta": -1.2,
+          "kb": 126,
+          "delta": -1,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 135,
-          "delta": -1.4,
+          "kb": 125,
+          "delta": -1.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 135,
-          "delta": -1.4,
+          "kb": 125,
+          "delta": -1.2,
           "isBest": false
         },
         "minimize": {
-          "kb": 135,
-          "delta": -1.3,
+          "kb": 125,
+          "delta": -1.1,
           "isBest": false
         }
       }
@@ -3756,7 +3988,7 @@
     {
       "name": "R3D",
       "url": "https://r3d.mx/",
-      "kb": 310,
+      "kb": 311,
       "results": {
         "swchtml": {
           "kb": 306,
@@ -3764,13 +3996,13 @@
           "isBest": false
         },
         "minifier": {
-          "kb": 305,
+          "kb": 306,
           "delta": -1.6,
           "isBest": false
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 305,
+          "kb": 306,
           "delta": -1.6,
           "isBest": true
         },
@@ -3781,7 +4013,7 @@
           "isBest": false
         },
         "minimize": {
-          "kb": 306,
+          "kb": 307,
           "delta": -1.3,
           "isBest": false
         }
@@ -3790,33 +4022,33 @@
     {
       "name": "Rappler",
       "url": "https://www.rappler.com/",
-      "kb": 794,
+      "kb": 789,
       "results": {
         "swchtml": {
-          "kb": 750,
+          "kb": 745,
           "delta": -5.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 743,
-          "delta": -6.4,
+          "kb": 738,
+          "delta": -6.5,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 757,
-          "delta": -4.7,
+          "kb": 749,
+          "delta": -5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 758,
-          "delta": -4.5,
+          "kb": 753,
+          "delta": -4.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 766,
-          "delta": -3.5,
+          "kb": 761,
+          "delta": -3.6,
           "isBest": false
         }
       }
@@ -3862,7 +4094,7 @@
     {
       "name": "Reporters Without Borders",
       "url": "https://rsf.org/en",
-      "kb": 114,
+      "kb": 115,
       "results": {
         "swchtml": {
           "kb": 104,
@@ -3870,18 +4102,18 @@
           "isBest": false
         },
         "minifier": {
-          "kb": 103,
+          "kb": 104,
           "delta": -9.9,
           "isBest": true
         },
         "compressor": {
-          "kb": 106,
-          "delta": -7.2,
+          "kb": 107,
+          "delta": -7.1,
           "isBest": false
         },
         "htmlnano": {
           "kb": 104,
-          "delta": -9.4,
+          "delta": -9.6,
           "isBest": false
         },
         "minify": null,
@@ -3891,8 +4123,8 @@
           "isBest": false
         },
         "minimize": {
-          "kb": 106,
-          "delta": -7.4,
+          "kb": 107,
+          "delta": -7.3,
           "isBest": false
         }
       }
@@ -3909,7 +4141,7 @@
         },
         "minifier": {
           "kb": 168,
-          "delta": -8.2,
+          "delta": -8.3,
           "isBest": true
         },
         "compressor": {
@@ -3942,7 +4174,7 @@
       "results": {
         "swchtml": {
           "kb": 91,
-          "delta": -32,
+          "delta": -32.1,
           "isBest": false
         },
         "minifier": {
@@ -3952,7 +4184,7 @@
         },
         "compressor": {
           "kb": 93,
-          "delta": -30.5,
+          "delta": -30.6,
           "isBest": false
         },
         "htmlnano": {
@@ -3963,7 +4195,7 @@
         "minify": null,
         "minifyhtml": {
           "kb": 91,
-          "delta": -32,
+          "delta": -32.1,
           "isBest": false
         },
         "minimize": {
@@ -3976,37 +4208,33 @@
     {
       "name": "SAFEnet",
       "url": "https://safenet.or.id/",
-      "kb": 268,
+      "kb": 813,
       "results": {
         "swchtml": {
-          "kb": 239,
-          "delta": -10.7,
+          "kb": 784,
+          "delta": -3.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 233,
-          "delta": -13.1,
+          "kb": 778,
+          "delta": -4.3,
           "isBest": true
         },
-        "compressor": {
-          "kb": 247,
-          "delta": -7.6,
-          "isBest": false
-        },
+        "compressor": null,
         "htmlnano": {
-          "kb": 239,
-          "delta": -10.7,
+          "kb": 784,
+          "delta": -3.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 241,
-          "delta": -10,
+          "kb": 786,
+          "delta": -3.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 246,
-          "delta": -8,
+          "kb": 791,
+          "delta": -2.6,
           "isBest": false
         }
       }
@@ -4061,12 +4289,12 @@
         },
         "minifier": {
           "kb": 18,
-          "delta": -14.7,
+          "delta": -14.6,
           "isBest": true
         },
         "compressor": {
-          "kb": 18,
-          "delta": -11,
+          "kb": 19,
+          "delta": -10.9,
           "isBest": false
         },
         "htmlnano": {
@@ -4077,12 +4305,12 @@
         "minify": null,
         "minifyhtml": {
           "kb": 18,
-          "delta": -13.5,
+          "delta": -13.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 18,
-          "delta": -11.4,
+          "kb": 19,
+          "delta": -11.3,
           "isBest": false
         }
       }
@@ -4090,36 +4318,36 @@
     {
       "name": "SFLC.in",
       "url": "https://sflc.in/",
-      "kb": 212,
+      "kb": 215,
       "results": {
         "swchtml": {
-          "kb": 207,
-          "delta": -2.4,
+          "kb": 210,
+          "delta": -2.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 205,
+          "kb": 207,
           "delta": -3.4,
           "isBest": true
         },
         "compressor": {
-          "kb": 210,
+          "kb": 212,
           "delta": -1.2,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 207,
-          "delta": -2.7,
+          "kb": 209,
+          "delta": -2.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 209,
+          "kb": 211,
           "delta": -1.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 210,
+          "kb": 212,
           "delta": -1.1,
           "isBest": false
         }
@@ -4128,36 +4356,36 @@
     {
       "name": "SitePoint",
       "url": "https://www.sitepoint.com/",
-      "kb": 231,
+      "kb": 223,
       "results": {
         "swchtml": {
-          "kb": 226,
+          "kb": 219,
           "delta": -1.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 224,
+          "kb": 217,
           "delta": -2.9,
           "isBest": true
         },
         "compressor": {
-          "kb": 229,
+          "kb": 221,
           "delta": -0.7,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 227,
-          "delta": -1.8,
+          "kb": 219,
+          "delta": -2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 229,
+          "kb": 221,
           "delta": -1,
           "isBest": false
         },
         "minimize": {
-          "kb": 229,
+          "kb": 221,
           "delta": -0.7,
           "isBest": false
         }
@@ -4166,36 +4394,32 @@
     {
       "name": "Smashing Magazine",
       "url": "https://www.smashingmagazine.com/",
-      "kb": 289,
+      "kb": 317,
       "results": {
         "swchtml": {
-          "kb": 288,
-          "delta": -0.4,
+          "kb": 315,
+          "delta": -0.3,
           "isBest": false
         },
         "minifier": {
-          "kb": 288,
-          "delta": -0.6,
+          "kb": 315,
+          "delta": -0.5,
           "isBest": true
         },
-        "compressor": {
-          "kb": 289,
-          "delta": -0.1,
-          "isBest": false
-        },
+        "compressor": null,
         "htmlnano": {
-          "kb": 288,
-          "delta": -0.4,
+          "kb": 315,
+          "delta": -0.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 288,
-          "delta": -0.4,
+          "kb": 315,
+          "delta": -0.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 290,
+          "kb": 317,
           "delta": 0,
           "isBest": false
         }
@@ -4204,36 +4428,36 @@
     {
       "name": "SMEX",
       "url": "https://smex.org/",
-      "kb": 178,
+      "kb": 187,
       "results": {
         "swchtml": {
-          "kb": 174,
-          "delta": -2.2,
+          "kb": 183,
+          "delta": -2.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 169,
-          "delta": -5.4,
+          "kb": 177,
+          "delta": -5.2,
           "isBest": true
         },
         "compressor": {
-          "kb": 175,
-          "delta": -1.6,
+          "kb": 184,
+          "delta": -1.5,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 169,
-          "delta": -5.3,
+          "kb": 177,
+          "delta": -5.1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 175,
-          "delta": -2.1,
+          "kb": 183,
+          "delta": -2,
           "isBest": false
         },
         "minimize": {
-          "kb": 176,
+          "kb": 184,
           "delta": -1.5,
           "isBest": false
         }
@@ -4245,7 +4469,7 @@
       "kb": 363,
       "results": {
         "swchtml": {
-          "kb": 354,
+          "kb": 353,
           "delta": -2.6,
           "isBest": false
         },
@@ -4256,14 +4480,14 @@
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 354,
-          "delta": -2.5,
+          "kb": 353,
+          "delta": -2.6,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 355,
-          "delta": -2.1,
+          "delta": -2.2,
           "isBest": false
         },
         "minimize": {
@@ -4276,37 +4500,37 @@
     {
       "name": "Startup-Verband",
       "url": "https://startupverband.de/",
-      "kb": 59,
+      "kb": 61,
       "results": {
         "swchtml": {
-          "kb": 42,
+          "kb": 43,
           "delta": -28.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 41,
+          "kb": 42,
           "delta": -30.6,
           "isBest": true
         },
         "compressor": {
-          "kb": 43,
-          "delta": -27.3,
+          "kb": 44,
+          "delta": -27.4,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 41,
-          "delta": -29.6,
+          "kb": 43,
+          "delta": -29.7,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 42,
+          "kb": 44,
           "delta": -28.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 43,
-          "delta": -27.4,
+          "kb": 44,
+          "delta": -27.5,
           "isBest": false
         }
       }
@@ -4314,33 +4538,33 @@
     {
       "name": "TAZ",
       "url": "https://taz.de/",
-      "kb": 389,
+      "kb": 381,
       "results": {
         "swchtml": {
-          "kb": 364,
-          "delta": -6.6,
+          "kb": 355,
+          "delta": -6.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 342,
-          "delta": -12.2,
+          "kb": 332,
+          "delta": -12.7,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 358,
-          "delta": -8,
+          "kb": 349,
+          "delta": -8.4,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 364,
-          "delta": -6.6,
+          "kb": 355,
+          "delta": -6.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 365,
-          "delta": -6.1,
+          "kb": 356,
+          "delta": -6.5,
           "isBest": false
         }
       }
@@ -4348,37 +4572,37 @@
     {
       "name": "TEDIC",
       "url": "https://www.tedic.org/",
-      "kb": 98,
+      "kb": 100,
       "results": {
         "swchtml": {
-          "kb": 88,
+          "kb": 89,
           "delta": -10.4,
           "isBest": false
         },
         "minifier": {
-          "kb": 87,
+          "kb": 88,
           "delta": -12.1,
           "isBest": true
         },
         "compressor": {
-          "kb": 89,
+          "kb": 90,
           "delta": -9.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 88,
-          "delta": -10.4,
+          "kb": 89,
+          "delta": -10.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 88,
+          "kb": 90,
           "delta": -10.1,
           "isBest": false
         },
         "minimize": {
-          "kb": 89,
-          "delta": -9.9,
+          "kb": 90,
+          "delta": -10,
           "isBest": false
         }
       }
@@ -4386,10 +4610,10 @@
     {
       "name": "TetraLogical",
       "url": "https://tetralogical.com/",
-      "kb": 93,
+      "kb": 92,
       "results": {
         "swchtml": {
-          "kb": 86,
+          "kb": 85,
           "delta": -7.7,
           "isBest": false
         },
@@ -4400,12 +4624,12 @@
         },
         "compressor": {
           "kb": 87,
-          "delta": -5.9,
+          "delta": -6,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 87,
-          "delta": -6.4,
+          "kb": 86,
+          "delta": -6.9,
           "isBest": false
         },
         "minify": null,
@@ -4424,37 +4648,37 @@
     {
       "name": "The Daily Star",
       "url": "https://www.thedailystar.net/",
-      "kb": 275,
+      "kb": 273,
       "results": {
         "swchtml": {
-          "kb": 220,
+          "kb": 218,
           "delta": -20.2,
           "isBest": false
         },
         "minifier": {
-          "kb": 217,
+          "kb": 216,
           "delta": -21,
           "isBest": true
         },
         "compressor": {
-          "kb": 224,
-          "delta": -18.5,
+          "kb": 222,
+          "delta": -18.8,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 220,
-          "delta": -19.9,
+          "kb": 218,
+          "delta": -20.1,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 221,
-          "delta": -19.7,
+          "kb": 219,
+          "delta": -19.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 222,
-          "delta": -19.3,
+          "kb": 220,
+          "delta": -19.5,
           "isBest": false
         }
       }
@@ -4462,33 +4686,33 @@
     {
       "name": "The Kyiv Independent",
       "url": "https://kyivindependent.com/",
-      "kb": 376,
+      "kb": 364,
       "results": {
         "swchtml": {
-          "kb": 367,
+          "kb": 354,
           "delta": -2.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 361,
-          "delta": -3.9,
+          "kb": 349,
+          "delta": -4,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 364,
-          "delta": -3.2,
+          "kb": 352,
+          "delta": -3.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 368,
-          "delta": -2.2,
+          "kb": 355,
+          "delta": -2.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 372,
-          "delta": -1,
+          "kb": 360,
+          "delta": -1.1,
           "isBest": false
         }
       }
@@ -4496,37 +4720,37 @@
     {
       "name": "The Left",
       "url": "https://left.eu/",
-      "kb": 170,
+      "kb": 181,
       "results": {
         "swchtml": {
-          "kb": 150,
-          "delta": -12,
+          "kb": 159,
+          "delta": -12.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 145,
-          "delta": -14.5,
+          "kb": 155,
+          "delta": -14.4,
           "isBest": true
         },
         "compressor": {
-          "kb": 157,
-          "delta": -7.5,
+          "kb": 167,
+          "delta": -7.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 148,
-          "delta": -13.2,
+          "kb": 157,
+          "delta": -13.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 150,
-          "delta": -11.6,
+          "kb": 159,
+          "delta": -11.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 157,
-          "delta": -7.7,
+          "kb": 167,
+          "delta": -7.4,
           "isBest": false
         }
       }
@@ -4534,32 +4758,32 @@
     {
       "name": "The Register",
       "url": "https://www.theregister.com/",
-      "kb": 1116,
+      "kb": 1104,
       "results": {
         "swchtml": {
-          "kb": 892,
+          "kb": 882,
           "delta": -20.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 840,
+          "kb": 830,
           "delta": -24.8,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 859,
+          "kb": 850,
           "delta": -23,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 895,
+          "kb": 886,
           "delta": -19.8,
           "isBest": false
         },
         "minimize": {
-          "kb": 897,
+          "kb": 887,
           "delta": -19.7,
           "isBest": false
         }
@@ -4568,32 +4792,32 @@
     {
       "name": "The Spinoff",
       "url": "https://thespinoff.co.nz/",
-      "kb": 493,
+      "kb": 477,
       "results": {
         "swchtml": {
-          "kb": 476,
-          "delta": -3.5,
+          "kb": 460,
+          "delta": -3.6,
           "isBest": false
         },
         "minifier": {
-          "kb": 453,
+          "kb": 439,
           "delta": -8,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 457,
-          "delta": -7.2,
+          "kb": 441,
+          "delta": -7.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 483,
+          "kb": 468,
           "delta": -2,
           "isBest": false
         },
         "minimize": {
-          "kb": 487,
+          "kb": 471,
           "delta": -1.2,
           "isBest": false
         }
@@ -4602,7 +4826,7 @@
     {
       "name": "Threema",
       "url": "https://threema.com/en",
-      "kb": 694,
+      "kb": 693,
       "results": {
         "swchtml": {
           "kb": 465,
@@ -4610,25 +4834,25 @@
           "isBest": false
         },
         "minifier": {
-          "kb": 362,
+          "kb": 361,
           "delta": -47.8,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 465,
-          "delta": -32.9,
+          "kb": 367,
+          "delta": -47,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 489,
+          "kb": 488,
           "delta": -29.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 368,
-          "delta": -47,
+          "kb": 367,
+          "delta": -47.1,
           "isBest": false
         }
       }
@@ -4636,36 +4860,36 @@
     {
       "name": "Toss Tech",
       "url": "https://toss.tech/",
-      "kb": 295,
+      "kb": 323,
       "results": {
         "swchtml": {
-          "kb": 293,
+          "kb": 321,
           "delta": -0.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 293,
-          "delta": -0.9,
+          "kb": 321,
+          "delta": -0.8,
           "isBest": true
         },
         "compressor": {
-          "kb": 294,
+          "kb": 322,
           "delta": -0.5,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 293,
+          "kb": 321,
           "delta": -0.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 293,
-          "delta": -0.7,
+          "kb": 321,
+          "delta": -0.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 293,
+          "kb": 321,
           "delta": -0.6,
           "isBest": false
         }
@@ -4674,33 +4898,33 @@
     {
       "name": "TPGi",
       "url": "https://www.tpgi.com/",
-      "kb": 372,
+      "kb": 387,
       "results": {
         "swchtml": {
-          "kb": 355,
-          "delta": -4.4,
+          "kb": 370,
+          "delta": -4.2,
           "isBest": false
         },
         "minifier": {
-          "kb": 353,
-          "delta": -4.9,
+          "kb": 368,
+          "delta": -4.7,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 357,
-          "delta": -3.9,
+          "kb": 369,
+          "delta": -4.5,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 357,
-          "delta": -3.9,
+          "kb": 372,
+          "delta": -3.7,
           "isBest": false
         },
         "minimize": {
-          "kb": 362,
-          "delta": -2.5,
+          "kb": 377,
+          "delta": -2.4,
           "isBest": false
         }
       }
@@ -4727,7 +4951,7 @@
         },
         "htmlnano": {
           "kb": 56,
-          "delta": -5.1,
+          "delta": -5.3,
           "isBest": false
         },
         "minify": null,
@@ -4756,7 +4980,7 @@
         "minifier": {
           "kb": 78,
           "delta": -4.7,
-          "isBest": true
+          "isBest": false
         },
         "compressor": {
           "kb": 80,
@@ -4764,9 +4988,9 @@
           "isBest": false
         },
         "htmlnano": {
-          "kb": 79,
-          "delta": -4.4,
-          "isBest": false
+          "kb": 78,
+          "delta": -4.8,
+          "isBest": true
         },
         "minify": null,
         "minifyhtml": {
@@ -4784,37 +5008,37 @@
     {
       "name": "Tuta",
       "url": "https://tuta.com/",
-      "kb": 247,
+      "kb": 265,
       "results": {
         "swchtml": {
-          "kb": 231,
-          "delta": -6.5,
+          "kb": 247,
+          "delta": -6.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 229,
-          "delta": -7.1,
+          "kb": 246,
+          "delta": -7.3,
           "isBest": true
         },
         "compressor": {
-          "kb": 239,
-          "delta": -3.1,
+          "kb": 256,
+          "delta": -3.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 233,
-          "delta": -5.5,
+          "kb": 250,
+          "delta": -5.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 233,
-          "delta": -5.5,
+          "kb": 250,
+          "delta": -5.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 239,
-          "delta": -3.4,
+          "kb": 256,
+          "delta": -3.5,
           "isBest": false
         }
       }
@@ -4822,36 +5046,36 @@
     {
       "name": "United Nations",
       "url": "https://www.un.org/en/",
-      "kb": 163,
+      "kb": 160,
       "results": {
         "swchtml": {
-          "kb": 140,
-          "delta": -14,
+          "kb": 137,
+          "delta": -14.1,
           "isBest": false
         },
         "minifier": {
-          "kb": 135,
-          "delta": -17,
+          "kb": 133,
+          "delta": -17.1,
           "isBest": true
         },
         "compressor": {
-          "kb": 142,
-          "delta": -12.8,
+          "kb": 139,
+          "delta": -12.9,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 136,
-          "delta": -16.7,
+          "kb": 133,
+          "delta": -16.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 140,
-          "delta": -14.2,
+          "kb": 137,
+          "delta": -14.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 142,
+          "kb": 139,
           "delta": -13.1,
           "isBest": false
         }
@@ -4878,19 +5102,19 @@
           "isBest": false
         },
         "htmlnano": {
-          "kb": 70,
-          "delta": -12.1,
+          "kb": 69,
+          "delta": -12.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 70,
-          "delta": -12,
+          "delta": -12.1,
           "isBest": false
         },
         "minimize": {
           "kb": 71,
-          "delta": -10.7,
+          "delta": -10.8,
           "isBest": false
         }
       }
@@ -4898,37 +5122,75 @@
     {
       "name": "W3C",
       "url": "https://www.w3.org/",
-      "kb": 48,
+      "kb": 49,
       "results": {
         "swchtml": {
-          "kb": 38,
-          "delta": -20,
+          "kb": 40,
+          "delta": -19.5,
           "isBest": false
         },
         "minifier": {
-          "kb": 38,
-          "delta": -20.3,
+          "kb": 40,
+          "delta": -19.8,
           "isBest": true
         },
         "compressor": {
-          "kb": 39,
-          "delta": -18.6,
+          "kb": 41,
+          "delta": -18,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 38,
-          "delta": -19.9,
+          "kb": 40,
+          "delta": -19.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 38,
-          "delta": -19.9,
+          "kb": 40,
+          "delta": -19.3,
           "isBest": false
         },
         "minimize": {
-          "kb": 39,
-          "delta": -18.5,
+          "kb": 41,
+          "delta": -17.9,
+          "isBest": false
+        }
+      }
+    },
+    {
+      "name": "Who Funds My Rep",
+      "url": "https://whofundsmyrep.com/",
+      "kb": 34,
+      "results": {
+        "swchtml": {
+          "kb": 30,
+          "delta": -11.3,
+          "isBest": false
+        },
+        "minifier": {
+          "kb": 30,
+          "delta": -11.6,
+          "isBest": true
+        },
+        "compressor": {
+          "kb": 31,
+          "delta": -9.7,
+          "isBest": false
+        },
+        "htmlnano": {
+          "kb": 30,
+          "delta": -11.3,
+          "isBest": false
+        },
+        "minify": null,
+        "minifyhtml": {
+          "kb": 30,
+          "delta": -11.2,
+          "isBest": false
+        },
+        "minimize": {
+          "kb": 30,
+          "delta": -11.3,
           "isBest": false
         }
       }
@@ -4936,37 +5198,37 @@
     {
       "name": "Wikimedia Foundation",
       "url": "https://wikimediafoundation.org/",
-      "kb": 232,
+      "kb": 234,
       "results": {
         "swchtml": {
-          "kb": 221,
+          "kb": 222,
           "delta": -4.9,
           "isBest": false
         },
         "minifier": {
-          "kb": 220,
+          "kb": 221,
           "delta": -5.3,
           "isBest": true
         },
         "compressor": {
-          "kb": 224,
+          "kb": 225,
           "delta": -3.6,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 221,
+          "kb": 222,
           "delta": -4.8,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 222,
+          "kb": 223,
           "delta": -4.5,
           "isBest": false
         },
         "minimize": {
-          "kb": 224,
-          "delta": -3.8,
+          "kb": 225,
+          "delta": -3.7,
           "isBest": false
         }
       }
@@ -4974,37 +5236,37 @@
     {
       "name": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Main_Page",
-      "kb": 261,
+      "kb": 252,
       "results": {
         "swchtml": {
-          "kb": 246,
-          "delta": -5.9,
+          "kb": 237,
+          "delta": -6,
           "isBest": false
         },
         "minifier": {
-          "kb": 242,
+          "kb": 233,
           "delta": -7.4,
           "isBest": true
         },
         "compressor": {
-          "kb": 249,
-          "delta": -4.5,
+          "kb": 241,
+          "delta": -4.6,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 242,
+          "kb": 234,
           "delta": -7.3,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 246,
-          "delta": -5.9,
+          "kb": 237,
+          "delta": -6,
           "isBest": false
         },
         "minimize": {
-          "kb": 249,
-          "delta": -4.5,
+          "kb": 241,
+          "delta": -4.6,
           "isBest": false
         }
       }
@@ -5012,36 +5274,36 @@
     {
       "name": "WordPress Blog",
       "url": "https://wordpress.com/blog/",
-      "kb": 229,
+      "kb": 231,
       "results": {
         "swchtml": {
-          "kb": 208,
-          "delta": -9.1,
+          "kb": 210,
+          "delta": -9,
           "isBest": false
         },
         "minifier": {
-          "kb": 207,
-          "delta": -9.8,
+          "kb": 208,
+          "delta": -9.7,
           "isBest": true
         },
         "compressor": {
-          "kb": 212,
-          "delta": -7.4,
+          "kb": 214,
+          "delta": -7.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 208,
-          "delta": -9,
+          "kb": 210,
+          "delta": -9.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 210,
-          "delta": -8.5,
+          "kb": 212,
+          "delta": -8.4,
           "isBest": false
         },
         "minimize": {
-          "kb": 212,
+          "kb": 214,
           "delta": -7.2,
           "isBest": false
         }
@@ -5050,32 +5312,32 @@
     {
       "name": "Yle",
       "url": "https://yle.fi/",
-      "kb": 549,
+      "kb": 498,
       "results": {
         "swchtml": {
-          "kb": 543,
+          "kb": 493,
           "delta": -1,
           "isBest": false
         },
         "minifier": {
-          "kb": 517,
-          "delta": -5.9,
+          "kb": 468,
+          "delta": -6.1,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 521,
-          "delta": -5,
+          "kb": 472,
+          "delta": -5.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 543,
+          "kb": 493,
           "delta": -1,
           "isBest": false
         },
         "minimize": {
-          "kb": 543,
+          "kb": 493,
           "delta": -1,
           "isBest": false
         }
@@ -5084,32 +5346,32 @@
     {
       "name": "報導者",
       "url": "https://www.twreporter.org/",
-      "kb": 334,
+      "kb": 343,
       "results": {
         "swchtml": {
-          "kb": 331,
+          "kb": 339,
           "delta": -1,
           "isBest": false
         },
         "minifier": {
-          "kb": 322,
-          "delta": -3.7,
+          "kb": 330,
+          "delta": -3.6,
           "isBest": true
         },
         "compressor": null,
         "htmlnano": {
-          "kb": 328,
-          "delta": -1.9,
+          "kb": 336,
+          "delta": -2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 332,
+          "kb": 341,
           "delta": -0.6,
           "isBest": false
         },
         "minimize": {
-          "kb": 333,
+          "kb": 341,
           "delta": -0.5,
           "isBest": false
         }
@@ -5122,7 +5384,7 @@
       "results": {
         "swchtml": {
           "kb": 54,
-          "delta": -31.5,
+          "delta": -31.6,
           "isBest": false
         },
         "minifier": {
@@ -5132,23 +5394,23 @@
         },
         "compressor": {
           "kb": 57,
-          "delta": -28.1,
+          "delta": -28.2,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 56,
-          "delta": -29.3,
+          "kb": 55,
+          "delta": -29.7,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
           "kb": 56,
-          "delta": -28.7,
+          "delta": -28.8,
           "isBest": false
         },
         "minimize": {
           "kb": 57,
-          "delta": -28.1,
+          "delta": -28.2,
           "isBest": false
         }
       }
@@ -5156,36 +5418,36 @@
     {
       "name": "稀土掘金",
       "url": "https://juejin.cn/",
-      "kb": 78,
+      "kb": 76,
       "results": {
         "swchtml": {
-          "kb": 74,
+          "kb": 72,
           "delta": -4.7,
           "isBest": false
         },
         "minifier": {
-          "kb": 73,
-          "delta": -6.8,
+          "kb": 71,
+          "delta": -6.9,
           "isBest": true
         },
         "compressor": {
-          "kb": 75,
+          "kb": 73,
           "delta": -3.3,
           "isBest": false
         },
         "htmlnano": {
-          "kb": 75,
-          "delta": -4,
+          "kb": 73,
+          "delta": -4.2,
           "isBest": false
         },
         "minify": null,
         "minifyhtml": {
-          "kb": 75,
+          "kb": 73,
           "delta": -3.9,
           "isBest": false
         },
         "minimize": {
-          "kb": 75,
+          "kb": 73,
           "delta": -3.5,
           "isBest": false
         }
