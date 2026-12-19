@@ -5,7 +5,7 @@ import { existsSync } from 'fs';
 
 const readSites = async file => JSON.parse(await fs.readFile(new URL(`../${file}`, import.meta.url), 'utf8'));
 const sites = await readSites('sites.json');
-const sitesBackup = await readSites('sites.backup.json');
+const sitesPool = await readSites('sites.pool.json');
 
 // HTML Minifier’s backtest uses the same sample set; keep both in sync when changing either
 const fileSitesBacktest = '../html-minifier/backtest/sites.json';
@@ -35,18 +35,40 @@ describe('sites.json', () => {
   });
 });
 
-describe('sites.backup.json', () => {
+describe('sites.pool.json', () => {
+  const entriesPool = Object.values(sitesPool).flatMap(section => Object.entries(section));
+
+  it('Has “candidates,” “failing,” and “discarded” sections only', () => {
+    assert.deepEqual(Object.keys(sitesPool), ['candidates', 'failing', 'discarded']);
+  });
+
   it('Lists HTTPS URLs only', () => {
-    for (const [name, url] of Object.entries(sitesBackup)) {
+    for (const [name, url] of entriesPool) {
       assert.equal(new URL(url).protocol, 'https:', name);
     }
   });
 
-  it('Shares no names or URLs with sites.json', () => {
+  it('Shares no names or URLs between sections or with sites.json', () => {
+    const names = new Set(Object.keys(sites));
     const urls = new Set(Object.values(sites));
-    for (const [name, url] of Object.entries(sitesBackup)) {
-      assert.ok(!(name in sites), name);
+    for (const [name, url] of entriesPool) {
+      assert.ok(!names.has(name), name);
       assert.ok(!urls.has(url), url);
+      names.add(name);
+      urls.add(url);
+    }
+  });
+
+  // Catches re-added sites whose name and URL both differ slightly
+  it('Shares no domains between sections or with sites.json', () => {
+    const getDomain = url => new URL(url).hostname.replace(/^www\./, '');
+    const domains = new Map(Object.entries(sites).map(([name, url]) => [getDomain(url), `${name} (sites.json)`]));
+    for (const [section, entries] of Object.entries(sitesPool)) {
+      const domainsSection = Object.entries(entries).map(([name, url]) => [getDomain(url), `${name} (${section})`]);
+      for (const [domain, label] of domainsSection) {
+        assert.ok(!domains.has(domain), `${label} shares ${domain} with ${domains.get(domain)}`);
+      }
+      for (const [domain, label] of domainsSection) domains.set(domain, label);
     }
   });
 });
