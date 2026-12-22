@@ -4,7 +4,7 @@ A collection of regularly updated benchmarks for web page minifiers ([context](h
 
 <!-- Oh no, GitHub -->
 <div align="center">
-	<a href="https://j9t.github.io/minifier-benchmarks/"><img src="https://j9t.github.io/minifier-benchmarks/logo.svg" alt="The Minifier Benchmarks Project.”" width="150" height="150"></a><br>
+	<a href="https://j9t.github.io/minifier-benchmarks/"><img src="https://j9t.github.io/minifier-benchmarks/logo.svg" alt="The Minifier Benchmarks Project." width="150" height="150"></a><br>
 	Visit <a href="https://j9t.github.io/minifier-benchmarks/">the <strong>Minifier Benchmarks Project</strong> website</a> for interactive results.<br><br>
 </div>
 
@@ -356,7 +356,7 @@ Benchmarks last updated: Dec 19, 2026 (Node.js 26.15.1, macOS 27.2.1, Apple M4)
   - minify can’t limit minification to HTML (it always minifies CSS and JavaScript, too), which is why it only takes part in maximum minification.
     + Note: minify’s npm package includes native libraries for macOS on ARM, Linux on x64 and ARM, and Windows on x64; on other platforms, building the library requires Go 1.24+ and a C compiler (without it, minify’s results will show as “n/a”).
   - Minimize only minifies HTML.
-* Sites: The sample set (sites.json) is shared with [HTML Minifier’s backtest](https://github.com/j9t/html-minifier/blob/main/backtest/sites.json)—when changing one, change both. sites.pool.json keeps candidates for the sample set, sites that currently fail (e.g., because they block requests), and discarded sites.
+* Sites: The sample set (sites.json) is shared with [HTML Minifier’s backtest](https://github.com/j9t/html-minifier/blob/main/backtest/sites.json)—when changing one, change both. sites.pool.json keeps candidates for the sample set, sites that currently fail (e.g., because they block requests), and discarded sites. (Sites need to serve at least 10 KB of HTML, as smaller pages are mostly app shells or error pages, with little to minify.)
 * Configuration: Each minifier runs with a general configuration for all sites. Where a minifier offers a dedicated option to handle a case correctly (e.g., HTML Minifier’s `inlineCustomElements` for custom elements that are displayed inline), its output is not considered incorrect, even when that option isn’t set here (specifying custom settings for all sites for all minifiers is impractical).
 * Calculation:
   - Calculations are done based on bytes, which are used to compare effectiveness.

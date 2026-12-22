@@ -4,6 +4,9 @@ import fs from 'fs/promises';
 
 const urls = JSON.parse(await fs.readFile(new URL('../sites.json', import.meta.url), 'utf8'));
 
+// Smaller pages are mostly app shells or error pages, with little to minify
+const SIZE_MIN_KB = 10;
+
 for (const mode of ['html', 'max']) {
   describe(`site/public/data/${mode}.json`, async () => {
     const data = JSON.parse(await fs.readFile(new URL(`../site/public/data/${mode}.json`, import.meta.url), 'utf8'));
@@ -18,6 +21,11 @@ for (const mode of ['html', 'max']) {
       for (const site of data.sites) {
         assert.equal(site.url, urls[site.name], site.name);
       }
+    });
+
+    it('Lists only sites that are large enough to be useful', () => {
+      const sitesSmall = data.sites.filter(site => site.kb < SIZE_MIN_KB).map(site => `${site.name} (${site.kb} KB)`);
+      assert.deepEqual(sitesSmall, [], `Move sites below ${SIZE_MIN_KB} KB to sites.pool.json`);
     });
 
     it('Has results for each minifier on each site', () => {
