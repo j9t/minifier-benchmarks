@@ -347,7 +347,7 @@ Benchmarks last updated: Dec 19, 2026 (Node.js 26.15.1, macOS 27.2.1, Apple M4)
 
 ## Notes
 
-* Bugs: Minification bugs are generally tolerated (and often reported). They’re usually not called out individually unless relevant to explain the configuration and results of a minifier, as follows.
+* Bugs: Minification bugs are generally tolerated, even if they slightly advantage a minifier. They’re usually not dealt with specifically unless they’re a _major_ advantage, or it’s relevant to explain the configuration or results of a minifier.
 * Minifiers:
   - @swc/html and HTML Minifier Terser run without their most aggressive whitespace options (`collapseWhitespaces: 'all'` and `collapseInlineTagWhitespace`, respectively), as these remove whitespace between inline elements, fusing words (e.g., “and <a>videos</a> and” becomes “andvideosand”). (HTML Minifier’s `collapseInlineTagWhitespace` is enabled, as it doesn’t have this issue.)
   - HTML Minifier, HTML Minifier Terser, and htmlnano offer to remove empty elements (`removeEmptyElements`). The option is enabled for HTML Minifier and htmlnano, but not for HTML Minifier Terser, where it also removes custom elements and elements with IDs. This can break pages, and would give HTML Minifier Terser a significant unfair advantage, reducing its output by about five additional percentage points. Otherwise, HTML Minifier Terser’s options are enabled even when they contain bugs that benefit its results (for example, with whitespace around newer inline elements, unquoted attribute values, or modern CSS; last confirmed Dec 29, 2026).
