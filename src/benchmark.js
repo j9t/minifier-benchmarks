@@ -54,11 +54,12 @@ function log(message) {
 }
 
 // Ordered list of minifier keys (also the order of table columns)
-const minifierNames = ['swchtml', 'minifier', 'compressor', 'htmlnano', 'minify', 'minifyhtml', 'minimize'];
+const minifierNames = ['swchtml', 'minifier', 'minifierterser', 'compressor', 'htmlnano', 'minify', 'minifyhtml', 'minimize'];
 
 const minifierLabels = {
   swchtml: '@swc/html',
   minifier: 'HTML Minifier',
+  minifierterser: 'HTML Minifier Terser',
   compressor: 'htmlcompressor.com',
   htmlnano: 'htmlnano',
   minify: 'minify',
@@ -69,6 +70,7 @@ const minifierLabels = {
 const minifierUrls = {
   swchtml: 'https://github.com/swc-project/swc',
   minifier: 'https://github.com/j9t/html-minifier',
+  minifierterser: 'https://github.com/terser/html-minifier-terser',
   compressor: 'https://htmlcompressor.com/',
   htmlnano: 'https://github.com/maltsev/htmlnano',
   minify: 'https://github.com/tdewolff/minify',
@@ -127,7 +129,7 @@ const table = new Table({
   head: ['File', 'Before', ...minifierNames.map(name => minifierLabels[name]), 'Savings', 'Time'],
   colWidths: [fileNames.reduce(function (length, fileName) {
     return Math.max(length, fileName.length);
-  }, 0) + 2, 25, 25, 25, 25, 25, 25, 25, 25, 25, 20]
+  }, 0) + 2, 25, ...minifierNames.map(() => 25), 25, 20]
 });
 
 // In the report array, columns 0 and 1 are site name and original size;
@@ -213,15 +215,7 @@ function promiseLzma(data) {
 }
 
 const rows = {};
-const successCounts = {
-  swchtml: 0,
-  minifier: 0,
-  compressor: 0,
-  htmlnano: 0,
-  minify: 0,
-  minifyhtml: 0,
-  minimize: 0
-};
+const successCounts = Object.fromEntries(minifierNames.map(name => [name, 0]));
 
 function generateMarkdownTable() {
   const headers = [

@@ -40,7 +40,7 @@ async function minifyAll(isHtmlOnly, input = html) {
 describe('createMinifiers', () => {
   it('Provides all local minifiers', () => {
     const minifiers = createMinifiers({ isHtmlOnly: true, minifierConfig });
-    assert.deepEqual(Object.keys(minifiers), ['swchtml', 'minifier', 'htmlnano', 'minify', 'minifyhtml', 'minimize']);
+    assert.deepEqual(Object.keys(minifiers), ['swchtml', 'minifier', 'minifierterser', 'htmlnano', 'minify', 'minifyhtml', 'minimize']);
   });
 
   for (const isHtmlOnly of [true, false]) {
@@ -88,5 +88,11 @@ describe('createMinifiers', () => {
       assert.ok(!output.includes('const message = "Hi";'), name);
     }
     assert.ok(minimize.includes('p { color: #ff0000; }'));
+  });
+
+  it('Keeps empty custom elements and elements with IDs with HTML Minifier Terser', async () => {
+    const { minifierterser } = await minifyAll(true, '<!DOCTYPE html><title>Test</title><my-player></my-player><div id="app"></div>');
+    assert.ok(minifierterser.includes('<my-player></my-player>'));
+    assert.ok(minifierterser.includes('<div id=app></div>'));
   });
 });
