@@ -3,9 +3,9 @@
     "@minify-html/node": "^0.18.1",
     "@swc/html": "^1.16.32",
     "@tdewolff/minify": "^2.24.8",
-    "html-minifier": "^5.6.5",
+    "html-minifier": "^5.7.0",
     "html-minifier-terser": "^8.0.0",
-    "htmlnano": "^3.8.0",
+    "htmlnano": "^4.0.0",
     "minimize": "^2.2.0"
   },
   "devDependencies": {
@@ -17,9 +17,9 @@
   "name": "minifier-benchmarks",
   "peerDependencies": {
     "@swc/core": "^1.15.11",
-    "cssnano": "^7.1.2",
-    "postcss": "^8.3.11",
-    "purgecss": "^8.0.0",
+    "cssnano": "^10.0.0",
+    "postcss": "^8.5.35",
+    "purgecss": "^9.0.0",
     "relateurl": "^0.2.7",
     "srcset": "^5.0.1",
     "svgo": "^4.0.0",

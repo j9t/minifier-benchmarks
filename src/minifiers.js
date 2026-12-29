@@ -3,7 +3,7 @@
 
 import { minify as minifyHM } from 'html-minifier';
 import { minify as minifyHMT } from 'html-minifier-terser';
-import htmlnano from 'htmlnano';
+import { minify as minifyHtmlnano, presets as presetsHtmlnano } from 'htmlnano';
 import { minify as minifySWC } from '@swc/html';
 import minifyHTMLPkg from '@minify-html/node';
 import Minimize from 'minimize';
@@ -119,7 +119,7 @@ export function createMinifiers({ isHtmlOnly, minifierConfig }) {
     htmlnano: {
       async minify(data, site) {
         // Always use “max” preset for most aggressive HTML minification
-        const preset = htmlnano.presets.max;
+        const preset = presetsHtmlnano.max;
         const options = isHtmlOnly
           ? {
               minifyCss: false,
@@ -132,8 +132,7 @@ export function createMinifiers({ isHtmlOnly, minifierConfig }) {
           : {
               minifyUrls: site
             };
-        const result = await htmlnano.process(data, options, preset);
-        return result.html;
+        return minifyHtmlnano(data, { preset, ...options });
       }
     },
 
