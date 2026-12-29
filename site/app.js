@@ -32,8 +32,8 @@ const minifiersNotIncluded = [
   {
     name: 'HTML Minifier Terser',
     url: 'https://github.com/terser/html-minifier-terser',
-    badge: 'Minification issues',
-    note: 'HTML Minifier Terser isn’t included as it breaks markup.'
+    badge: 'Minification bugs',
+    note: 'HTML Minifier Terser isn’t included as it breaks and removes certain code.'
   }
 ];
 
