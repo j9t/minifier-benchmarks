@@ -9,7 +9,7 @@ const modes = {
     anchor: '1-html-minification-compared',
     excludedBadge: 'Maximum only',
     excludedNote: names => `${names}: Not part of HTML minification, as ${names.includes(' and ') ? 'they' : 'it'} can’t limit minification to HTML.`,
-    notes: []
+    notes: ['HTML Minifier Terser runs without removing empty elements, as it also removes elements that are in use.']
   },
   max: {
     label: 'Maximum minification (HTML, CSS, JS)',
@@ -17,7 +17,10 @@ const modes = {
     anchor: '2-maximum-minification-compared',
     excludedBadge: 'Not run',
     excludedNote: names => `${names}: Didn’t run in this benchmark.`,
-    notes: ['minimize only minifies HTML.']
+    notes: [
+      'HTML Minifier Terser runs without removing empty elements, as it also removes elements that are in use.',
+      'minimize only minifies HTML.'
+    ]
   }
 };
 
@@ -28,12 +31,6 @@ const minifiersNotIncluded = [
     url: 'https://github.com/j9t/html-minifier-next',
     badge: 'Merged',
     note: 'HTML Minifier Next isn’t included anymore as it was merged with and continues as HTML Minifier.'
-  },
-  {
-    name: 'HTML Minifier Terser',
-    url: 'https://github.com/terser/html-minifier-terser',
-    badge: 'Severe minification bugs',
-    note: 'HTML Minifier Terser isn’t included as it removes or breaks code.'
   }
 ];
 
